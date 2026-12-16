@@ -1,0 +1,143 @@
+{
+  "version": 1,
+  "dataset": "ETID-v2",
+  "sha256_inventario": "e6e24355e603109ac7d000dfbd190510e969280856b5f14d42cdcdd2b88e6feb",
+  "tensorflow": "2.21.0",
+  "semilla": 42,
+  "shape": [
+    224,
+    224,
+    3
+  ],
+  "dtype": "float32",
+  "rango": [
+    0,
+    255
+  ],
+  "shard_size": 1024,
+  "preprocesamiento": "decode_image RGB; cast float32; resize_with_pad bilinear antialias=True; clip [0,255]",
+  "test_preprocesado": false,
+  "particiones": {
+    "train": {
+      "n": 9828,
+      "csv": "train.csv",
+      "sha256_csv": "439d8fb53c89e75ed2b73b4d65846a18b1bb7d0876b77c6911c73130c7649393",
+      "shards": [
+        {
+          "archivo": "train_000.npy",
+          "inicio": 0,
+          "fin": 1024,
+          "bytes": 616562816,
+          "sha256": "e5c0b260e37e87eac9b2250339c35e3c601744ac1b4e345aea29cd51889e0e91"
+        },
+        {
+          "archivo": "train_001.npy",
+          "inicio": 1024,
+          "fin": 2048,
+          "bytes": 616562816,
+          "sha256": "ad361c3efb8dd88b9bdba11628a88f3c6715b493d0412c89555cf74d1663d225"
+        },
+        {
+          "archivo": "train_002.npy",
+          "inicio": 2048,
+          "fin": 3072,
+          "bytes": 616562816,
+          "sha256": "4969683e5755ccfb977bb72298ba2e2b672bf2e73333fc8b47e2d7fb8b1891b9"
+        },
+        {
+          "archivo": "train_003.npy",
+          "inicio": 3072,
+          "fin": 4096,
+          "bytes": 616562816,
+          "sha256": "35684018cbe71686b699bae06ebd97eaa2c14ab04f498c3e805858467208231b"
+        },
+        {
+          "archivo": "train_004.npy",
+          "inicio": 4096,
+          "fin": 5120,
+          "bytes": 616562816,
+          "sha256": "5bb24ed4d498cbf855dd49e949d86c5e06528e9d1c7e7d73fb75ef1f69a8bfda"
+        },
+        {
+          "archivo": "train_005.npy",
+          "inicio": 5120,
+          "fin": 6144,
+          "bytes": 616562816,
+          "sha256": "a2cf154c3b8337b0b3d7272fa1d63f6d866075ace0b0c445b6cf5a71dc0a3c4a"
+        },
+        {
+          "archivo": "train_006.npy",
+          "inicio": 6144,
+          "fin": 7168,
+          "bytes": 616562816,
+          "sha256": "f6eceacb271f1ed707ebdb2546ac7dc9d8e55060626c4abd21c2d9b73b45f00f"
+        },
+        {
+          "archivo": "train_007.npy",
+          "inicio": 7168,
+          "fin": 8192,
+          "bytes": 616562816,
+          "sha256": "a4bcf6f87545cab7cb9cd0dbeb0226da795d594a26d16ad9af3fc2b7d51491a7"
+        },
+        {
+          "archivo": "train_008.npy",
+          "inicio": 8192,
+          "fin": 9216,
+          "bytes": 616562816,
+          "sha256": "56f9c7842006484fdc1e96467972579bcf1b398aa77d9563bd62758d2f0a5883"
+        },
+        {
+          "archivo": "train_009.npy",
+          "inicio": 9216,
+          "fin": 9828,
+          "bytes": 368492672,
+          "sha256": "47f51716747a4caf704bcde2190af47f531fc9a8d4c3e235c084e0a043718f0d"
+        }
+      ],
+      "labels": "train_labels.npy",
+      "sha256_labels": "cb55cbcdbc4021827ecd2ff04fa4c16adbfbb0b5a57ca157239596557844384c",
+      "segundos_generacion": 544.899044751
+    },
+    "validation": {
+      "n": 2106,
+      "csv": "validation.csv",
+      "sha256_csv": "d77bad5a88ad17e61cb8f7cbd26475e144b511354d39f21a72059453f248633f",
+      "shards": [
+        {
+          "archivo": "validation_000.npy",
+          "inicio": 0,
+          "fin": 1024,
+          "bytes": 616562816,
+          "sha256": "82cac077408d2c1c4ea075a1a967c95ea66bfd76b9026072f0312f089887c9c1"
+        },
+        {
+          "archivo": "validation_001.npy",
+          "inicio": 1024,
+          "fin": 2048,
+          "bytes": 616562816,
+          "sha256": "5e5f7b9c8aa1977c83075790fef63a70a1e47039d5a91dadfad82b070e26969a"
+        },
+        {
+          "archivo": "validation_002.npy",
+          "inicio": 2048,
+          "fin": 2106,
+          "bytes": 34922624,
+          "sha256": "527ea7e8e00745645cda88e2471b375ed80ed882e05d5070be053574a4b32504"
+        }
+      ],
+      "labels": "validation_labels.npy",
+      "sha256_labels": "c1dec465ccd5b7cbffd88250744a8512873537790ae90edb5ffa973d5322f20b",
+      "segundos_generacion": 118.584253988
+    }
+  },
+  "sha256_class_to_idx": "66837ab0f8e9223def33649ba6505566e3d596320852070da09fbc0bb1f2ef12",
+  "segundos_generacion_total": 663.4859246569999,
+  "equivalencia": {
+    "muestras": 128,
+    "max_abs": 0.0,
+    "igualdad_exacta": 128,
+    "tolerancia_absoluta": 1e-05
+  },
+  "sha256_modulo": "71ba037d2a3109fb954a0608b88fdddf36e95aa4b8bfff33082762b46bafd24a",
+  "bytes_archivos_cache": 7187799147
+}

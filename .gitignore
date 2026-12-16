@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+*.pyc
+*.keras
+*.zip
+*.exe
+.env*
+*.log
+models/referencias_piloto.json
+verificacion_web.json
+evidencias/pruebas/
+evidencias/capturas/
+build/
+dist/
+respaldo/
+release/

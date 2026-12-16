@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="eco-session" content="{{ shutdown_token }}">
+<title>EcoScan AI · Clasificación electrónica</title>
+<link rel="icon" href="/static/EcoScan.ico">
+<link rel="stylesheet" href="/static/css/styles.css">
+<script defer src="/static/js/catalog.js"></script>
+<script defer src="/static/js/app.js"></script>
+</head>
+<body>
+<header><div class="nav wrap">
+<a class="brand" href="#inicio"><img src="/static/logo.svg" alt="" width="39" height="39">EcoScan <b>AI</b></a>
+<nav aria-label="Principal"><a href="#inicio">Inicio</a><a href="#clasificador">Clasificador</a><a href="#categorias">Catálogo</a><a href="#investigacion">Investigación</a><a href="#acerca">Acerca de</a></nav>
+<div class="tools"><span id="status" role="status">Iniciando…</span><button id="exit" title="Cerrar EcoScan AI" aria-label="Cerrar EcoScan AI"><i data-icon="power"></i> Cerrar</button></div>
+</div></header>
+
+<main class="wrap">
+<section id="inicio">
+<div class="hero"><div class="intro">
+<p class="eyebrow"><i data-icon="chip"></i> Inteligencia artificial · ETID-v2</p>
+<h1>Clasifica residuos<br><em>electrónicos con IA</em></h1>
+<p>Identifica dispositivos y componentes en una fotografía. Explora las predicciones de dos redes neuronales desde tu equipo.</p>
+<div class="actions"><a class="primary" href="#clasificador">Comenzar a clasificar <i data-icon="arrow"></i></a><a class="secondary" href="#categorias"><i data-icon="grid"></i> Ver catálogo</a></div>
+</div><img class="art" alt="Ilustración de una placa electrónica dentro del visor de EcoScan" src="/static/board.svg"></div>
+
+<div class="metrics">
+{% for icon,num,caption,detail in [('target','96,72 %','Exactitud en prueba','EfficientNetB0 · Kaggle'),('chart','96,64 %','F1 macro en prueba','EfficientNetB0 · Kaggle'),('grid','23','Categorías electrónicas','Mapa original de clases'),('image','14 040','Imágenes depuradas','Conjunto ETID-v2')] %}
+<article><i data-icon="{{icon}}"></i><div><strong>{{num}}</strong><b>{{caption}}</b><small>{{detail}}</small></div></article>
+{% endfor %}
+</div>
+<div class="heading"><h2>Cómo funciona</h2><a href="#investigacion">Ver investigación <i data-icon="arrow"></i></a></div>
+<div class="steps">
+{% for icon,title,desc in [('camera','Elige una foto','Sube una imagen o usa la cámara. Procura mostrar un solo objeto.'),('chip','Selecciona el modelo','Usa EfficientNetB0, cambia a MobileNetV2 o compara ambos.'),('scan','Explora el resultado','Revisa las tres categorías principales y las regiones que resalta Grad-CAM.')] %}
+<article class="panel"><div><i data-icon="{{icon}}"></i><small>0{{loop.index}}</small></div><h3>{{title}}</h3><p>{{desc}}</p></article>
+{% endfor %}
+</div></section>
+
+<section id="clasificador" hidden>
+<p class="eyebrow">Análisis local · CPU</p><h2>Clasificador de imágenes</h2>
+<p>Tu foto se procesa en este equipo y se descarta al terminar la sesión.</p>
+<div class="workspace">
+<article class="panel">
+<h3><i data-icon="image"></i> Imagen de entrada</h3>
+<button id="drop"><img id="preview" alt="Foto seleccionada" hidden><span id="placeholder"><i data-icon="upload"></i><strong>Arrastra una imagen aquí</strong><small>JPG o PNG · Hasta 12 MB y 24 megapíxeles</small></span></button>
+<input id="file" type="file" accept="image/jpeg,image/png" hidden>
+<div class="actions"><button id="choose" class="secondary"><i data-icon="upload"></i><span>Elegir foto</span></button><button id="camera" class="secondary"><i data-icon="camera"></i>Usar cámara</button><button id="remove" class="secondary" hidden title="Eliminar imagen" aria-label="Eliminar imagen"><i data-icon="trash"></i></button></div>
+<label for="model">Modelo de clasificación</label>
+<select id="model"><option value="efficientnetb0">EfficientNetB0 · Principal</option><option value="mobilenetv2">MobileNetV2 · Alternativo</option><option value="compare">Comparar ambos modelos</option></select>
+<label class="check"><input id="cam" type="checkbox" role="switch"> Mostrar mapas Grad-CAM</label>
+<button id="predict" class="primary" disabled><i data-icon="scan"></i><span>Clasificar imagen</span></button>
+<p id="error" role="alert" hidden></p>
+</article>
+<article class="panel result" aria-live="polite">
+<div class="heading"><h3><i data-icon="chart"></i> Resultado</h3><button id="again" hidden>Nueva clasificación</button></div>
+<div id="empty"><i data-icon="scan"></i><h3>Esperando una imagen</h3><p>Selecciona una foto y pulsa Clasificar imagen.</p></div>
+<div id="output" hidden></div>
+</article>
+</div>
+<div id="maps" hidden></div>
+<p class="note">La puntuación softmax indica el peso relativo de cada categoría. No expresa certeza de acierto. EcoScan AI siempre elige entre 23 clases y no determina daños, peligrosidad ni reciclabilidad.</p>
+</section>
+
+<section id="categorias" hidden>
+<p class="eyebrow">ETID-v2 · 23 categorías</p><div class="heading"><h2>Catálogo de categorías</h2>
+<label class="search"><i data-icon="search"></i><input id="search" type="search" placeholder="Buscar en español o inglés" aria-label="Buscar en español o inglés"></label></div>
+<div id="classes"></div><p id="noMatches" hidden>No hay categorías que coincidan con tu búsqueda.</p>
+</section>
+
+<section id="investigacion" hidden>
+<p class="eyebrow">Investigación · Kaggle</p><h2>Evaluación de los modelos</h2>
+<p>Dos redes neuronales convolucionales con ajuste fino sobre 23 categorías de ETID-v2.</p>
+<div class="workspace research"><div class="panel">
+<h3>Resultados experimentales</h3>
+<div class="scroll"><table><thead><tr><th>Indicador</th><th>EfficientNetB0</th><th>MobileNetV2</th></tr></thead>
+<tbody>
+{% for row in [('Exactitud · Prueba','96,7236 %','96,0114 %'),('Precisión macro · Prueba','96,9130 %','96,1979 %'),('Recall macro · Prueba','96,4437 %','95,2119 %'),('F1 macro · Prueba','96,6367 %','95,6730 %'),('Exactitud · Piloto','93,3333 %','86,6667 %'),('Parámetros','4 216 506','2 424 919'),('Latencia CPU · Kaggle','46,07 ms','29,26 ms')] %}
+<tr>{% for cell in row %}<td>{{cell}}</td>{% endfor %}</tr>
+{% endfor %}
+</tbody></table></div>
+<p class="note">Los tiempos del clasificador se miden en tu CPU durante la inferencia. Excluyen la carga, la preparación de la foto y Grad-CAM. Pueden diferir de los tiempos de Kaggle.</p>
+</div><aside class="panel">
+<h3>ETID-v2</h3><p>Tras la depuración quedaron 14 040 imágenes. Se reservaron 9 828 para entrenamiento, 2 106 para validación y 2 106 para prueba.</p>
+<h3>Piloto externo</h3><p>Se evaluaron 15 fotografías de cinco categorías. La muestra es pequeña y no representa las 23 clases.</p>
+<h3>Interpretación y límites</h3><p>Grad-CAM usa los gradientes de la clase predicha para resaltar regiones relevantes. No delimita el objeto. El modelo puede confundir objetos desconocidos o escenas con varios componentes.</p>
+</aside></div>
+</section>
+<section id="acerca" hidden><div class="panel about">
+<img src="/static/logo.svg" width="82" alt=""><h2>EcoScan AI</h2><p>Versión 1.0.0 · 2026</p>
+<h3>Alex Yujans Lopinta Soel</h3>
+<p>Escuela Profesional de Ingeniería Informática y Sistemas<br>Universidad Nacional Micaela Bastidas de Apurímac<br>Abancay, Perú</p>
+<a class="secondary" href="#investigacion">Explorar la investigación <i data-icon="arrow"></i></a></div></section>
+</main>
+<footer class="wrap"><span>EcoScan AI · 1.0.0</span><span><i data-icon="lock"></i> Procesamiento local y privado</span></footer>
+<dialog id="cameraBox"><video id="video" autoplay playsinline muted></video><div class="actions"><button class="primary" id="snap">Capturar foto</button><button class="secondary" id="closeCamera">Cancelar</button></div></dialog>
+<dialog id="confirm"><h3>Cerrar EcoScan AI</h3><p>Se detendrá el servidor local y se descartará tu imagen.</p><div class="actions"><button class="secondary" id="cancel">Cancelar</button><button class="primary" id="finish">Cerrar aplicación</button></div></dialog>
+</body></html>
