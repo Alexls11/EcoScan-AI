@@ -16,7 +16,7 @@ import secrets
 import numpy as np
 from flask import Flask, Request, render_template, request, jsonify
 from utils.contract import MODELS, verify_assets
-from utils.preprocessing import decode_image, preprocess, MAX_BYTES
+from utils.preprocessing import decode_image, crop_image, preprocess, MAX_BYTES
 from utils.gradcam import prepare, overlay
 
 ROOT = Path(__file__).resolve().parent
@@ -57,9 +57,9 @@ class Engine:
             self.models[key] = model, forward
         return self.models[key]
 
-    def predict(self, data, key, cam=False):
+    def predict(self, data, key, cam=False, crop=None):
         start = perf_counter()
-        rgb = decode_image(data)
+        rgb = crop_image(decode_image(data), crop)
         with self.lock:
             if self.classes is None:
                 self.initialize()
@@ -81,7 +81,7 @@ class Engine:
         if (q.shape != (23,) or not np.isfinite(q).all() or (q<0).any()
                 or not np.isclose(q.sum(),1,atol=1e-5)):
             raise RuntimeError('Salida del modelo inválida')
-        indices = np.argsort(-q, kind='stable')[:3]
+        indices = np.argsort(-q, kind='stable')[:5]
         heat = colors = warning = None
         if cam:
             try:
@@ -92,7 +92,7 @@ class Engine:
                 logging.error('Grad-CAM %s %s', key, type(exc).__name__)
                 warning = 'No se pudo generar Grad-CAM. La clasificación sigue disponible.'
         top = [dict(category=self.classes[int(i)], score=float(q[i])) for i in indices]
-        return dict(model=key, model_name=MODELS[key]['label'], **top[0], top3=top,
+        return dict(model=key, model_name=MODELS[key]['label'], **top[0], top3=top[:3], top5=top,
                     scores=q.tolist(), inference_ms=round(latency,2), gradcam=heat,
                     heatmap=colors, warning=warning)
 
@@ -155,7 +155,8 @@ def create_app(engine=None, stop=None):
             if file is None:
                 return jsonify(error='Selecciona una imagen.'),400
             try:
-                return jsonify(service.predict(file.read(MAX_BYTES+1), key, request.form.get('gradcam')=='1'))
+                return jsonify(service.predict(file.read(MAX_BYTES+1), key,
+                                               request.form.get('gradcam')=='1', request.form.get('crop')))
             except ValueError as exc:
                 return jsonify(error=str(exc)),400
             except Exception as exc:

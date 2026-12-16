@@ -5,7 +5,7 @@ from concurrent.futures import ThreadPoolExecutor
 import requests
 from threading import Barrier
 root=Path(__file__).resolve().parents[1]
-portfile=Path(os.environ['LOCALAPPDATA'])/'EcoScanAI/port.txt'
+portfile=Path(os.environ['LOCALAPPDATA'])/'EcoScanAI_Test/port.txt'
 assert not portfile.exists()
 p=subprocess.Popen([root/'build/instalada/EcoScan_AI.exe','--test-local'])
 for _ in range(180):

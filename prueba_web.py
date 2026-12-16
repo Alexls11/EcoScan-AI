@@ -9,7 +9,7 @@ from utils.contract import verify_assets
 
 ROOT=Path(__file__).resolve().parent
 OUT=ROOT/'evidencias/pruebas'
-HOME=Path(os.environ['LOCALAPPDATA'])/'EcoScanAI'
+HOME=Path(os.environ['LOCALAPPDATA'])/'EcoScanAI_Test'
 state=HOME/'port.txt'
 tag=sys.argv[1]
 cmd=sys.argv[2:]
@@ -50,7 +50,8 @@ def validate():
             local=np.array(d['scores'])
             same=int(local.argmax())==int(np.argmax(q)) and d['category']==r['category']==classes[local.argmax()]
             close=bool(np.allclose(local,q,rtol=2e-3,atol=2e-4))
-            assert [p['category'] for p in d['top3']]==[classes[i] for i in np.argsort(-local,kind='stable')[:3]]
+            assert d['top5']==[dict(category=classes[i],score=local[i]) for i in np.argsort(-local,kind='stable')[:5]]
+            assert d['top3']==d['top5'][:3]
             for name in ['gradcam','heatmap']:
                 with Image.open(BytesIO(base64.b64decode(d[name].split(',')[1]))) as im:
                     assert im.size==(224,224)
@@ -69,13 +70,13 @@ def validate():
             assert d['category']=='Mouse' and not d['gradcam']
             assert np.allclose(d['scores'],refs[3]['scores'][d['model']],rtol=2e-3,atol=2e-4)
     (OUT/(tag+'.json')).write_text(json.dumps(dict(passed=True,samples=7,predictions=results,
-        checks=['PNG','JPEG','413','400','corrupt','dimensions','format','origin','close-token','top3','compare','no-cam','heatmap']),indent=2),'utf8')
+        checks=['PNG','JPEG','413','400','corrupt','dimensions','format','origin','close-token','top3','top5','compare','no-cam','heatmap']),indent=2),'utf8')
     print('OK HTTP + Kaggle 14/14',tag,flush=True)
     if 'NODE_EXE' in os.environ:
         subprocess.run([os.environ['NODE_EXE'],'packaging/ui.cjs',base,tag],input=photo,check=True,timeout=150)
 
 if __name__=='__main__':
-    assert not state.exists(),'Cierra EcoScan AI antes de ejecutar las pruebas'
+    assert not state.exists(),'Ya hay una instancia de prueba de EcoScan AI.'
     env=os.environ.copy()
     if tag!='fuente':
         env.update(PATH=os.environ['SystemRoot']+'\\System32;'+os.environ['SystemRoot'],PYTHONPATH='',PYTHONHOME='')

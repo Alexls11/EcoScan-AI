@@ -5,6 +5,7 @@ const pct=v=>v>0&&v<.00005?'&lt;0,01 %':(v*100).toFixed(2).replace('.',',')+' %'
 const ms=v=>v.toLocaleString('es-PE')+' ms';
 let selected=null,url=null,stream=null,busy=false,ready=false,revision=0,cameraRequest=0;
 document.querySelectorAll('[data-icon]').forEach(i=>i.innerHTML=svg(icons[i.dataset.icon]));
+const cropEditor=createCropEditor(()=>{error('');resetResult()});
 function navigate(){
  const pages=[...document.querySelectorAll('main>section')];
  const id=pages.some(s=>s.id===location.hash.slice(1))?location.hash.slice(1):'inicio';
@@ -19,7 +20,7 @@ function navigate(){
 window.addEventListener('hashchange',navigate);
 function error(message){$('error').textContent=message;$('error').hidden=!message}
 function update(){
- for(const id of ['choose','camera','model','cam','remove','drop','exit','again'])$(id).disabled=busy;
+ for(const id of ['choose','camera','model','cam','remove','drop','exit','again','crop','undoCrop'])$(id).disabled=busy;
  $('predict').disabled=busy||!ready||!selected;
  $('predict').querySelector('span').textContent=busy?'Analizando…':$('model').value==='compare'?'Comparar modelos':'Clasificar imagen';
  $('remove').hidden=!selected;
@@ -38,6 +39,7 @@ function resetResult(){
 }
 function remove(){
  revision++;
+ cropEditor.setImage(null);
  if(url)URL.revokeObjectURL(url);
  url=selected=null;
  $('file').value='';
@@ -58,8 +60,7 @@ async function selectFile(file){
   const w=img.naturalWidth,h=img.naturalHeight;
   if(Math.min(w,h)<32||w*h>24000000||Math.max(w,h)>12000)return error('Usa una foto de 32 a 12 000 px por lado y hasta 24 megapíxeles.');
   selected=file;url=candidate;
-  $('preview').src=url;
-  resetResult();
+  cropEditor.setImage(img);
  }catch{if(ticket===revision)error('No se pudo leer la foto. Comprueba que sea un JPG o PNG válido.')}
  finally{if(url!==candidate)URL.revokeObjectURL(candidate)}
 }
@@ -118,6 +119,9 @@ async function statusCheck(){
  try{
   const r=await fetch('/api/status'),d=await r.json();
   if(!r.ok||!d.ready)throw Error();
+  const catalog=Object.keys(labels);
+  if(catalog.length!==d.classes.length||new Set(d.classes).size!==catalog.length||
+     !d.classes.every(key=>Object.hasOwn(labels,key)))throw Error('catalog');
   for(const key of d.classes){
    const [name,description,path]=labels[key];
    const card=document.createElement('article');
@@ -126,26 +130,48 @@ async function statusCheck(){
    $('classes').append(card);
   }
   ready=true;$('status').textContent='Modo local';$('status').className='ok';
- }catch{
+ }catch(e){
   $('status').textContent='Sin conexión local';
-  error('No se pudo iniciar el motor. Vuelve a abrir EcoScan AI.');
+  error(e.message==='catalog'?'El catálogo no coincide con las etiquetas originales. Reinstala EcoScan AI.':'No se pudo iniciar el motor. Vuelve a abrir EcoScan AI.');
  }
  update();
+}
+function ranks(items){
+ return items.map((p,i)=>
+  '<div class="rankRow"><div class="line"><span>'+labels[p.category][0]+
+  ' <small lang="en">· '+p.category+'</small></span><b>'+pct(p.score)+'</b></div>'+
+  '<div class="track"><div style="width:'+100*p.score+'%"></div></div></div>').join('');
 }
 function rank(d){
  return '<div class="prediction"><div class="line"><b>'+d.model_name+'</b><small>CPU · '+ms(d.inference_ms)+'</small></div>'+
  '<div class="line"><h2>'+labels[d.category][0]+'</h2><strong>'+pct(d.score)+'</strong></div>'+
- '<div class="line"><span>'+d.category+'</span><small>Puntuación softmax</small></div>'+
- '<h4>Tres categorías principales</h4>'+d.top3.map(p=>
- '<div class="line"><span>'+labels[p.category][0]+'</span><b>'+pct(p.score)+'</b></div><div class="track"><div style="width:'+100*p.score+'%"></div></div>').join('')+
+ '<div class="line"><span lang="en">'+d.category+'</span><small>Puntuación softmax</small></div>'+
+ '<div class="line rankTitle"><h4>Categorías principales</h4><button class="showFive" aria-expanded="false" aria-controls="list-'+d.model+'">Ver 5 categorías</button></div>'+
+ '<div class="ranks" id="list-'+d.model+'">'+ranks(d.top3)+'</div>'+
  '<p>'+labels[d.category][1]+'</p></div>';
+}
+function comparison(data){
+ if(!data.results)return '';
+ if(data.agree)return '<p class="agreement"><b>Ambos modelos coinciden.</b> La coincidencia no garantiza un acierto.</p>';
+ return '<div class="inconclusive" role="status"><h3>'+svg(icons.alert)+'Predicción no concluyente</h3>'+
+ '<p>Los modelos eligieron categorías distintas. Aísla una sola pieza o prueba otra foto con mejor luz.</p>'+
+ '<button id="retryCrop">'+svg(icons.crop)+'Ajustar encuadre</button>'+
+ '<small>Aviso heurístico por discrepancia. Su capacidad para detectar errores no se ha validado experimentalmente.</small></div>';
 }
 function display(data){
  const results=data.results||[data];
- const agreement=data.results?'<p class="agreement">'+(data.agree?'Ambos modelos coinciden':'Los modelos discrepan')+'</p>':'';
- $('output').innerHTML=agreement+results.map(rank).join('')+
+ $('output').innerHTML=comparison(data)+results.map(rank).join('')+
  '<div class="advice"><b>Gestión responsable</b><br>Si ya no lo usas, consulta las opciones de reutilización o llévalo a un punto de recogida de residuos electrónicos.</div>'+
  '<small>Tiempo total del servidor · '+ms(data.request_ms)+'</small>';
+ if($('retryCrop'))$('retryCrop').onclick=cropEditor.open;
+ $('output').querySelectorAll('.showFive').forEach((button,i)=>{
+  button.onclick=()=>{
+   const expanded=button.getAttribute('aria-expanded')!=='true';
+   button.setAttribute('aria-expanded',String(expanded));
+   button.textContent=expanded?'Ver solo 3':'Ver 5 categorías';
+   $(button.getAttribute('aria-controls')).innerHTML=ranks(expanded?results[i].top5:results[i].top3);
+  };
+ });
  $('output').hidden=$('again').hidden=false;
  $('empty').hidden=true;
  for(const d of results){
@@ -155,7 +181,7 @@ function display(data){
   if(d.warning)block.append(d.warning);
   else{
    const row=document.createElement('div');row.className='triptych';
-   for(const [caption,src] of [['Original',url],['Mapa de calor',d.heatmap],['Superposición',d.gradcam]]){
+   for(const [caption,src] of [[cropEditor.coords()?'Recorte analizado':'Original',cropEditor.preview()],['Mapa de calor',d.heatmap],['Superposición',d.gradcam]]){
     const fig=document.createElement('figure');
     fig.innerHTML='<img alt="'+caption+'"><figcaption>'+caption+'</figcaption>';
     fig.firstChild.src=src;row.append(fig);
@@ -173,6 +199,7 @@ $('predict').onclick=async()=>{
  try{
   const form=new FormData();
   form.append('image',selected,'imagen.jpg');form.append('model',$('model').value);
+  if(cropEditor.coords())form.append('crop',cropEditor.coords());
   form.append('gradcam',$('cam').checked?'1':'0');
   const r=await fetch('/api/predict',{method:'POST',body:form});
   const d=await r.json();

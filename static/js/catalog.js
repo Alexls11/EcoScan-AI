@@ -26,6 +26,8 @@ const labels = {
  'Variable Resistor':['Resistencia variable','Permite ajustar la resistencia en un circuito.','M2 12h4m12 0h4M6 8h12v8H6zM4 21 20 3m-5 0h5v5']
 };
 const icons={
+ crop:'M6 2v14a2 2 0 0 0 2 2h14M2 6h14a2 2 0 0 1 2 2v14',
+ alert:'M12 3 2 21h20L12 3zm0 6v5m0 3v.5',
  chip:labels.IC[2],camera:'M3 7h4l2-3h6l2 3h4v13H3zM16 13a4 4 0 1 1-8 0 4 4 0 1 1 8 0',
  grid:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z',
  scan:'M3 9V5q0-2 2-2h4m6 0h4q2 0 2 2v4M3 15v4q0 2 2 2h4m6 0h4q2 0 2-2v-4M7 12h10',

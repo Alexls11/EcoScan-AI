@@ -1,4 +1,4 @@
-# EcoScan AI 1.0.0
+# EcoScan AI 1.0.1
 
 Clasificación de dispositivos y componentes electrónicos en 23 categorías de ETID-v2 con EfficientNetB0 y MobileNetV2. La inferencia se ejecuta en la CPU del equipo.
 
@@ -8,13 +8,13 @@ Clasificación de dispositivos y componentes electrónicos en 23 categorías de 
 
 ## Instalación en Windows x64
 
-En **Releases**, abre **v1.0.0** y descarga **EcoScan_AI_Setup.exe** en la sección **Assets**. El instalador contiene ambos modelos, Python y las dependencias. Para detener el servidor local, pulsa **Cerrar** en la aplicación.
+En **Releases**, abre **v1.0.1** y descarga **EcoScan_AI_Setup.exe** en la sección **Assets**. El instalador contiene ambos modelos, Python y las dependencias. Para detener el servidor local, pulsa **Cerrar** en la aplicación.
 
 [Guía de instalación](docs/GUIA_DE_INSTALACION.pdf) · [Notas de versión](docs/NOTAS_DE_VERSION.md) · [Huellas SHA-256 de la entrega](docs/SHA256SUMS.txt) · [Arquitectura](evidencias/arquitectura/EcoScan_AI.png)
 
 ## Cambios y alcance
 
-Primera distribución para Windows con comparación de modelos, tres categorías principales y Grad-CAM.
+Incluye recorte manual, consulta de cinco categorías y aviso heurístico cuando los modelos discrepan. La advertencia no se ha validado como detector de errores.
 
 Las puntuaciones softmax no garantizan aciertos. La aplicación no establece si un dispositivo es peligroso, está dañado o se puede reciclar. Grad-CAM ofrece una explicación cualitativa.
 

@@ -55,7 +55,7 @@ steps=[
 ('Abre el instalador','Haz doble clic en EcoScan_AI_Setup.exe. Comprueba que el archivo provenga del autor. Si Windows muestra un aviso de editor desconocido, verifica el origen antes de continuar.'),
 ('Elige la carpeta','Pulsa Siguiente y conserva la ubicación sugerida o elige una carpeta propia. Pulsa Instalar. Si falta Microsoft Visual C++ x64, Windows puede solicitar permiso para instalar la copia incluida.'),
 ('Inicia EcoScan AI','Deja marcada la opción Abrir EcoScan AI y pulsa Finalizar. Espera a que se verifiquen los modelos. El navegador abrirá una dirección local que empieza por 127.0.0.1.'),
-('Clasifica una fotografía','Pulsa Comenzar a clasificar. Elige una foto JPG o PNG de hasta 12 MB o usa la cámara. Selecciona un modelo y pulsa Clasificar imagen. Activa Grad-CAM si quieres ver las regiones resaltadas.'),
+('Clasifica una fotografía','Pulsa Comenzar a clasificar. Elige una foto JPG o PNG de hasta 12 MB o usa la cámara. Si hay varias piezas, pulsa Recortar foto y aísla una. Elige un modelo o compara ambos. Pulsa Ver 5 para consultar más categorías.'),
 ('Cierra la aplicación','Pulsa Cerrar y confirma con Cerrar aplicación para detener el servidor. Si cerraste solo la pestaña, abre el acceso del escritorio o del menú Inicio para recuperar la interfaz.')]
 for i,(title,body) in enumerate(steps):
     y=191+i*94
@@ -68,14 +68,14 @@ box(39,666,516,113,mint)
 label(55,690,'Si necesitas ayuda',13,green,'Bold')
 paragraph(55,710,'Si no abre, comprueba el navegador predeterminado y vuelve a iniciar EcoScan AI. El registro técnico está en %LOCALAPPDATA%\\EcoScanAI\\inicio.log. Si la cámara no está disponible, usa Elegir foto.',480,10.3,14)
 paragraph(55,760,'Para desinstalar, cierra EcoScan AI y búscalo en Configuración > Aplicaciones.',485,10.3,14)
-label(39,810,'EcoScan AI 1.0.0     /     Alex Yujans Lopinta Soel',9,muted)
+label(39,810,'EcoScan AI 1.0.1     /     Alex Yujans Lopinta Soel',9,muted)
 label(471,810,'Abancay, 2026',9,muted)
 done(guide)
 
 fig=root/'evidencias/arquitectura/EcoScan_AI.pdf'
 doc(fig,(1040,648),'EcoScan AI | Arquitectura local')
 brand(36,30)
-label(763,53,'ARQUITECTURA LOCAL     /     1.0.0',12,green,'Bold')
+label(763,53,'ARQUITECTURA LOCAL     /     1.0.1',12,green,'Bold')
 label(36,110,'Del archivo a la predicción',30,ink,'Bold')
 label(36,139,'Windows x64   ·   PyInstaller onedir   ·   Servidor de una sola instancia   ·   CPU',14,muted)
 def card(x,y,w,h,title,lines,accent=False):
@@ -94,10 +94,10 @@ def arrow(x,y,x2,y2):
     c.setLineWidth(1)
 card(36,177,285,136,'01  Navegador',['HTML, CSS y JavaScript locales','Foto JPG o PNG · Cámara','Carga en memoria'],True)
 card(377,177,285,136,'02  Flask y Werkzeug',['127.0.0.1 · Puerto dinámico','Validación de formato y tamaño','Una solicitud de análisis por vez'])
-card(718,177,285,136,'03  Pillow y TensorFlow',['Orientación EXIF · RGB','Relleno proporcional a 224 × 224','Rango de entrada de 0 a 255'])
+card(718,177,285,136,'03  Pillow y TensorFlow',['EXIF · RGB · Recorte opcional','Relleno proporcional a 224 × 224','Rango de entrada de 0 a 255'])
 card(718,377,285,148,'04  Inferencia en Keras',['EfficientNetB0 por defecto','MobileNetV2 bajo demanda','Comparación con el mismo tensor','Pesos originales verificados'],True)
 card(377,377,285,148,'05  Puntuaciones y mapas',['Softmax de 23 categorías','Grad-CAM opcional del logit','Activaciones de la misma pasada','Respuesta JSON local'])
-card(36,377,285,148,'06  Resultado en pantalla',['Etiqueta original y traducción','Tres categorías y tiempo de CPU','Mapa de calor y superposición','Comparación cuando se solicita'],True)
+card(36,377,285,148,'06  Resultado en pantalla',['Etiqueta original y traducción','Hasta cinco clases y tiempo de CPU','Mapa de calor y superposición','Aviso heurístico si discrepan'],True)
 for a in [(321,245,377,245),(662,245,718,245),(860,313,860,377),(718,451,662,451),(377,451,321,451)]:arrow(*a)
 box(36,554,967,62,mint)
 label(53,579,'Inicio y cierre',13,green,'Bold')

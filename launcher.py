@@ -11,9 +11,9 @@ import traceback
 from http.client import HTTPConnection
 
 BASE = Path(__file__).resolve().parent
-HOME = Path(os.environ['LOCALAPPDATA']) / 'EcoScanAI'
-STATE = HOME / 'port.txt'
 QUIET = '--test-local' in sys.argv
+HOME = Path(os.environ['LOCALAPPDATA']) / ('EcoScanAI_Test' if QUIET else 'EcoScanAI')
+STATE = HOME / 'port.txt'
 
 
 def diagnostic(exc):
@@ -80,7 +80,7 @@ def main():
         logging.basicConfig(filename=HOME/'inicio.log', format='%(asctime)s %(message)s', level=logging.ERROR)
         kernel = ctypes.windll.kernel32
         kernel.CreateMutexW.restype = ctypes.c_void_p
-        mutex = kernel.CreateMutexW(None, False, r'Local\EcoScanAI_10')
+        mutex = kernel.CreateMutexW(None, False, r'Local\EcoScanAI_10' + ('_Test' if QUIET else ''))
         if not mutex:
             raise OSError()
         if kernel.GetLastError() == 183:
