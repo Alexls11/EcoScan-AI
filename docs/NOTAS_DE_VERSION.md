@@ -1,15 +1,19 @@
-# EcoScan AI 1.0.1
+# EcoScan AI 1.0.2
 
 **15 de diciembre de 2026 · Windows x64 · Alex Yujans Lopinta Soel**
 
 Si ya tienes EcoScan AI, pulsa **Cerrar** y confirma **Cerrar aplicación** antes de actualizar. Abre `EcoScan_AI_Setup.exe` y sigue el asistente en español. La aplicación incluye sus modelos, bibliotecas e intérprete. Procesa fotografías en la CPU del equipo y abre la interfaz en el navegador predeterminado. Para detener el servicio, pulsa **Cerrar** y confirma. Cerrar la pestaña deja la aplicación activa. El acceso directo vuelve a abrirla.
 
-- El instalador ocupa **393 775 495 bytes** (375,53 MiB). Deja unos 2 GB libres además del instalador.
-- El SHA-256 del instalador es `556254ba9ac3e29afbf844c4445eede1f787a273378a31801241d3ac195b0ae3`. El archivo no tiene firma de editor. Si aparece una advertencia de Windows, confirma el origen y la huella con el autor antes de continuar.
+- El instalador ocupa **393 775 624 bytes** (375,53 MiB). Deja unos 2 GB libres además del instalador.
+- El SHA-256 del instalador es `b81d40e7d2e021c6c066b03aef449121cf40c6da0c1ca46d16f38db6f3bc71c3`. El archivo no tiene firma de editor. Si aparece una advertencia de Windows, confirma el origen y la huella con el autor antes de continuar.
 - Se requiere Windows 10 u 11 de 64 bits, un navegador actual y una CPU x64 compatible con TensorFlow. Se incluye Microsoft Visual C++ x64 para equipos que lo necesiten. Windows puede solicitar autorización de administrador para ese componente.
 - El instalador crea accesos en el escritorio y el menú Inicio. Puedes quitar EcoScan AI en Configuración > Aplicaciones.
 
-## Novedades de esta versión
+## Cambio en la versión 1.0.2
+
+Cuando los dos modelos eligen la misma categoría, el aviso verde muestra solo **Ambos modelos coinciden.** Los pesos y el cálculo de las puntuaciones siguen iguales.
+
+## Funciones que se conservan de la versión 1.0.1
 
 - Si los modelos discrepan, aparece **Predicción no concluyente** y puedes ajustar el encuadre. Ambas predicciones siguen visibles. Es una advertencia heurística sin validación experimental como detector de errores.
 - **Recortar foto** permite dibujar, mover o ajustar el área en píxeles antes de clasificar. Usa **Restaurar original** para volver a la foto completa. Grad-CAM representa el área analizada.
@@ -25,7 +29,7 @@ Los resultados muestran la etiqueta en español e inglés, las tres o cinco punt
 
 Las fotografías se procesan en memoria. El sistema elige una de las 23 categorías incluso ante un objeto desconocido. La puntuación softmax no garantiza un acierto. El mapa de calor es cualitativo. La clasificación no establece daños, peligrosidad ni reciclabilidad.
 
-En Windows 10 Pro x64 se verificaron el arranque, la interfaz, los modelos y el cierre de la distribución 1.0.1. No se reemplazó la instalación activa durante las pruebas. El ciclo de instalación y desinstalación se verificó en 1.0.0. Coincidieron 14 de 14 predicciones y puntuaciones de referencia, con 14 mapas disponibles. Se usaron siete fotos propias por dos modelos. El piloto experimental de 15 fotos abarca solo cinco categorías.
+En Windows 10 Pro x64 se verificaron el arranque, la interfaz, los modelos y el cierre de la distribución 1.0.2. No se reemplazó la instalación activa durante las pruebas. El ciclo de instalación y desinstalación se verificó en 1.0.0. Coincidieron 14 de 14 predicciones y puntuaciones de referencia, con 14 mapas disponibles. Se usaron siete fotos propias por dos modelos. El piloto experimental de 15 fotos abarca solo cinco categorías.
 
 Pendientes en otro equipo quedan Windows 11, la cámara física, una instalación sin Python ni Visual C++ previos y la prueba con conexión de red físicamente desconectada.
 

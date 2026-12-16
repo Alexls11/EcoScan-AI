@@ -1,9 +1,9 @@
 ﻿[Setup]
 AppId=EcoScanAI2026
 AppName=EcoScan AI
-AppVersion=1.0.1
+AppVersion=1.0.2
 AppPublisher=Alex Yujans Lopinta Soel
-VersionInfoVersion=1.0.1.0
+VersionInfoVersion=1.0.2.0
 VersionInfoDescription=Instalador de EcoScan AI
 DefaultDirName={localappdata}\Programs\EcoScan AI
 DefaultGroupName=EcoScan AI
@@ -33,7 +33,7 @@ Name: "es"; MessagesFile: "compiler:Languages\Spanish.isl"
 
 [Messages]
 WelcomeLabel1=Instalación de EcoScan AI
-WelcomeLabel2=Clasifica dispositivos y componentes electrónicos en tu equipo.%n%nEl asistente instalará EcoScan AI 1.0.1 y los dos modelos de inteligencia artificial. No necesitas conexión a Internet.
+WelcomeLabel2=Clasifica dispositivos y componentes electrónicos en tu equipo.%n%nEl asistente instalará EcoScan AI 1.0.2 y los dos modelos de inteligencia artificial. No necesitas conexión a Internet.
 
 [Files]
 Source: "..\build\tools\vc_latest.exe"; DestDir: "{tmp}"; Flags: dontcopy

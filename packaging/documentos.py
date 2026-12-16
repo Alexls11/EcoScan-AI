@@ -68,14 +68,14 @@ box(39,666,516,113,mint)
 label(55,690,'Si necesitas ayuda',13,green,'Bold')
 paragraph(55,710,'Si no abre, comprueba el navegador predeterminado y vuelve a iniciar EcoScan AI. El registro técnico está en %LOCALAPPDATA%\\EcoScanAI\\inicio.log. Si la cámara no está disponible, usa Elegir foto.',480,10.3,14)
 paragraph(55,760,'Para desinstalar, cierra EcoScan AI y búscalo en Configuración > Aplicaciones.',485,10.3,14)
-label(39,810,'EcoScan AI 1.0.1     /     Alex Yujans Lopinta Soel',9,muted)
+label(39,810,'EcoScan AI 1.0.2     /     Alex Yujans Lopinta Soel',9,muted)
 label(471,810,'Abancay, 2026',9,muted)
 done(guide)
 
 fig=root/'evidencias/arquitectura/EcoScan_AI.pdf'
 doc(fig,(1040,648),'EcoScan AI | Arquitectura local')
 brand(36,30)
-label(763,53,'ARQUITECTURA LOCAL     /     1.0.1',12,green,'Bold')
+label(763,53,'ARQUITECTURA LOCAL     /     1.0.2',12,green,'Bold')
 label(36,110,'Del archivo a la predicción',30,ink,'Bold')
 label(36,139,'Windows x64   ·   PyInstaller onedir   ·   Servidor de una sola instancia   ·   CPU',14,muted)
 def card(x,y,w,h,title,lines,accent=False):

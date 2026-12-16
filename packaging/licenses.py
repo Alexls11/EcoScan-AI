@@ -25,7 +25,7 @@ for entry in entries:
 copyfile(Path(sys.base_prefix)/'LICENSE.txt',out/'Python.txt')
 copyfile(Path(sys.base_prefix)/'tcl/tk8.6/license.terms',out/'Tk.txt')
 copyfile(root/'build/tools/Inno/license.txt',out/'Inno-Setup.txt')
-(out/'Avisos.txt').write_text("""EcoScan AI 1.0.1
+(out/'Avisos.txt').write_text("""EcoScan AI 1.0.2
 TensorFlow © The TensorFlow Authors. Keras © The Keras Authors.
 Ambos se distribuyen bajo Apache License 2.0. Se incluyen sus avisos disponibles.
 El entorno incluye CPython, Tcl/Tk y el cargador de PyInstaller con su excepción de distribución.

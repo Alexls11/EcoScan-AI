@@ -7,7 +7,7 @@ const buffer=fs.readFileSync(0);
  const p=await b.newPage({viewport:{width:1440,height:960},reducedMotion:'reduce'});
  const errors=[],external=[];
  const checks={};
- const dir='evidencias/capturas/v1.0.1/';
+ const dir='evidencias/capturas/v1.0.2/';
  fs.mkdirSync(dir,{recursive:true});
  p.on('pageerror',e=>errors.push(e.message));
  await p.route('**/*',route=>{
@@ -49,6 +49,7 @@ const buffer=fs.readFileSync(0);
  await analyze('compare','06_comparacion');
  assert.equal(await p.locator('.inconclusive').count(),0);
  assert.equal(await p.locator('.agreement').count(),1);
+ assert.equal(await p.innerText('.agreement'),'Ambos modelos coinciden.');
  await click('#crop');
  const stage=await p.locator('#cropStage').boundingBox();
  const drag=async(x1,y1,x2,y2)=>{

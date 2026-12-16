@@ -1,0 +1,29 @@
+﻿EcoScan AI  |  Ficha del conjunto de datos
+Alex Yujans Lopinta Soel  ·  Universidad Nacional Micaela Bastidas de Apurímac
+
+FUENTE
+Sayed, A., Hossen, M. M., Jano, T., Hamila, R., Bensaali, F., Touati, F. y Varlamis, I. (2026).
+E-Tadweer Image Dataset Version 2 (ETID-v2). Mendeley Data, versión 2.
+https://doi.org/10.17632/bndsgcspbx.2
+Descarga de las imágenes originales en https://data.mendeley.com/datasets/bndsgcspbx/2
+Licencia indicada por el repositorio, CC BY 4.0. El README original detalla las fuentes.
+
+USO EN ECOSCAN AI
+El conjunto original contiene 14 055 imágenes de residuos electrónicos en 23 categorías.
+Se excluyeron del inventario de trabajo 15 copias idénticas, identificadas mediante SHA-256.
+Se conservaron 14 040 imágenes. La distribución fue de 9 828 para entrenamiento,
+2 106 para validación y 2 106 para prueba. La semilla registrada es 42.
+
+PROCEDENCIA Y REPRODUCCIÓN
+El conjunto procede de Mendeley Data. Se utilizó una copia privada en Kaggle
+para ejecutar los experimentos de EcoScan AI. El archivo ETID_v2_RAW.zip
+contiene las imágenes antes de la depuración y se distribuye por separado.
+
+Los notebooks 00, 01 y 02 documentan la exploración, la auditoría y la preparación.
+El 02 genera EcoScan_AI_Dataset_Preparado.zip con el inventario, train.csv,
+validation.csv, test.csv y el mapa de etiquetas. Este archivo describe la
+asignación de las imágenes y no contiene las fotografías.
+La huella SHA-256 del inventario dataset_particionado.csv registrada por el proyecto es
+e6e24355e603109ac7d000dfbd190510e969280856b5f14d42cdcdd2b88e6feb
+El mapa de etiquetas se incluye en aplicacion/models/class_to_idx.json.
+El piloto de validación externa con fotografías propias es independiente de ETID-v2.

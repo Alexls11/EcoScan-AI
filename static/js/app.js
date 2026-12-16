@@ -152,7 +152,7 @@ function rank(d){
 }
 function comparison(data){
  if(!data.results)return '';
- if(data.agree)return '<p class="agreement"><b>Ambos modelos coinciden.</b> La coincidencia no garantiza un acierto.</p>';
+ if(data.agree)return '<p class="agreement"><b>Ambos modelos coinciden.</b></p>';
  return '<div class="inconclusive" role="status"><h3>'+svg(icons.alert)+'Predicción no concluyente</h3>'+
  '<p>Los modelos eligieron categorías distintas. Aísla una sola pieza o prueba otra foto con mejor luz.</p>'+
  '<button id="retryCrop">'+svg(icons.crop)+'Ajustar encuadre</button>'+
