@@ -6,6 +6,8 @@ Clasificación de dispositivos y componentes electrónicos en 23 categorías de 
 
 [**23 notebooks de investigación**](notebooks/README.md) · [**Descargas para Windows y código con modelos**](https://github.com/Alexls11/EcoScan-AI/releases/tag/v1.0.2) · [**ETID-v2 en Mendeley Data**](https://doi.org/10.17632/bndsgcspbx.2)
 
+Antecedente principal: https://www.sciencedirect.com/science/article/pii/S0956053X26006628?via%3Dihub
+
 ![Inicio de EcoScan AI](docs/inicio.png)
 
 ## Investigación y datos
