@@ -1,0 +1,1882 @@
+{
+  "Experimento": "E04_original_42",
+  "Parametros": 4216506,
+  "Pesos_MiB": 16.084697723388672,
+  "Carga_modelo_s": 2.183336763999989,
+  "RSS_base_MiB": 940.9453125,
+  "RSS_cargado_MiB": 968.9609375,
+  "RSS_pico_carga_MiB": 986.92578125,
+  "RSS_pico_warmup_MiB": 1008.39453125,
+  "RSS_pico_inferencia_MiB": 1017.7734375,
+  "RSS_pico_proceso_MiB": 1201.375,
+  "CPU_hilos_intra": 4,
+  "CPU_hilos_inter": 1,
+  "TensorFlow": "2.21.0",
+  "Keras": "3.13.2",
+  "Python": "3.13.18",
+  "rows": [
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 0,
+      "Indice_Validation": 896,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 45.11334
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 1,
+      "Indice_Validation": 245,
+      "Etiqueta": 2,
+      "Prediccion": 2,
+      "Latencia_ms": 47.719804
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 2,
+      "Indice_Validation": 256,
+      "Etiqueta": 2,
+      "Prediccion": 15,
+      "Latencia_ms": 45.969884
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 3,
+      "Indice_Validation": 1247,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 45.537199
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 4,
+      "Indice_Validation": 2064,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 45.223405
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 5,
+      "Indice_Validation": 1723,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 46.407172
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 6,
+      "Indice_Validation": 2088,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 46.695741
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 7,
+      "Indice_Validation": 914,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 45.124846
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 8,
+      "Indice_Validation": 251,
+      "Etiqueta": 2,
+      "Prediccion": 2,
+      "Latencia_ms": 44.536566
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 9,
+      "Indice_Validation": 608,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 45.899044
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 10,
+      "Indice_Validation": 984,
+      "Etiqueta": 11,
+      "Prediccion": 3,
+      "Latencia_ms": 45.61577
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 11,
+      "Indice_Validation": 214,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 47.226647
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 12,
+      "Indice_Validation": 1191,
+      "Etiqueta": 13,
+      "Prediccion": 18,
+      "Latencia_ms": 45.980159
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 13,
+      "Indice_Validation": 727,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 45.827228
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 14,
+      "Indice_Validation": 952,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 46.414545
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 15,
+      "Indice_Validation": 1426,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 48.90268
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 16,
+      "Indice_Validation": 226,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 46.893506
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 17,
+      "Indice_Validation": 1172,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 46.917384
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 18,
+      "Indice_Validation": 1194,
+      "Etiqueta": 13,
+      "Prediccion": 13,
+      "Latencia_ms": 45.087527
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 19,
+      "Indice_Validation": 601,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 59.061047
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 20,
+      "Indice_Validation": 1131,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 63.561068
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 21,
+      "Indice_Validation": 1737,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 51.60628
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 22,
+      "Indice_Validation": 164,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 46.391477
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 23,
+      "Indice_Validation": 627,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 45.976841
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 24,
+      "Indice_Validation": 1995,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 45.209473
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 25,
+      "Indice_Validation": 1871,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 46.071903
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 26,
+      "Indice_Validation": 282,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 44.952652
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 27,
+      "Indice_Validation": 594,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 45.702302
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 28,
+      "Indice_Validation": 1159,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 43.940034
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 29,
+      "Indice_Validation": 1046,
+      "Etiqueta": 11,
+      "Prediccion": 3,
+      "Latencia_ms": 46.702472
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 30,
+      "Indice_Validation": 813,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 46.518557
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 31,
+      "Indice_Validation": 1985,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 45.892431
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 32,
+      "Indice_Validation": 1878,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 46.455112
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 33,
+      "Indice_Validation": 1728,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 45.284734
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 34,
+      "Indice_Validation": 821,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 46.252869
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 35,
+      "Indice_Validation": 139,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 47.675336
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 36,
+      "Indice_Validation": 405,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 45.26559
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 37,
+      "Indice_Validation": 874,
+      "Etiqueta": 9,
+      "Prediccion": 9,
+      "Latencia_ms": 45.039327
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 38,
+      "Indice_Validation": 2076,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 44.869185
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 39,
+      "Indice_Validation": 1935,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 47.056731
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 40,
+      "Indice_Validation": 2043,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 45.773652
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 41,
+      "Indice_Validation": 1784,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 47.017971
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 42,
+      "Indice_Validation": 619,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 47.379166
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 43,
+      "Indice_Validation": 497,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 44.997348
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 44,
+      "Indice_Validation": 1996,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 45.348142
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 45,
+      "Indice_Validation": 674,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 47.574807
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 46,
+      "Indice_Validation": 867,
+      "Etiqueta": 9,
+      "Prediccion": 9,
+      "Latencia_ms": 44.098705
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 47,
+      "Indice_Validation": 998,
+      "Etiqueta": 11,
+      "Prediccion": 11,
+      "Latencia_ms": 46.117253
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 48,
+      "Indice_Validation": 228,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 46.522259
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 49,
+      "Indice_Validation": 701,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 46.674488
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 50,
+      "Indice_Validation": 1707,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 45.119182
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 51,
+      "Indice_Validation": 354,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 44.263109
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 52,
+      "Indice_Validation": 875,
+      "Etiqueta": 9,
+      "Prediccion": 9,
+      "Latencia_ms": 45.731383
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 53,
+      "Indice_Validation": 1613,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 46.433042
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 54,
+      "Indice_Validation": 18,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 46.697963
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 55,
+      "Indice_Validation": 514,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 47.938973
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 56,
+      "Indice_Validation": 697,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 45.76589
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 57,
+      "Indice_Validation": 1213,
+      "Etiqueta": 13,
+      "Prediccion": 13,
+      "Latencia_ms": 43.571522
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 58,
+      "Indice_Validation": 2096,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 45.004069
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 59,
+      "Indice_Validation": 1818,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 45.14828
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 60,
+      "Indice_Validation": 1342,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 47.003674
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 61,
+      "Indice_Validation": 1822,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 46.927178
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 62,
+      "Indice_Validation": 1410,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 46.498079
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 63,
+      "Indice_Validation": 1560,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 47.200901
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 64,
+      "Indice_Validation": 1291,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 46.37324
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 65,
+      "Indice_Validation": 1448,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 46.229728
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 66,
+      "Indice_Validation": 639,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 45.846115
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 67,
+      "Indice_Validation": 2050,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 44.797695
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 1,
+      "Orden": 68,
+      "Indice_Validation": 472,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 46.740959
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 0,
+      "Indice_Validation": 2043,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 47.496982
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 1,
+      "Indice_Validation": 998,
+      "Etiqueta": 11,
+      "Prediccion": 11,
+      "Latencia_ms": 47.588178
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 2,
+      "Indice_Validation": 245,
+      "Etiqueta": 2,
+      "Prediccion": 2,
+      "Latencia_ms": 46.059152
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 3,
+      "Indice_Validation": 1818,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 47.165283
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 4,
+      "Indice_Validation": 214,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 44.312311
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 5,
+      "Indice_Validation": 1213,
+      "Etiqueta": 13,
+      "Prediccion": 13,
+      "Latencia_ms": 45.701674
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 6,
+      "Indice_Validation": 1737,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 45.333742
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 7,
+      "Indice_Validation": 2088,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 47.227414
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 8,
+      "Indice_Validation": 1878,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 43.582237
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 9,
+      "Indice_Validation": 1822,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 45.333955
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 10,
+      "Indice_Validation": 1342,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 45.950389
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 11,
+      "Indice_Validation": 1426,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 45.128483
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 12,
+      "Indice_Validation": 1448,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 46.788896
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 13,
+      "Indice_Validation": 1985,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 45.662799
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 14,
+      "Indice_Validation": 1159,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 45.620538
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 15,
+      "Indice_Validation": 867,
+      "Etiqueta": 9,
+      "Prediccion": 9,
+      "Latencia_ms": 45.361556
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 16,
+      "Indice_Validation": 619,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 44.082705
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 17,
+      "Indice_Validation": 1194,
+      "Etiqueta": 13,
+      "Prediccion": 13,
+      "Latencia_ms": 45.126682
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 18,
+      "Indice_Validation": 874,
+      "Etiqueta": 9,
+      "Prediccion": 9,
+      "Latencia_ms": 46.172126
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 19,
+      "Indice_Validation": 256,
+      "Etiqueta": 2,
+      "Prediccion": 15,
+      "Latencia_ms": 46.060124
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 20,
+      "Indice_Validation": 18,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 43.766794
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 21,
+      "Indice_Validation": 2076,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 44.70403
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 22,
+      "Indice_Validation": 1728,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 44.640243
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 23,
+      "Indice_Validation": 1410,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 45.013138
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 24,
+      "Indice_Validation": 1172,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 43.573828
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 25,
+      "Indice_Validation": 2064,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 44.1959
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 26,
+      "Indice_Validation": 1046,
+      "Etiqueta": 11,
+      "Prediccion": 3,
+      "Latencia_ms": 43.988163
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 27,
+      "Indice_Validation": 601,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 44.772368
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 28,
+      "Indice_Validation": 1784,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 45.320962
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 29,
+      "Indice_Validation": 1131,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 44.840372
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 30,
+      "Indice_Validation": 896,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 45.690342
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 31,
+      "Indice_Validation": 1935,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 45.134667
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 32,
+      "Indice_Validation": 2050,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 45.712768
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 33,
+      "Indice_Validation": 697,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 44.144411
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 34,
+      "Indice_Validation": 472,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 45.381127
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 35,
+      "Indice_Validation": 1995,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 45.466115
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 36,
+      "Indice_Validation": 821,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 45.081074
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 37,
+      "Indice_Validation": 627,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 44.917582
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 38,
+      "Indice_Validation": 1723,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 45.629487
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 39,
+      "Indice_Validation": 1996,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 46.750684
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 40,
+      "Indice_Validation": 984,
+      "Etiqueta": 11,
+      "Prediccion": 3,
+      "Latencia_ms": 44.754771
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 41,
+      "Indice_Validation": 251,
+      "Etiqueta": 2,
+      "Prediccion": 2,
+      "Latencia_ms": 44.054252
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 42,
+      "Indice_Validation": 813,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 44.617842
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 43,
+      "Indice_Validation": 1560,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 45.78652
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 44,
+      "Indice_Validation": 914,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 46.740667
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 45,
+      "Indice_Validation": 639,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 45.950794
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 46,
+      "Indice_Validation": 727,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 46.553127
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 47,
+      "Indice_Validation": 282,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 44.962126
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 48,
+      "Indice_Validation": 875,
+      "Etiqueta": 9,
+      "Prediccion": 9,
+      "Latencia_ms": 44.988451
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 49,
+      "Indice_Validation": 2096,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 46.802406
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 50,
+      "Indice_Validation": 608,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 45.134182
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 51,
+      "Indice_Validation": 405,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 46.008888
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 52,
+      "Indice_Validation": 1871,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 46.043794
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 53,
+      "Indice_Validation": 1247,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 47.593592
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 54,
+      "Indice_Validation": 514,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 46.212911
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 55,
+      "Indice_Validation": 164,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 45.49738
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 56,
+      "Indice_Validation": 354,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 44.505284
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 57,
+      "Indice_Validation": 1291,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 46.144102
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 58,
+      "Indice_Validation": 701,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 45.470994
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 59,
+      "Indice_Validation": 952,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 44.662292
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 60,
+      "Indice_Validation": 674,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 46.858121
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 61,
+      "Indice_Validation": 1191,
+      "Etiqueta": 13,
+      "Prediccion": 18,
+      "Latencia_ms": 46.951283
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 62,
+      "Indice_Validation": 1613,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 47.87258
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 63,
+      "Indice_Validation": 594,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 50.542789
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 64,
+      "Indice_Validation": 226,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 46.36364
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 65,
+      "Indice_Validation": 1707,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 48.264764
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 66,
+      "Indice_Validation": 139,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 51.875122
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 67,
+      "Indice_Validation": 228,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 52.195126
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 2,
+      "Orden": 68,
+      "Indice_Validation": 497,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 46.673591
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 0,
+      "Indice_Validation": 2088,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 48.432215
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 1,
+      "Indice_Validation": 608,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 47.743023
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 2,
+      "Indice_Validation": 2096,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 49.518965
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 3,
+      "Indice_Validation": 2050,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 49.614751
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 4,
+      "Indice_Validation": 674,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 47.330423
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 5,
+      "Indice_Validation": 251,
+      "Etiqueta": 2,
+      "Prediccion": 2,
+      "Latencia_ms": 45.455253
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 6,
+      "Indice_Validation": 639,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 45.170257
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 7,
+      "Indice_Validation": 139,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 45.381246
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 8,
+      "Indice_Validation": 1560,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 45.019916
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 9,
+      "Indice_Validation": 619,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 45.513239
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 10,
+      "Indice_Validation": 697,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 47.338757
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 11,
+      "Indice_Validation": 984,
+      "Etiqueta": 11,
+      "Prediccion": 3,
+      "Latencia_ms": 45.746827
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 12,
+      "Indice_Validation": 601,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 44.861015
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 13,
+      "Indice_Validation": 896,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 45.853603
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 14,
+      "Indice_Validation": 1046,
+      "Etiqueta": 11,
+      "Prediccion": 3,
+      "Latencia_ms": 45.299639
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 15,
+      "Indice_Validation": 821,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 44.473766
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 16,
+      "Indice_Validation": 1707,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 46.09822
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 17,
+      "Indice_Validation": 226,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 44.863405
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 18,
+      "Indice_Validation": 405,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 45.387925
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 19,
+      "Indice_Validation": 1818,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 44.741968
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 20,
+      "Indice_Validation": 1213,
+      "Etiqueta": 13,
+      "Prediccion": 13,
+      "Latencia_ms": 45.083851
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 21,
+      "Indice_Validation": 1728,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 44.958726
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 22,
+      "Indice_Validation": 497,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 45.150871
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 23,
+      "Indice_Validation": 214,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 46.831969
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 24,
+      "Indice_Validation": 472,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 45.524721
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 25,
+      "Indice_Validation": 514,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 45.231989
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 26,
+      "Indice_Validation": 627,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 44.930246
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 27,
+      "Indice_Validation": 1737,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 47.471486
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 28,
+      "Indice_Validation": 2064,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 46.502545
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 29,
+      "Indice_Validation": 228,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 46.224698
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 30,
+      "Indice_Validation": 1159,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 46.283149
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 31,
+      "Indice_Validation": 1935,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 44.676056
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 32,
+      "Indice_Validation": 164,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 44.950242
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 33,
+      "Indice_Validation": 914,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 45.106271
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 34,
+      "Indice_Validation": 1723,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 46.512181
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 35,
+      "Indice_Validation": 1291,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 46.613772
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 36,
+      "Indice_Validation": 1985,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 43.749996
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 37,
+      "Indice_Validation": 1995,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 43.680964
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 38,
+      "Indice_Validation": 1410,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 45.518622
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 39,
+      "Indice_Validation": 1131,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 43.193467
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 40,
+      "Indice_Validation": 1822,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 46.394249
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 41,
+      "Indice_Validation": 1247,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 46.301606
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 42,
+      "Indice_Validation": 813,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 46.151182
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 43,
+      "Indice_Validation": 1191,
+      "Etiqueta": 13,
+      "Prediccion": 18,
+      "Latencia_ms": 44.304312
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 44,
+      "Indice_Validation": 1613,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 44.800018
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 45,
+      "Indice_Validation": 1426,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 46.815805
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 46,
+      "Indice_Validation": 867,
+      "Etiqueta": 9,
+      "Prediccion": 9,
+      "Latencia_ms": 44.909983
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 47,
+      "Indice_Validation": 998,
+      "Etiqueta": 11,
+      "Prediccion": 11,
+      "Latencia_ms": 44.750834
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 48,
+      "Indice_Validation": 875,
+      "Etiqueta": 9,
+      "Prediccion": 9,
+      "Latencia_ms": 43.570078
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 49,
+      "Indice_Validation": 1194,
+      "Etiqueta": 13,
+      "Prediccion": 13,
+      "Latencia_ms": 46.378265
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 50,
+      "Indice_Validation": 282,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 44.147913
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 51,
+      "Indice_Validation": 2043,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 44.476852
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 52,
+      "Indice_Validation": 256,
+      "Etiqueta": 2,
+      "Prediccion": 15,
+      "Latencia_ms": 44.851365
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 53,
+      "Indice_Validation": 2076,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 46.896729
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 54,
+      "Indice_Validation": 18,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 44.537305
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 55,
+      "Indice_Validation": 874,
+      "Etiqueta": 9,
+      "Prediccion": 9,
+      "Latencia_ms": 44.836278
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 56,
+      "Indice_Validation": 245,
+      "Etiqueta": 2,
+      "Prediccion": 2,
+      "Latencia_ms": 44.742873
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 57,
+      "Indice_Validation": 1871,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 45.354715
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 58,
+      "Indice_Validation": 1878,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 44.603182
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 59,
+      "Indice_Validation": 594,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 44.358904
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 60,
+      "Indice_Validation": 354,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 46.970931
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 61,
+      "Indice_Validation": 1996,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 46.57044
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 62,
+      "Indice_Validation": 727,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 45.983016
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 63,
+      "Indice_Validation": 1448,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 45.751696
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 64,
+      "Indice_Validation": 701,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 44.932327
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 65,
+      "Indice_Validation": 952,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 46.567496
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 66,
+      "Indice_Validation": 1172,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 47.592612
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 67,
+      "Indice_Validation": 1342,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 44.513301
+    },
+    {
+      "Experimento": "E04_original_42",
+      "Ronda": 3,
+      "Orden": 68,
+      "Indice_Validation": 1784,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 45.606745
+    }
+  ]
+}

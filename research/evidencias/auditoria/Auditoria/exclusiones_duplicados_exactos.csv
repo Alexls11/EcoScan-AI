@@ -1,0 +1,16 @@
+Categoria,Archivo,Ruta,Ancho,Alto,Formato,Modo,SHA256,Estado,Error,Motivo_Exclusion
+Mobile,mobile_0504.jpg,Mobile/mobile_0504.jpg,512,512,JPEG,RGB,9927f7e06f60f2c27c5525f0baaa2a7de351aa09c5dc4050e972135e801a47be,Valida,,Duplicado exacto
+Mobile,mobile_0506.jpg,Mobile/mobile_0506.jpg,512,512,JPEG,RGB,c56b4a42ebecffef5b8c8d1c7183ebfee819fe55c34deb9ac37789730411cb9c,Valida,,Duplicado exacto
+Remote,remote_0178.jpg,Remote/remote_0178.jpg,4160,1952,JPEG,RGB,e78532e2da272564f30190d47d507954cd6f8e8cc3441185cd1a8a2041236701,Valida,,Duplicado exacto
+Remote,remote_0202.jpg,Remote/remote_0202.jpg,1952,4160,JPEG,RGB,9419f37a5f92b32b2a49c6204472e2624f3e0fedca26e20e19168ed2f2e4eee4,Valida,,Duplicado exacto
+Remote,remote_0204.jpg,Remote/remote_0204.jpg,1952,4160,JPEG,RGB,15455d4c6f4af46dd52d301fdeecf16920faf404acee4891eab09bd0151dd875,Valida,,Duplicado exacto
+Remote,remote_0206.jpg,Remote/remote_0206.jpg,1952,4160,JPEG,RGB,6aa33d9526f195a1c47c7b9b26ba104b52e16b030eca779db866aa6b70e1aa12,Valida,,Duplicado exacto
+Remote,remote_0216.jpg,Remote/remote_0216.jpg,1952,4160,JPEG,RGB,70509cb04fddaee5eb0409ace1120ab30cbdae928ac0e75005df98f42ef466b5,Valida,,Duplicado exacto
+Remote,remote_0222.jpg,Remote/remote_0222.jpg,1952,4160,JPEG,RGB,6eddfc6293c8b4af0e66e7cb202579e6620d6dfffdc331ebecbd1643ac7a0cf3,Valida,,Duplicado exacto
+Remote,remote_0248.jpg,Remote/remote_0248.jpg,1952,4160,JPEG,RGB,f26ae21b6526ff39b6c789462b0b0bbe347e40062ea2b801c25f43a5f174efe2,Valida,,Duplicado exacto
+Remote,remote_0250.jpg,Remote/remote_0250.jpg,1952,4160,JPEG,RGB,0e571261b93ca319d6f9fb2811758bacc135744ccec7efb6fc2629978443a040,Valida,,Duplicado exacto
+Remote,remote_0528.jpg,Remote/remote_0528.jpg,1952,4160,JPEG,RGB,b8a58b8e47bd1c874d8092a481e75fe123f9b1a836367d28247e0a1606d88f9e,Valida,,Duplicado exacto
+Remote,remote_0529.jpg,Remote/remote_0529.jpg,1952,4160,JPEG,RGB,f4b49a2df06e9400228a29ccc97989f6c2ae1aa095ae1f25fdeca14cf85132f2,Valida,,Duplicado exacto
+Remote,remote_0530.jpg,Remote/remote_0530.jpg,1952,4160,JPEG,RGB,347ceb58234343ec2a8396ca8a912728e97d6ca91386bc57b1d9ab4a2d5c94e9,Valida,,Duplicado exacto
+Remote,remote_0531.jpg,Remote/remote_0531.jpg,1952,4160,JPEG,RGB,0bf1343ef1e2fce87f88ac3ca6338cb028062080861cef57ccaa2520ddedc5d1,Valida,,Duplicado exacto
+Remote,remote_0532.jpg,Remote/remote_0532.jpg,1952,4160,JPEG,RGB,18ce4540a24df725a24623c7ab11feda25f3bfbca8c3c0dd8b4f6e9ee254850e,Valida,,Duplicado exacto

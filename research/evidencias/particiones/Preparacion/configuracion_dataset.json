@@ -1,0 +1,18 @@
+{
+    "Proyecto": "EcoScan AI",
+    "Dataset": "ETID-v2",
+    "DOI": "10.17632/bndsgcspbx.2",
+    "Semilla": 42,
+    "Distribuciones_evaluadas": 500,
+    "Error_distribucion": 0.007468617724571391,
+    "Imagenes_originales": 14055,
+    "Imagenes_auditadas": 14040,
+    "Categorias": 23,
+    "Grupos": 13145,
+    "Train": 9828,
+    "Validation": 2106,
+    "Test": 2106,
+    "Grupos_compartidos": 0,
+    "Hashes_compartidos": 0,
+    "SHA256_inventario": "e6e24355e603109ac7d000dfbd190510e969280856b5f14d42cdcdd2b88e6feb"
+}

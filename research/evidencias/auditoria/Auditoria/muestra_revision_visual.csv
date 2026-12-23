@@ -1,0 +1,19 @@
+Categoria_A,Ruta_A,Categoria_B,Ruta_B,Distancia_Hamming,Misma_Categoria
+Remote,Remote/remote_0187.jpg,Remote,Remote/remote_0457.jpg,0,True
+Remote,Remote/remote_0042.jpg,Remote,Remote/remote_0199.jpg,0,True
+Battery,Battery/battery_1408.jpg,Battery,Battery/battery_1409.jpg,0,True
+LED,LED/led_0001.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,0,False
+Battery,Battery/battery_1407.jpg,PCB,PCB/pcb_1130.jpg,0,False
+Battery,Battery/battery_1376.jpg,Cable,Cable/cable_0175.jpg,0,False
+Battery,Battery/battery_1404.jpg,Battery,Battery/battery_1410.jpg,2,True
+Diode,Diode/diode_0213.jpg,Diode,Diode/diode_0214.jpg,2,True
+Headphone,Headphone/headphone_0852.jpg,Headphone,Headphone/headphone_0861.jpg,2,True
+Diode,Diode/diode_0057.jpg,Resistor,Resistor/resistor_0101.jpg,2,False
+Battery,Battery/battery_1410.jpg,PCB,PCB/pcb_1127.jpg,2,False
+Battery,Battery/battery_1383.jpg,PCB,PCB/pcb_1136.jpg,2,False
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0004.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0026.jpg,4,True
+Headphone,Headphone/headphone_0104.jpg,Headphone,Headphone/headphone_0858.jpg,4,True
+Transistor,Transistor/transistor_0152.jpg,Transistor,Transistor/transistor_0164.jpg,4,True
+Battery,Battery/battery_1388.jpg,Mobile,Mobile/mobile_1074.jpg,4,False
+Battery,Battery/battery_1378.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Battery,Battery/battery_1405.jpg,Mobile,Mobile/mobile_1048.jpg,4,False

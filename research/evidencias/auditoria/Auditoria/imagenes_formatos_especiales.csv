@@ -1,0 +1,4 @@
+Categoria,Archivo,Ruta,Ancho,Alto,Formato,Modo,SHA256,Estado,Error
+Cable,cable_0161.png,Cable/cable_0161.png,4608,2592,PNG,RGBA,db5bf5b16a48d15ad1b48a79ea21f9e8ec1aba1a203e96ec7d62c83ef67c1472,Valida,
+Laptop,laptop_0520.png,Laptop/laptop_0520.png,4608,2592,PNG,RGBA,6e7afbcdcc6c91e89365d191f977f2d2c4fc44397f81839b30603ad692004e01,Valida,
+Laptop,laptop_0524.png,Laptop/laptop_0524.png,4608,2592,PNG,RGBA,4d505f7bf0357265d2d9241473dbfb4165b2df79dc4193dfee00ddd7de034c67,Valida,

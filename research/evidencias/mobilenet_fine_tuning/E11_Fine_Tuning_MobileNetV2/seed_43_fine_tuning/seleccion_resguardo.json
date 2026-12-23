@@ -1,0 +1,7 @@
+{
+  "origen": "E11",
+  "modelo": "/kaggle/working/E11_Fine_Tuning_MobileNetV2/seed_43_fine_tuning/mejor_modelo.keras",
+  "sha256": "1b4e12ba3a4da111140480c889ad20bf6bcd61a5b5c80c742fc739e9905466e4",
+  "F1_Macro": 0.9520229881994559,
+  "test_evaluado": false
+}

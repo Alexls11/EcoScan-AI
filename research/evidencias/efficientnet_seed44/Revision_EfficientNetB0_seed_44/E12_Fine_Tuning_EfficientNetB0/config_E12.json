@@ -1,0 +1,33 @@
+{
+  "experimento": "E12",
+  "arquitectura": "EfficientNetB0",
+  "semillas": [
+    44
+  ],
+  "brazos": [
+    "frozen_continuation",
+    "fine_tuning"
+  ],
+  "origen": "E04 mejor checkpoint",
+  "sha256_parent": "b8a2e5441e26848f55657105270bf01c9b77704d705a118f8853f49b77a9a909",
+  "sha256_resultado_E04": "3e5fcfd86edd2fb6cb6b06f8b0650824fc466d9167bf0a79b8c1a78d925599bf",
+  "lr": 1e-05,
+  "epoch_max": 20,
+  "patience": 5,
+  "batch": 32,
+  "monitor": "val_f1_macro",
+  "last_layers": 30,
+  "batch_normalization_congelada": true,
+  "optimizer": "Adam nuevo por brazo",
+  "loss": "SparseCategoricalCrossentropy",
+  "class_weights": null,
+  "muestreo": "natural",
+  "test_evaluado": false,
+  "muestras_por_epoca": 9828,
+  "pasos_por_epoca": 308,
+  "parametros_entrenables": {
+    "frozen_continuation": 166935,
+    "fine_tuning": 1650295
+  },
+  "nota": "Una semilla adicional; integrar con 42 y la otra r\u00e9plica antes de estimar variabilidad. No se modifican los finalistas hist\u00f3ricos."
+}

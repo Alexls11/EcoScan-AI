@@ -1,0 +1,24 @@
+Categoria,Original,Auditado,Excluidas,Porcentaje_Retencion
+Battery,1423,1423,0,100.0
+Blood Pressure Monitor,143,143,0,100.0
+Cable,181,181,0,100.0
+Capacitor,1312,1312,0,100.0
+Charger Adaptor,930,930,0,100.0
+Digital Oscilloscope,197,197,0,100.0
+Diode,407,407,0,100.0
+Flashdrive,188,188,0,100.0
+Headphone,1111,1111,0,100.0
+IC,111,111,0,100.0
+Keyboard,686,686,0,100.0
+LED,997,997,0,100.0
+Laptop,524,524,0,100.0
+Light Bulb,201,201,0,100.0
+Mobile,1120,1118,2,99.82
+Mouse,1092,1092,0,100.0
+PCB,1143,1143,0,100.0
+Photovoltaic Panel,157,157,0,100.0
+Remote,569,556,13,97.72
+Resistor,808,808,0,100.0
+Smoke Detector,138,138,0,100.0
+Transistor,365,365,0,100.0
+Variable Resistor,252,252,0,100.0

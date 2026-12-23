@@ -1,0 +1,24 @@
+Categoria,Train,Validation,Test,Total
+Battery,996,213,214,1423
+Blood Pressure Monitor,104,20,19,143
+Cable,127,25,29,181
+Capacitor,933,190,189,1312
+Charger Adaptor,669,134,127,930
+Digital Oscilloscope,140,32,25,197
+Diode,283,59,65,407
+Flashdrive,128,29,31,188
+Headphone,766,159,186,1111
+IC,83,16,12,111
+Keyboard,476,102,108,686
+LED,717,125,155,997
+Laptop,371,76,77,524
+Light Bulb,130,38,33,201
+Mobile,778,158,182,1118
+Mouse,771,154,167,1092
+PCB,804,191,148,1143
+Photovoltaic Panel,112,25,20,157
+Remote,379,91,86,556
+Resistor,550,145,113,808
+Smoke Detector,99,18,21,138
+Transistor,238,66,61,365
+Variable Resistor,174,40,38,252

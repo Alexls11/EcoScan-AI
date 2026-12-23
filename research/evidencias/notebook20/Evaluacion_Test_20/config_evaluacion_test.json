@@ -1,0 +1,40 @@
+{
+  "principal": "E12_fine_tuning_42",
+  "comparador": "E11_fine_tuning_42",
+  "semilla_fija": 42,
+  "test_evaluado": true,
+  "n_test": 2106,
+  "grupos_test": 1981,
+  "sha256_test_csv": "967bec6faaeb39c4a4ac24d59b5083c627f66cbf002f8eb65eadd52482d945a1",
+  "sha256_inventario": "e6e24355e603109ac7d000dfbd190510e969280856b5f14d42cdcdd2b88e6feb",
+  "sha256_manifest": "929ec2078a8f11ff76ed05ddddc9071b1790ce58655769b07c0275afdfed655a",
+  "sha256_seleccion_pre_test": "d8cac59f4087e5bc2823793c6d0d60d338e1c33351aefd45f282a9a24bcb573d",
+  "modelos": {
+    "E11_fine_tuning_42": {
+      "ID": "E11_fine_tuning_42",
+      "ruta_relativa": "notebooks/alexlopintasoel/fine-tuning-por-replantear-evaluaci-n-estad-stica/E11_Fine_Tuning_MobileNetV2/seed_42_fine_tuning/mejor_modelo.keras",
+      "sha256": "c3bffa5d7dd55e9b92c720c24ebdfb497d128bf8ab21e088ff75825e71719e9e",
+      "F1_Validation": 0.9554170312026965,
+      "latencia_mediana_ms": 29.260275
+    },
+    "E12_fine_tuning_42": {
+      "ID": "E12_fine_tuning_42",
+      "ruta_relativa": "notebooks/alexlopintasoel/18-e12-fine-tuning-efficientnetb0/E12_Fine_Tuning_EfficientNetB0/seed_42_fine_tuning/mejor_modelo.keras",
+      "sha256": "d6ca37c80575161b49333b870f3b60e7c7d44baf3ad45b6905232970937d268c",
+      "F1_Validation": 0.9713275998348566,
+      "latencia_mediana_ms": 46.067536
+    }
+  },
+  "entrenamientos_nuevos": 0,
+  "seleccion_modificada": false,
+  "preprocesamiento": "RGB float32, resize_with_pad bilinear antialias=True, clip 0–255, 224x224, sin aumento",
+  "equivalencia_validation_max_abs": 0.0,
+  "batch": 32,
+  "tensorflow": "2.21.0",
+  "keras": "3.13.2",
+  "python": "3.13.18",
+  "dispositivo": "CPU",
+  "bootstrap_seed": 20261211,
+  "bootstrap_replicas_validas": 1000,
+  "limitaciones": "Modelos fijos semilla 42; bootstrap por grupos no representa variación de entrenamientos; Test no se usa para reseleccionar. Latencia medida en 19."
+}

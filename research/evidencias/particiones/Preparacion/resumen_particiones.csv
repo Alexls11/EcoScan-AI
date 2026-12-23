@@ -1,0 +1,4 @@
+Particion,Imagenes,Porcentaje
+Train,9828,70.0
+Validation,2106,15.0
+Test,2106,15.0

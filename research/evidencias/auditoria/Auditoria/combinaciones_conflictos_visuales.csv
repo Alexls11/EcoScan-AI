@@ -1,0 +1,53 @@
+Categoria_A,Categoria_B,Cantidad_Pares
+Battery,PCB,305
+Battery,Mobile,90
+Battery,Cable,54
+Cable,PCB,29
+Mobile,PCB,22
+Battery,Variable Resistor,21
+Battery,Resistor,21
+Battery,LED,20
+Capacitor,Transistor,15
+PCB,Resistor,11
+Cable,Mobile,9
+Battery,Mouse,9
+PCB,Variable Resistor,9
+LED,PCB,9
+Capacitor,IC,8
+IC,Transistor,8
+Mobile,Mouse,7
+Battery,Capacitor,6
+Capacitor,PCB,5
+Battery,Transistor,4
+Battery,Charger Adaptor,3
+Diode,LED,3
+Charger Adaptor,PCB,3
+Headphone,Transistor,3
+Cable,Charger Adaptor,3
+Battery,Headphone,2
+Cable,LED,2
+Cable,Resistor,2
+Capacitor,Headphone,2
+Mouse,PCB,2
+Mobile,Variable Resistor,2
+LED,Mobile,2
+Keyboard,Laptop,2
+Capacitor,LED,2
+Capacitor,Charger Adaptor,2
+Cable,Variable Resistor,2
+Cable,Mouse,1
+Cable,Capacitor,1
+Battery,Light Bulb,1
+Battery,Diode,1
+Diode,Transistor,1
+Diode,Resistor,1
+Diode,Mouse,1
+Capacitor,Mouse,1
+LED,Variable Resistor,1
+Light Bulb,Variable Resistor,1
+LED,Resistor,1
+LED,Transistor,1
+Mobile,Resistor,1
+Mobile,Transistor,1
+Resistor,Transistor,1
+Resistor,Variable Resistor,1

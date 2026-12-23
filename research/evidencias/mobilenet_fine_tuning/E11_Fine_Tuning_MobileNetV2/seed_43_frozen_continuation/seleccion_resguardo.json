@@ -1,0 +1,7 @@
+{
+  "origen": "E06",
+  "modelo": "/kaggle/input/notebooks/alexlopintasoel/12-e06-class-weights-mobilenetv2/E06_Class_Weights_MobileNetV2/seed_43_control/mejor_modelo.keras",
+  "sha256": "2f5f8c8ff12dcdad90c159314f2e28ad1a225b3101621864b71c8600c3f6430a",
+  "F1_Macro": 0.9310301242145048,
+  "test_evaluado": false
+}

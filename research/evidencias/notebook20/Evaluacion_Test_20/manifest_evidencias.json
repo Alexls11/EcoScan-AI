@@ -1,0 +1,22 @@
+{
+  "aciertos_emparejados.json": "6ab59b1b770abdbcc5a5376a6f0ede9f4c0f847087b877071c41077b34b2fa8e",
+  "bootstrap_test.csv": "5d28ef09ec3e773eeadfe328a7f43dc6f975f1a860052da3e4e2bbfe73033d18",
+  "config_evaluacion_test.json": "746150c0dc8d60878d30b33d5169a36147f9d3fe8c29290abdd362960a957f4e",
+  "confusion_E11_fine_tuning_42_conteos.png": "bdd53fc3ef928b8c83e6c5dac4250b3e52b3b6f04b27d88c957e4e8b9c495b5c",
+  "confusion_E11_fine_tuning_42_normalizada.png": "85eabd6f5c16ed7eaa082ae30c0f04a5824b8c63dd9a86ea6a09516bb764a778",
+  "confusion_E12_fine_tuning_42_conteos.png": "7a1e395a44661a0c1cbb7a91764feb2746cee871d0150c06298732b239fbe75a",
+  "confusion_E12_fine_tuning_42_normalizada.png": "ebcbee721361e0f09f6d74cc7a8a7e9fc308464aa034cbaf80318d3b4fd7571c",
+  "intervalos_test.csv": "577cd95887f53d4cd304a64f669ad58648a09859f228acb118b74819cff67917",
+  "matriz_confusion_E11_fine_tuning_42.csv": "4f410b16cfe2618d06e3ca85dfd0f156b124e8642cd48f13615c49a2baa36e83",
+  "matriz_confusion_E12_fine_tuning_42.csv": "9e82934fc7fcb91e7849fdddfd34fddb1405a5494e7782443ee10146785f3c3b",
+  "metricas_clase_E11_fine_tuning_42.csv": "77705a4326b1466627c44f4674a778ada706a1c82f1ae2c1e43141d3de3e1510",
+  "metricas_clase_E12_fine_tuning_42.csv": "c44332d419ec614fbe14e2cf76c1aec52f24d3d7b97e2e75eaec6d531801a4f6",
+  "metricas_por_categoria_test.csv": "2f8502abf6ec81aef3382550ea8ceb0e70509b4744ba4d56b0d5acee0aa9a974",
+  "predicciones_E11_fine_tuning_42.csv": "c0483aa02ea21ad2e1d4ebe84c0f9bf8b239d3fa381e94f22d62ae2932353ac5",
+  "predicciones_E12_fine_tuning_42.csv": "9a87d6110bd669020d228fe2cb0b043e0f86d8784c56c4769d1d277fe39552db",
+  "probabilidades_E11_fine_tuning_42.npy": "6fab7e91a923cf7ee6c5d98bc18feb36efbc9d087511d33d9f4aa38a46da68bc",
+  "probabilidades_E12_fine_tuning_42.npy": "b8531780f2a0dc8d676cdfc610856ad013ccfd3209955aa571d5264575a67a04",
+  "resultados_test.csv": "aba47a308db92475f47aa1536b30170985a42dd1546fea953bbb9f90ac3fa638",
+  "seleccion_pre_test_original.json": "d8cac59f4087e5bc2823793c6d0d60d338e1c33351aefd45f282a9a24bcb573d",
+  "test_iniciado.json": "ca095bcd670089999d184b749bf4813ffd885a64474fda84a35ff8a32e236344"
+}

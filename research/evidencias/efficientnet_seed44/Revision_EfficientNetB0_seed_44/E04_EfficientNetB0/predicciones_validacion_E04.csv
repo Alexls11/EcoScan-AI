@@ -1,0 +1,2107 @@
+Ruta,Categoria,Etiqueta,Grupo,Etiqueta_Predicha,Categoria_Predicha,Confianza,Correcto
+Battery/battery_0002.jpg,Battery,0,G00002,0,Battery,0.847637,True
+Battery/battery_0006.jpg,Battery,0,G00006,14,Mobile,0.6379147,False
+Battery/battery_0011.jpg,Battery,0,G00011,0,Battery,0.9875738,True
+Battery/battery_0016.jpg,Battery,0,G00016,0,Battery,0.9811979,True
+Battery/battery_0021.jpg,Battery,0,G00021,0,Battery,0.98844284,True
+Battery/battery_0022.jpg,Battery,0,G00022,0,Battery,0.9941671,True
+Battery/battery_0024.jpg,Battery,0,G00024,0,Battery,0.98972076,True
+Battery/battery_0028.jpg,Battery,0,G00028,0,Battery,0.9581918,True
+Battery/battery_0030.jpg,Battery,0,G00030,0,Battery,0.9028103,True
+Battery/battery_0031.jpg,Battery,0,G00031,0,Battery,0.9537424,True
+Battery/battery_0038.jpg,Battery,0,G00038,3,Capacitor,0.47246003,False
+Battery/battery_0041.jpg,Battery,0,G00041,7,Flashdrive,0.89113563,False
+Battery/battery_0052.jpg,Battery,0,G00052,0,Battery,0.8071237,True
+Battery/battery_0056.jpg,Battery,0,G00056,7,Flashdrive,0.75213146,False
+Battery/battery_0058.jpg,Battery,0,G00058,0,Battery,0.994294,True
+Battery/battery_0061.jpg,Battery,0,G00061,0,Battery,0.9995727,True
+Battery/battery_0081.jpg,Battery,0,G00081,0,Battery,0.9639857,True
+Battery/battery_0085.jpg,Battery,0,G00085,0,Battery,0.99834466,True
+Battery/battery_0087.jpg,Battery,0,G00087,0,Battery,0.99920636,True
+Battery/battery_0092.jpg,Battery,0,G00092,0,Battery,0.999602,True
+Battery/battery_0097.jpg,Battery,0,G00097,0,Battery,0.99918956,True
+Battery/battery_0100.jpg,Battery,0,G00100,0,Battery,0.9958508,True
+Battery/battery_0103.jpg,Battery,0,G00103,0,Battery,0.9972324,True
+Battery/battery_0110.jpg,Battery,0,G00110,0,Battery,0.9996724,True
+Battery/battery_0113.jpg,Battery,0,G00113,0,Battery,0.99937314,True
+Battery/battery_0120.jpg,Battery,0,G00120,0,Battery,0.9995796,True
+Battery/battery_0124.jpg,Battery,0,G00124,0,Battery,0.9953159,True
+Battery/battery_0125.jpg,Battery,0,G00125,0,Battery,0.99989355,True
+Battery/battery_0126.jpg,Battery,0,G00126,0,Battery,0.9833528,True
+Battery/battery_0129.jpg,Battery,0,G00129,0,Battery,0.999067,True
+Battery/battery_0157.jpg,Battery,0,G00157,0,Battery,0.9999343,True
+Battery/battery_0159.jpg,Battery,0,G00159,0,Battery,0.9996458,True
+Battery/battery_0171.jpg,Battery,0,G00171,0,Battery,0.9995999,True
+Battery/battery_0181.jpg,Battery,0,G00181,0,Battery,0.9998361,True
+Battery/battery_0182.jpg,Battery,0,G00182,0,Battery,0.9995165,True
+Battery/battery_0186.jpg,Battery,0,G00186,0,Battery,0.99973255,True
+Battery/battery_0194.jpg,Battery,0,G00194,0,Battery,0.9973392,True
+Battery/battery_0207.jpg,Battery,0,G00207,0,Battery,0.9843598,True
+Battery/battery_0217.jpg,Battery,0,G00217,0,Battery,0.9443827,True
+Battery/battery_0227.jpg,Battery,0,G00227,0,Battery,0.98434746,True
+Battery/battery_0231.jpg,Battery,0,G00231,0,Battery,0.9976967,True
+Battery/battery_0233.jpg,Battery,0,G00233,0,Battery,0.99960643,True
+Battery/battery_0234.jpg,Battery,0,G00234,0,Battery,0.995992,True
+Battery/battery_0237.jpg,Battery,0,G00237,0,Battery,0.99928313,True
+Battery/battery_0238.jpg,Battery,0,G00238,0,Battery,0.9981421,True
+Battery/battery_0239.jpg,Battery,0,G00239,0,Battery,0.99885035,True
+Battery/battery_0252.jpg,Battery,0,G00252,0,Battery,0.99424237,True
+Battery/battery_0258.jpg,Battery,0,G00258,0,Battery,0.9888453,True
+Battery/battery_0263.jpg,Battery,0,G00263,0,Battery,0.9990368,True
+Battery/battery_0269.jpg,Battery,0,G00269,0,Battery,0.89751273,True
+Battery/battery_0293.jpg,Battery,0,G00293,0,Battery,0.9948354,True
+Battery/battery_0310.jpg,Battery,0,G00310,0,Battery,0.99587065,True
+Battery/battery_0317.jpg,Battery,0,G00317,0,Battery,0.98973197,True
+Battery/battery_0325.jpg,Battery,0,G00325,0,Battery,0.9976705,True
+Battery/battery_0333.jpg,Battery,0,G00333,0,Battery,0.97415936,True
+Battery/battery_0338.jpg,Battery,0,G00338,0,Battery,0.99792093,True
+Battery/battery_0346.jpg,Battery,0,G00346,0,Battery,0.9954489,True
+Battery/battery_0373.jpg,Battery,0,G00373,0,Battery,0.9949419,True
+Battery/battery_0374.jpg,Battery,0,G00374,0,Battery,0.96576625,True
+Battery/battery_0388.jpg,Battery,0,G00388,0,Battery,0.9997819,True
+Battery/battery_0402.jpg,Battery,0,G00402,0,Battery,0.9792429,True
+Battery/battery_0410.jpg,Battery,0,G00410,0,Battery,0.91942585,True
+Battery/battery_0416.jpg,Battery,0,G00416,0,Battery,0.9993918,True
+Battery/battery_0427.jpg,Battery,0,G00427,0,Battery,0.997575,True
+Battery/battery_0430.jpg,Battery,0,G00430,0,Battery,0.9967784,True
+Battery/battery_0432.jpg,Battery,0,G00432,0,Battery,0.9997327,True
+Battery/battery_0433.jpg,Battery,0,G00433,0,Battery,0.998796,True
+Battery/battery_0437.jpg,Battery,0,G00437,0,Battery,0.9981547,True
+Battery/battery_0438.jpg,Battery,0,G00438,0,Battery,0.99955815,True
+Battery/battery_0441.jpg,Battery,0,G00441,0,Battery,0.9986156,True
+Battery/battery_0458.jpg,Battery,0,G00457,0,Battery,0.99915874,True
+Battery/battery_0469.jpg,Battery,0,G00468,0,Battery,0.9975915,True
+Battery/battery_0485.jpg,Battery,0,G00484,0,Battery,0.9996799,True
+Battery/battery_0494.jpg,Battery,0,G00493,0,Battery,0.9988493,True
+Battery/battery_0497.jpg,Battery,0,G00496,0,Battery,0.9998254,True
+Battery/battery_0504.jpg,Battery,0,G00503,0,Battery,0.99971586,True
+Battery/battery_0505.jpg,Battery,0,G00504,0,Battery,0.9998648,True
+Battery/battery_0507.jpg,Battery,0,G00506,0,Battery,0.9835445,True
+Battery/battery_0512.jpg,Battery,0,G00511,0,Battery,0.99314404,True
+Battery/battery_0519.jpg,Battery,0,G00518,0,Battery,0.9998715,True
+Battery/battery_0520.jpg,Battery,0,G00519,0,Battery,0.99986744,True
+Battery/battery_0521.jpg,Battery,0,G00520,0,Battery,0.99901795,True
+Battery/battery_0562.jpg,Battery,0,G00561,0,Battery,0.99997056,True
+Battery/battery_0567.jpg,Battery,0,G00566,0,Battery,0.99765515,True
+Battery/battery_0569.jpg,Battery,0,G00568,0,Battery,0.9999169,True
+Battery/battery_0575.jpg,Battery,0,G00574,0,Battery,0.9992355,True
+Battery/battery_0578.jpg,Battery,0,G00577,0,Battery,0.9706735,True
+Battery/battery_0583.jpg,Battery,0,G00582,0,Battery,0.991831,True
+Battery/battery_0588.jpg,Battery,0,G00587,0,Battery,0.9999317,True
+Battery/battery_0590.jpg,Battery,0,G00589,0,Battery,0.99898165,True
+Battery/battery_0591.jpg,Battery,0,G00590,0,Battery,0.9984383,True
+Battery/battery_0592.jpg,Battery,0,G00591,0,Battery,0.9990289,True
+Battery/battery_0602.jpg,Battery,0,G00601,0,Battery,0.99937433,True
+Battery/battery_0606.jpg,Battery,0,G00605,0,Battery,0.9998191,True
+Battery/battery_0608.jpg,Battery,0,G00607,0,Battery,0.9991786,True
+Battery/battery_0609.jpg,Battery,0,G00608,0,Battery,0.9997689,True
+Battery/battery_0612.jpg,Battery,0,G00611,0,Battery,0.9865522,True
+Battery/battery_0627.jpg,Battery,0,G00626,0,Battery,0.99747866,True
+Battery/battery_0640.jpg,Battery,0,G00639,0,Battery,0.9995629,True
+Battery/battery_0648.jpg,Battery,0,G00647,0,Battery,0.9991523,True
+Battery/battery_0656.jpg,Battery,0,G00655,0,Battery,0.9996586,True
+Battery/battery_0657.jpg,Battery,0,G00656,0,Battery,0.98642194,True
+Battery/battery_0668.jpg,Battery,0,G00667,0,Battery,0.9994875,True
+Battery/battery_0672.jpg,Battery,0,G00671,0,Battery,0.99945074,True
+Battery/battery_0676.jpg,Battery,0,G00675,0,Battery,0.9987429,True
+Battery/battery_0699.jpg,Battery,0,G00698,0,Battery,0.9998578,True
+Battery/battery_0700.jpg,Battery,0,G00699,0,Battery,0.99991894,True
+Battery/battery_0701.jpg,Battery,0,G00700,0,Battery,0.9985996,True
+Battery/battery_0712.jpg,Battery,0,G00711,0,Battery,0.99899596,True
+Battery/battery_0715.jpg,Battery,0,G00714,0,Battery,0.9740617,True
+Battery/battery_0716.jpg,Battery,0,G00715,0,Battery,0.9873863,True
+Battery/battery_0717.jpg,Battery,0,G00716,0,Battery,0.9991241,True
+Battery/battery_0722.jpg,Battery,0,G00721,0,Battery,0.9997161,True
+Battery/battery_0730.jpg,Battery,0,G00729,0,Battery,0.9983076,True
+Battery/battery_0735.jpg,Battery,0,G00734,0,Battery,0.9912854,True
+Battery/battery_0737.jpg,Battery,0,G00736,0,Battery,0.9957125,True
+Battery/battery_0752.jpg,Battery,0,G00751,0,Battery,0.9983367,True
+Battery/battery_0763.jpg,Battery,0,G00762,0,Battery,0.9990915,True
+Battery/battery_0769.jpg,Battery,0,G00768,0,Battery,0.99789643,True
+Battery/battery_0772.jpg,Battery,0,G00771,0,Battery,0.99674666,True
+Battery/battery_0775.jpg,Battery,0,G00774,0,Battery,0.99997437,True
+Battery/battery_0779.jpg,Battery,0,G00778,0,Battery,0.99737996,True
+Battery/battery_0796.jpg,Battery,0,G00795,0,Battery,0.9227641,True
+Battery/battery_0800.jpg,Battery,0,G00799,0,Battery,0.99682033,True
+Battery/battery_0802.jpg,Battery,0,G00801,0,Battery,0.98982495,True
+Battery/battery_0806.jpg,Battery,0,G00805,0,Battery,0.99229044,True
+Battery/battery_0807.jpg,Battery,0,G00806,0,Battery,0.9980921,True
+Battery/battery_0809.jpg,Battery,0,G00808,0,Battery,0.99957544,True
+Battery/battery_0810.jpg,Battery,0,G00809,0,Battery,0.9970662,True
+Battery/battery_0811.jpg,Battery,0,G00810,11,LED,0.59090644,False
+Battery/battery_0812.jpg,Battery,0,G00811,0,Battery,0.9970651,True
+Battery/battery_0821.jpg,Battery,0,G00820,0,Battery,0.9454214,True
+Battery/battery_0826.jpg,Battery,0,G00825,0,Battery,0.8339768,True
+Battery/battery_0828.jpg,Battery,0,G00827,0,Battery,0.99917406,True
+Battery/battery_0847.jpg,Battery,0,G00846,0,Battery,0.9965448,True
+Battery/battery_0848.jpg,Battery,0,G00847,0,Battery,0.96470547,True
+Battery/battery_0854.jpg,Battery,0,G00853,0,Battery,0.9929294,True
+Battery/battery_0856.jpg,Battery,0,G00855,0,Battery,0.962947,True
+Battery/battery_0865.jpg,Battery,0,G00864,0,Battery,0.99920315,True
+Battery/battery_0870.jpg,Battery,0,G00869,0,Battery,0.99948573,True
+Battery/battery_0882.jpg,Battery,0,G00881,0,Battery,0.99600756,True
+Battery/battery_0883.jpg,Battery,0,G00882,0,Battery,0.99801815,True
+Battery/battery_0893.jpg,Battery,0,G00892,0,Battery,0.9618425,True
+Battery/battery_0894.jpg,Battery,0,G00893,0,Battery,0.99944276,True
+Battery/battery_0903.jpg,Battery,0,G00902,0,Battery,0.9999192,True
+Battery/battery_0911.jpg,Battery,0,G00910,0,Battery,0.9728333,True
+Battery/battery_0913.jpg,Battery,0,G00912,0,Battery,0.9997209,True
+Battery/battery_0941.jpg,Battery,0,G00940,0,Battery,0.97664195,True
+Battery/battery_0944.jpg,Battery,0,G00943,0,Battery,0.9999037,True
+Battery/battery_0946.jpg,Battery,0,G00945,0,Battery,0.9998462,True
+Battery/battery_0948.jpg,Battery,0,G00947,0,Battery,0.9986966,True
+Battery/battery_0951.jpg,Battery,0,G00950,0,Battery,0.99931514,True
+Battery/battery_0953.jpg,Battery,0,G00952,0,Battery,0.999035,True
+Battery/battery_0964.jpg,Battery,0,G00963,0,Battery,0.9998536,True
+Battery/battery_0965.jpg,Battery,0,G00964,0,Battery,0.9998907,True
+Battery/battery_0973.jpg,Battery,0,G00972,0,Battery,0.99994075,True
+Battery/battery_0977.jpg,Battery,0,G00976,0,Battery,0.9976382,True
+Battery/battery_0982.jpg,Battery,0,G00981,0,Battery,0.98973125,True
+Battery/battery_1001.jpg,Battery,0,G01000,0,Battery,0.99867177,True
+Battery/battery_1005.jpg,Battery,0,G01004,0,Battery,0.9987025,True
+Battery/battery_1018.jpg,Battery,0,G01017,0,Battery,0.994718,True
+Battery/battery_1021.jpg,Battery,0,G01020,0,Battery,0.99905497,True
+Battery/battery_1042.jpg,Battery,0,G01041,0,Battery,0.9994777,True
+Battery/battery_1052.jpg,Battery,0,G01051,0,Battery,0.99542326,True
+Battery/battery_1056.jpg,Battery,0,G01055,0,Battery,0.98783803,True
+Battery/battery_1063.jpg,Battery,0,G01062,0,Battery,0.9930375,True
+Battery/battery_1086.jpg,Battery,0,G01085,0,Battery,0.99172056,True
+Battery/battery_1087.jpg,Battery,0,G01086,0,Battery,0.9742087,True
+Battery/battery_1094.jpg,Battery,0,G01093,0,Battery,0.9925128,True
+Battery/battery_1097.jpg,Battery,0,G01096,0,Battery,0.9954927,True
+Battery/battery_1102.jpg,Battery,0,G01101,0,Battery,0.9979075,True
+Battery/battery_1103.jpg,Battery,0,G01102,0,Battery,0.9871984,True
+Battery/battery_1104.jpg,Battery,0,G01103,0,Battery,0.99916077,True
+Battery/battery_1109.jpg,Battery,0,G01108,0,Battery,0.99444073,True
+Battery/battery_1112.jpg,Battery,0,G01111,0,Battery,0.98880905,True
+Battery/battery_1124.jpg,Battery,0,G01123,0,Battery,0.97729594,True
+Battery/battery_1127.jpg,Battery,0,G01126,0,Battery,0.99931633,True
+Battery/battery_1142.jpg,Battery,0,G01141,0,Battery,0.9961882,True
+Battery/battery_1144.jpg,Battery,0,G01143,0,Battery,0.6060788,True
+Battery/battery_1145.jpg,Battery,0,G01144,0,Battery,0.62074566,True
+Battery/battery_1153.jpg,Battery,0,G01152,0,Battery,0.9847765,True
+Battery/battery_1157.jpg,Battery,0,G01156,0,Battery,0.980224,True
+Battery/battery_1163.jpg,Battery,0,G01162,0,Battery,0.8909383,True
+Battery/battery_1174.jpg,Battery,0,G01173,0,Battery,0.99977404,True
+Battery/battery_1187.jpg,Battery,0,G01186,0,Battery,0.99891174,True
+Battery/battery_1203.jpg,Battery,0,G01202,0,Battery,0.99935025,True
+Battery/battery_1218.jpg,Battery,0,G01217,0,Battery,0.99810106,True
+Battery/battery_1228.jpg,Battery,0,G01227,0,Battery,0.9984793,True
+Battery/battery_1240.jpg,Battery,0,G01239,0,Battery,0.9828273,True
+Battery/battery_1248.jpg,Battery,0,G01246,0,Battery,0.9912149,True
+Battery/battery_1251.jpg,Battery,0,G01249,0,Battery,0.99605054,True
+Battery/battery_1252.jpg,Battery,0,G01250,0,Battery,0.9995633,True
+Battery/battery_1259.jpg,Battery,0,G01257,0,Battery,0.9973974,True
+Battery/battery_1261.jpg,Battery,0,G01259,0,Battery,0.9992323,True
+Battery/battery_1266.jpg,Battery,0,G01264,0,Battery,0.99375844,True
+Battery/battery_1267.jpg,Battery,0,G01265,0,Battery,0.9997502,True
+Battery/battery_1278.jpg,Battery,0,G01276,0,Battery,0.9996321,True
+Battery/battery_1284.jpg,Battery,0,G01282,0,Battery,0.9970842,True
+Battery/battery_1295.jpg,Battery,0,G01293,0,Battery,0.99768746,True
+Battery/battery_1297.jpg,Battery,0,G01295,0,Battery,0.9995384,True
+Battery/battery_1298.jpg,Battery,0,G01296,0,Battery,0.9974166,True
+Battery/battery_1302.jpg,Battery,0,G01300,0,Battery,0.99936134,True
+Battery/battery_1303.jpg,Battery,0,G01301,0,Battery,0.7831245,True
+Battery/battery_1315.jpg,Battery,0,G01313,0,Battery,0.9653797,True
+Battery/battery_1318.jpg,Battery,0,G01316,0,Battery,0.9962624,True
+Battery/battery_1319.jpg,Battery,0,G01317,0,Battery,0.9886001,True
+Battery/battery_1323.jpg,Battery,0,G01321,0,Battery,0.9992161,True
+Battery/battery_1332.jpg,Battery,0,G01330,0,Battery,0.94699377,True
+Battery/battery_1339.jpg,Battery,0,G01337,0,Battery,0.9488502,True
+Battery/battery_1348.jpg,Battery,0,G01346,0,Battery,0.99578637,True
+Battery/battery_1353.jpg,Battery,0,G01351,0,Battery,0.999466,True
+Battery/battery_1356.jpg,Battery,0,G01354,0,Battery,0.9993445,True
+Battery/battery_1365.jpg,Battery,0,G01363,0,Battery,0.99617636,True
+Blood Pressure Monitor/blood_pressure_monitor_0001.jpg,Blood Pressure Monitor,1,G01373,1,Blood Pressure Monitor,0.9973183,True
+Blood Pressure Monitor/blood_pressure_monitor_0006.jpg,Blood Pressure Monitor,1,G01378,1,Blood Pressure Monitor,0.9985513,True
+Blood Pressure Monitor/blood_pressure_monitor_0008.jpg,Blood Pressure Monitor,1,G01433,1,Blood Pressure Monitor,0.99282455,True
+Blood Pressure Monitor/blood_pressure_monitor_0020.jpg,Blood Pressure Monitor,1,G01390,1,Blood Pressure Monitor,0.99883217,True
+Blood Pressure Monitor/blood_pressure_monitor_0027.jpg,Blood Pressure Monitor,1,G01397,1,Blood Pressure Monitor,0.99965143,True
+Blood Pressure Monitor/blood_pressure_monitor_0032.jpg,Blood Pressure Monitor,1,G01402,1,Blood Pressure Monitor,0.9994,True
+Blood Pressure Monitor/blood_pressure_monitor_0034.jpg,Blood Pressure Monitor,1,G01404,1,Blood Pressure Monitor,0.9998443,True
+Blood Pressure Monitor/blood_pressure_monitor_0046.jpg,Blood Pressure Monitor,1,G01416,1,Blood Pressure Monitor,0.88490033,True
+Blood Pressure Monitor/blood_pressure_monitor_0047.jpg,Blood Pressure Monitor,1,G01417,1,Blood Pressure Monitor,0.9991793,True
+Blood Pressure Monitor/blood_pressure_monitor_0053.jpg,Blood Pressure Monitor,1,G01422,1,Blood Pressure Monitor,0.9993106,True
+Blood Pressure Monitor/blood_pressure_monitor_0065.jpg,Blood Pressure Monitor,1,G01378,1,Blood Pressure Monitor,0.9971378,True
+Blood Pressure Monitor/blood_pressure_monitor_0066.jpg,Blood Pressure Monitor,1,G01378,1,Blood Pressure Monitor,0.997943,True
+Blood Pressure Monitor/blood_pressure_monitor_0068.jpg,Blood Pressure Monitor,1,G01433,1,Blood Pressure Monitor,0.99397594,True
+Blood Pressure Monitor/blood_pressure_monitor_0069.jpg,Blood Pressure Monitor,1,G01433,1,Blood Pressure Monitor,0.99221015,True
+Blood Pressure Monitor/blood_pressure_monitor_0070.jpg,Blood Pressure Monitor,1,G01434,1,Blood Pressure Monitor,0.99303645,True
+Blood Pressure Monitor/blood_pressure_monitor_0072.jpg,Blood Pressure Monitor,1,G01436,1,Blood Pressure Monitor,0.99939907,True
+Blood Pressure Monitor/blood_pressure_monitor_0113.jpg,Blood Pressure Monitor,1,G01466,1,Blood Pressure Monitor,0.9998312,True
+Blood Pressure Monitor/blood_pressure_monitor_0116.jpg,Blood Pressure Monitor,1,G01468,1,Blood Pressure Monitor,0.99993217,True
+Blood Pressure Monitor/blood_pressure_monitor_0118.jpg,Blood Pressure Monitor,1,G01470,1,Blood Pressure Monitor,0.9960756,True
+Blood Pressure Monitor/blood_pressure_monitor_0128.jpg,Blood Pressure Monitor,1,G01480,1,Blood Pressure Monitor,0.99977094,True
+Cable/cable_0006.jpg,Cable,2,G01494,2,Cable,0.9552158,True
+Cable/cable_0009.jpg,Cable,2,G01497,2,Cable,0.9953922,True
+Cable/cable_0025.jpg,Cable,2,G01513,6,Diode,0.5622821,False
+Cable/cable_0039.jpg,Cable,2,G01527,2,Cable,0.9996076,True
+Cable/cable_0040.jpg,Cable,2,G01528,2,Cable,0.9921361,True
+Cable/cable_0042.jpg,Cable,2,G01530,2,Cable,0.9963648,True
+Cable/cable_0043.jpg,Cable,2,G01531,2,Cable,0.9998048,True
+Cable/cable_0050.jpg,Cable,2,G01538,2,Cable,0.9925983,True
+Cable/cable_0059.jpg,Cable,2,G01547,2,Cable,0.99958056,True
+Cable/cable_0062.jpg,Cable,2,G01550,2,Cable,0.99699044,True
+Cable/cable_0064.jpg,Cable,2,G01552,2,Cable,0.9995907,True
+Cable/cable_0078.jpg,Cable,2,G01566,2,Cable,0.9602638,True
+Cable/cable_0087.jpg,Cable,2,G01575,2,Cable,0.9024492,True
+Cable/cable_0100.jpg,Cable,2,G01588,2,Cable,0.7564115,True
+Cable/cable_0102.jpg,Cable,2,G01590,2,Cable,0.9934721,True
+Cable/cable_0105.jpg,Cable,2,G01593,2,Cable,0.90869766,True
+Cable/cable_0110.jpg,Cable,2,G01598,2,Cable,0.94373184,True
+Cable/cable_0112.jpg,Cable,2,G01600,2,Cable,0.99545985,True
+Cable/cable_0120.jpg,Cable,2,G01608,2,Cable,0.9232936,True
+Cable/cable_0138.jpg,Cable,2,G01626,2,Cable,0.9920426,True
+Cable/cable_0142.jpg,Cable,2,G01630,2,Cable,0.70969045,True
+Cable/cable_0143.jpg,Cable,2,G01631,2,Cable,0.9931952,True
+Cable/cable_0161.png,Cable,2,G01648,2,Cable,0.98970616,True
+Cable/cable_0167.jpg,Cable,2,G01653,15,Mouse,0.65715295,False
+Cable/cable_0176.jpg,Cable,2,G01658,2,Cable,0.7886359,True
+Capacitor/capacitor_0015.jpg,Capacitor,3,G01672,21,Transistor,0.58607775,False
+Capacitor/capacitor_0018.jpg,Capacitor,3,G01675,3,Capacitor,0.9999455,True
+Capacitor/capacitor_0021.jpg,Capacitor,3,G01678,3,Capacitor,0.99923015,True
+Capacitor/capacitor_0025.jpg,Capacitor,3,G01682,3,Capacitor,0.99941087,True
+Capacitor/capacitor_0026.jpg,Capacitor,3,G01683,3,Capacitor,0.99999285,True
+Capacitor/capacitor_0031.jpg,Capacitor,3,G01688,3,Capacitor,0.9999794,True
+Capacitor/capacitor_0035.jpg,Capacitor,3,G01692,3,Capacitor,0.9700416,True
+Capacitor/capacitor_0036.jpg,Capacitor,3,G01693,3,Capacitor,0.9688256,True
+Capacitor/capacitor_0040.jpg,Capacitor,3,G01697,3,Capacitor,0.99985623,True
+Capacitor/capacitor_0048.jpg,Capacitor,3,G01705,3,Capacitor,0.9964533,True
+Capacitor/capacitor_0049.jpg,Capacitor,3,G01706,3,Capacitor,0.9998479,True
+Capacitor/capacitor_0050.jpg,Capacitor,3,G01707,3,Capacitor,0.99969304,True
+Capacitor/capacitor_0063.jpg,Capacitor,3,G01720,3,Capacitor,0.88145036,True
+Capacitor/capacitor_0065.jpg,Capacitor,3,G01722,3,Capacitor,0.9859482,True
+Capacitor/capacitor_0071.jpg,Capacitor,3,G01728,3,Capacitor,0.9848113,True
+Capacitor/capacitor_0079.jpg,Capacitor,3,G02307,3,Capacitor,0.77210903,True
+Capacitor/capacitor_0082.jpg,Capacitor,3,G01738,3,Capacitor,0.6746536,True
+Capacitor/capacitor_0131.jpg,Capacitor,3,G01786,3,Capacitor,0.99959093,True
+Capacitor/capacitor_0134.jpg,Capacitor,3,G01789,3,Capacitor,0.9996574,True
+Capacitor/capacitor_0137.jpg,Capacitor,3,G01792,3,Capacitor,0.993731,True
+Capacitor/capacitor_0140.jpg,Capacitor,3,G01795,3,Capacitor,0.999858,True
+Capacitor/capacitor_0142.jpg,Capacitor,3,G01797,3,Capacitor,0.99996114,True
+Capacitor/capacitor_0143.jpg,Capacitor,3,G01798,3,Capacitor,0.9991874,True
+Capacitor/capacitor_0155.jpg,Capacitor,3,G01810,3,Capacitor,0.9960367,True
+Capacitor/capacitor_0172.jpg,Capacitor,3,G01824,3,Capacitor,0.8708085,True
+Capacitor/capacitor_0173.jpg,Capacitor,3,G12792,3,Capacitor,0.9997068,True
+Capacitor/capacitor_0207.jpg,Capacitor,3,G01845,3,Capacitor,0.9982146,True
+Capacitor/capacitor_0209.jpg,Capacitor,3,G01847,3,Capacitor,0.9983063,True
+Capacitor/capacitor_0210.jpg,Capacitor,3,G01847,3,Capacitor,0.9992042,True
+Capacitor/capacitor_0216.jpg,Capacitor,3,G01853,3,Capacitor,0.99961746,True
+Capacitor/capacitor_0233.jpg,Capacitor,3,G01867,3,Capacitor,0.991911,True
+Capacitor/capacitor_0248.jpg,Capacitor,3,G01881,3,Capacitor,0.5806548,True
+Capacitor/capacitor_0251.jpg,Capacitor,3,G01884,3,Capacitor,0.9999716,True
+Capacitor/capacitor_0252.jpg,Capacitor,3,G01885,3,Capacitor,0.9999622,True
+Capacitor/capacitor_0254.jpg,Capacitor,3,G01887,3,Capacitor,0.99984646,True
+Capacitor/capacitor_0260.jpg,Capacitor,3,G01893,3,Capacitor,0.999966,True
+Capacitor/capacitor_0263.jpg,Capacitor,3,G01896,3,Capacitor,0.9999484,True
+Capacitor/capacitor_0277.jpg,Capacitor,3,G01910,3,Capacitor,0.99852115,True
+Capacitor/capacitor_0285.jpg,Capacitor,3,G01918,3,Capacitor,0.9999633,True
+Capacitor/capacitor_0296.jpg,Capacitor,3,G01929,3,Capacitor,0.99999213,True
+Capacitor/capacitor_0325.jpg,Capacitor,3,G01957,3,Capacitor,0.9999678,True
+Capacitor/capacitor_0335.jpg,Capacitor,3,G01966,3,Capacitor,0.99963665,True
+Capacitor/capacitor_0336.jpg,Capacitor,3,G01967,3,Capacitor,0.9987539,True
+Capacitor/capacitor_0343.jpg,Capacitor,3,G01974,3,Capacitor,0.99994934,True
+Capacitor/capacitor_0357.jpg,Capacitor,3,G01988,3,Capacitor,0.99988496,True
+Capacitor/capacitor_0360.jpg,Capacitor,3,G01991,3,Capacitor,0.9996909,True
+Capacitor/capacitor_0364.jpg,Capacitor,3,G01995,3,Capacitor,0.9993824,True
+Capacitor/capacitor_0369.jpg,Capacitor,3,G02000,3,Capacitor,0.99992526,True
+Capacitor/capacitor_0371.jpg,Capacitor,3,G02002,3,Capacitor,0.99410313,True
+Capacitor/capacitor_0376.jpg,Capacitor,3,G02007,3,Capacitor,0.9985092,True
+Capacitor/capacitor_0378.jpg,Capacitor,3,G02009,3,Capacitor,0.99793184,True
+Capacitor/capacitor_0382.jpg,Capacitor,3,G02013,3,Capacitor,0.9989706,True
+Capacitor/capacitor_0385.jpg,Capacitor,3,G02016,3,Capacitor,0.9790754,True
+Capacitor/capacitor_0387.jpg,Capacitor,3,G02018,3,Capacitor,0.98734415,True
+Capacitor/capacitor_0389.jpg,Capacitor,3,G02020,3,Capacitor,0.9999547,True
+Capacitor/capacitor_0399.jpg,Capacitor,3,G02030,3,Capacitor,0.9966274,True
+Capacitor/capacitor_0419.jpg,Capacitor,3,G02050,3,Capacitor,0.9995646,True
+Capacitor/capacitor_0426.jpg,Capacitor,3,G02057,3,Capacitor,0.9964401,True
+Capacitor/capacitor_0430.jpg,Capacitor,3,G02061,3,Capacitor,0.99998856,True
+Capacitor/capacitor_0441.jpg,Capacitor,3,G02072,3,Capacitor,0.99988747,True
+Capacitor/capacitor_0449.jpg,Capacitor,3,G02080,3,Capacitor,0.9915456,True
+Capacitor/capacitor_0453.jpg,Capacitor,3,G02083,3,Capacitor,0.99951506,True
+Capacitor/capacitor_0466.jpg,Capacitor,3,G02096,3,Capacitor,0.8164191,True
+Capacitor/capacitor_0467.jpg,Capacitor,3,G02097,18,Remote,0.35027266,False
+Capacitor/capacitor_0472.jpg,Capacitor,3,G02102,3,Capacitor,0.9763095,True
+Capacitor/capacitor_0480.jpg,Capacitor,3,G02110,3,Capacitor,0.9994411,True
+Capacitor/capacitor_0482.jpg,Capacitor,3,G02112,3,Capacitor,0.66491306,True
+Capacitor/capacitor_0484.jpg,Capacitor,3,G02114,3,Capacitor,0.9543004,True
+Capacitor/capacitor_0515.jpg,Capacitor,3,G02145,3,Capacitor,0.9991171,True
+Capacitor/capacitor_0516.jpg,Capacitor,3,G02146,3,Capacitor,0.9985349,True
+Capacitor/capacitor_0527.jpg,Capacitor,3,G02157,3,Capacitor,0.9998872,True
+Capacitor/capacitor_0532.jpg,Capacitor,3,G02162,3,Capacitor,0.99970347,True
+Capacitor/capacitor_0550.jpg,Capacitor,3,G02180,3,Capacitor,0.9571308,True
+Capacitor/capacitor_0551.jpg,Capacitor,3,G02181,3,Capacitor,0.98999435,True
+Capacitor/capacitor_0555.jpg,Capacitor,3,G02185,3,Capacitor,0.9014399,True
+Capacitor/capacitor_0557.jpg,Capacitor,3,G02187,3,Capacitor,0.92627186,True
+Capacitor/capacitor_0564.jpg,Capacitor,3,G02194,3,Capacitor,0.9690628,True
+Capacitor/capacitor_0580.jpg,Capacitor,3,G02210,3,Capacitor,0.9335918,True
+Capacitor/capacitor_0582.jpg,Capacitor,3,G02212,3,Capacitor,0.74185205,True
+Capacitor/capacitor_0590.jpg,Capacitor,3,G02220,3,Capacitor,0.9992291,True
+Capacitor/capacitor_0592.jpg,Capacitor,3,G02222,3,Capacitor,0.9973258,True
+Capacitor/capacitor_0594.jpg,Capacitor,3,G02224,3,Capacitor,0.9995189,True
+Capacitor/capacitor_0603.jpg,Capacitor,3,G02233,3,Capacitor,0.9982607,True
+Capacitor/capacitor_0612.jpg,Capacitor,3,G02242,3,Capacitor,0.97331953,True
+Capacitor/capacitor_0615.jpg,Capacitor,3,G02245,3,Capacitor,0.9137142,True
+Capacitor/capacitor_0631.jpg,Capacitor,3,G02261,3,Capacitor,0.91796416,True
+Capacitor/capacitor_0641.jpg,Capacitor,3,G02271,3,Capacitor,0.8939743,True
+Capacitor/capacitor_0644.jpg,Capacitor,3,G02274,3,Capacitor,0.83710563,True
+Capacitor/capacitor_0654.jpg,Capacitor,3,G02284,3,Capacitor,0.9656325,True
+Capacitor/capacitor_0659.jpg,Capacitor,3,G02289,3,Capacitor,0.9999596,True
+Capacitor/capacitor_0664.jpg,Capacitor,3,G02293,3,Capacitor,0.9842367,True
+Capacitor/capacitor_0667.jpg,Capacitor,3,G02296,3,Capacitor,0.9886253,True
+Capacitor/capacitor_0678.jpg,Capacitor,3,G02307,3,Capacitor,0.49120113,True
+Capacitor/capacitor_0679.jpg,Capacitor,3,G02307,3,Capacitor,0.92338926,True
+Capacitor/capacitor_0683.jpg,Capacitor,3,G02307,3,Capacitor,0.99497354,True
+Capacitor/capacitor_0684.jpg,Capacitor,3,G02311,3,Capacitor,0.69558775,True
+Capacitor/capacitor_0693.jpg,Capacitor,3,G02320,3,Capacitor,0.8078209,True
+Capacitor/capacitor_0706.jpg,Capacitor,3,G02333,11,LED,0.4923552,False
+Capacitor/capacitor_0707.jpg,Capacitor,3,G02334,11,LED,0.9669443,False
+Capacitor/capacitor_0708.jpg,Capacitor,3,G02334,3,Capacitor,0.8503812,True
+Capacitor/capacitor_0710.jpg,Capacitor,3,G02336,3,Capacitor,0.85721576,True
+Capacitor/capacitor_0711.jpg,Capacitor,3,G02337,11,LED,0.7217644,False
+Capacitor/capacitor_0723.jpg,Capacitor,3,G02349,3,Capacitor,0.90275955,True
+Capacitor/capacitor_0727.jpg,Capacitor,3,G02353,3,Capacitor,0.9521459,True
+Capacitor/capacitor_0748.jpg,Capacitor,3,G02374,3,Capacitor,0.99930394,True
+Capacitor/capacitor_0753.jpg,Capacitor,3,G02379,3,Capacitor,0.99245197,True
+Capacitor/capacitor_0755.jpg,Capacitor,3,G02381,3,Capacitor,0.98866767,True
+Capacitor/capacitor_0770.jpg,Capacitor,3,G02396,3,Capacitor,0.9998547,True
+Capacitor/capacitor_0773.jpg,Capacitor,3,G02399,3,Capacitor,0.40618712,True
+Capacitor/capacitor_0780.jpg,Capacitor,3,G02406,3,Capacitor,0.99643314,True
+Capacitor/capacitor_0783.jpg,Capacitor,3,G02409,3,Capacitor,0.98165524,True
+Capacitor/capacitor_0792.jpg,Capacitor,3,G02418,3,Capacitor,0.9955058,True
+Capacitor/capacitor_0813.jpg,Capacitor,3,G02439,3,Capacitor,0.99882954,True
+Capacitor/capacitor_0817.jpg,Capacitor,3,G02443,3,Capacitor,0.9933397,True
+Capacitor/capacitor_0818.jpg,Capacitor,3,G02444,3,Capacitor,0.99936765,True
+Capacitor/capacitor_0825.jpg,Capacitor,3,G02451,3,Capacitor,0.9959518,True
+Capacitor/capacitor_0829.jpg,Capacitor,3,G02455,3,Capacitor,0.99994683,True
+Capacitor/capacitor_0838.jpg,Capacitor,3,G02464,3,Capacitor,0.99991536,True
+Capacitor/capacitor_0849.jpg,Capacitor,3,G02475,3,Capacitor,0.9998367,True
+Capacitor/capacitor_0850.jpg,Capacitor,3,G02476,3,Capacitor,0.99998057,True
+Capacitor/capacitor_0857.jpg,Capacitor,3,G02483,3,Capacitor,0.9996358,True
+Capacitor/capacitor_0864.jpg,Capacitor,3,G02490,3,Capacitor,0.9909019,True
+Capacitor/capacitor_0868.jpg,Capacitor,3,G02494,3,Capacitor,0.9956766,True
+Capacitor/capacitor_0873.jpg,Capacitor,3,G02499,3,Capacitor,0.9858738,True
+Capacitor/capacitor_0875.jpg,Capacitor,3,G02501,3,Capacitor,0.9644192,True
+Capacitor/capacitor_0876.jpg,Capacitor,3,G02502,3,Capacitor,0.9965251,True
+Capacitor/capacitor_0889.jpg,Capacitor,3,G02515,3,Capacitor,0.9991911,True
+Capacitor/capacitor_0892.jpg,Capacitor,3,G02518,3,Capacitor,0.99905115,True
+Capacitor/capacitor_0911.jpg,Capacitor,3,G02537,3,Capacitor,0.9869458,True
+Capacitor/capacitor_0913.jpg,Capacitor,3,G02539,3,Capacitor,0.9992335,True
+Capacitor/capacitor_0920.jpg,Capacitor,3,G02546,3,Capacitor,0.9924816,True
+Capacitor/capacitor_0921.jpg,Capacitor,3,G02547,3,Capacitor,0.94397134,True
+Capacitor/capacitor_0932.jpg,Capacitor,3,G02558,3,Capacitor,0.98617816,True
+Capacitor/capacitor_0942.jpg,Capacitor,3,G02568,3,Capacitor,0.9975809,True
+Capacitor/capacitor_0944.jpg,Capacitor,3,G02570,3,Capacitor,0.99967456,True
+Capacitor/capacitor_0950.jpg,Capacitor,3,G02576,3,Capacitor,0.9594437,True
+Capacitor/capacitor_0952.jpg,Capacitor,3,G02578,3,Capacitor,0.9411299,True
+Capacitor/capacitor_0953.jpg,Capacitor,3,G02579,3,Capacitor,0.99783593,True
+Capacitor/capacitor_0955.jpg,Capacitor,3,G02581,3,Capacitor,0.9998331,True
+Capacitor/capacitor_0959.jpg,Capacitor,3,G02584,3,Capacitor,0.99939644,True
+Capacitor/capacitor_0966.jpg,Capacitor,3,G02591,3,Capacitor,0.99953675,True
+Capacitor/capacitor_0976.jpg,Capacitor,3,G02601,3,Capacitor,0.99888235,True
+Capacitor/capacitor_0977.jpg,Capacitor,3,G02602,3,Capacitor,0.9999634,True
+Capacitor/capacitor_0979.jpg,Capacitor,3,G02604,3,Capacitor,0.99284595,True
+Capacitor/capacitor_0983.jpg,Capacitor,3,G02608,3,Capacitor,0.9941322,True
+Capacitor/capacitor_0988.jpg,Capacitor,3,G02613,3,Capacitor,0.98968554,True
+Capacitor/capacitor_0992.jpg,Capacitor,3,G02617,3,Capacitor,0.99900347,True
+Capacitor/capacitor_0997.jpg,Capacitor,3,G02622,3,Capacitor,0.99839693,True
+Capacitor/capacitor_1000.jpg,Capacitor,3,G02625,3,Capacitor,0.93974614,True
+Capacitor/capacitor_1004.jpg,Capacitor,3,G02629,3,Capacitor,0.9953793,True
+Capacitor/capacitor_1012.jpg,Capacitor,3,G02637,3,Capacitor,0.9264011,True
+Capacitor/capacitor_1015.jpg,Capacitor,3,G02640,3,Capacitor,0.9876628,True
+Capacitor/capacitor_1016.jpg,Capacitor,3,G02629,3,Capacitor,0.99848133,True
+Capacitor/capacitor_1019.jpg,Capacitor,3,G02643,3,Capacitor,0.95572734,True
+Capacitor/capacitor_1021.jpg,Capacitor,3,G02645,3,Capacitor,0.95942193,True
+Capacitor/capacitor_1023.jpg,Capacitor,3,G02647,3,Capacitor,0.9241817,True
+Capacitor/capacitor_1035.jpg,Capacitor,3,G02659,3,Capacitor,0.9986156,True
+Capacitor/capacitor_1039.jpg,Capacitor,3,G02663,3,Capacitor,0.9969977,True
+Capacitor/capacitor_1043.jpg,Capacitor,3,G02667,3,Capacitor,0.9999802,True
+Capacitor/capacitor_1049.jpg,Capacitor,3,G02672,3,Capacitor,0.9869981,True
+Capacitor/capacitor_1050.jpg,Capacitor,3,G02673,3,Capacitor,0.8142563,True
+Capacitor/capacitor_1052.jpg,Capacitor,3,G02675,3,Capacitor,0.9930034,True
+Capacitor/capacitor_1053.jpg,Capacitor,3,G02676,3,Capacitor,0.9903978,True
+Capacitor/capacitor_1057.jpg,Capacitor,3,G02680,3,Capacitor,0.9993948,True
+Capacitor/capacitor_1068.jpg,Capacitor,3,G02691,11,LED,0.51714236,False
+Capacitor/capacitor_1071.jpg,Capacitor,3,G02694,3,Capacitor,0.9890953,True
+Capacitor/capacitor_1077.jpg,Capacitor,3,G02700,3,Capacitor,0.9749108,True
+Capacitor/capacitor_1090.jpg,Capacitor,3,G02713,3,Capacitor,0.99257976,True
+Capacitor/capacitor_1115.jpg,Capacitor,3,G02738,3,Capacitor,0.9251822,True
+Capacitor/capacitor_1126.jpg,Capacitor,3,G02749,3,Capacitor,0.8408691,True
+Capacitor/capacitor_1133.jpg,Capacitor,3,G02756,3,Capacitor,0.99406284,True
+Capacitor/capacitor_1138.jpg,Capacitor,3,G02761,3,Capacitor,0.9760241,True
+Capacitor/capacitor_1139.jpg,Capacitor,3,G02762,3,Capacitor,0.88613296,True
+Capacitor/capacitor_1152.jpg,Capacitor,3,G02775,3,Capacitor,0.9972263,True
+Capacitor/capacitor_1156.jpg,Capacitor,3,G02779,3,Capacitor,0.9880051,True
+Capacitor/capacitor_1162.jpg,Capacitor,3,G12693,3,Capacitor,0.90168864,True
+Capacitor/capacitor_1164.jpg,Capacitor,3,G02784,3,Capacitor,0.9947779,True
+Capacitor/capacitor_1168.jpg,Capacitor,3,G02788,3,Capacitor,0.9988206,True
+Capacitor/capacitor_1172.jpg,Capacitor,3,G02792,3,Capacitor,0.9999809,True
+Capacitor/capacitor_1182.jpg,Capacitor,3,G02800,3,Capacitor,0.81223154,True
+Capacitor/capacitor_1188.jpg,Capacitor,3,G02805,3,Capacitor,0.9999964,True
+Capacitor/capacitor_1199.jpg,Capacitor,3,G02816,3,Capacitor,0.9998995,True
+Capacitor/capacitor_1219.jpg,Capacitor,3,G01697,3,Capacitor,0.99993837,True
+Capacitor/capacitor_1221.jpg,Capacitor,3,G02836,3,Capacitor,0.9999789,True
+Capacitor/capacitor_1223.jpg,Capacitor,3,G02838,3,Capacitor,0.99851316,True
+Capacitor/capacitor_1267.jpg,Capacitor,3,G02877,3,Capacitor,0.9991474,True
+Capacitor/capacitor_1270.jpg,Capacitor,3,G02880,3,Capacitor,0.9996811,True
+Capacitor/capacitor_1280.jpg,Capacitor,3,G02890,3,Capacitor,0.6493238,True
+Capacitor/capacitor_1287.jpg,Capacitor,3,G02897,3,Capacitor,0.94532716,True
+Capacitor/capacitor_1307.jpg,Capacitor,3,G02917,3,Capacitor,0.99593675,True
+Charger Adaptor/charger_adaptor_0004.jpg,Charger Adaptor,4,G02922,4,Charger Adaptor,0.7750004,True
+Charger Adaptor/charger_adaptor_0009.jpg,Charger Adaptor,4,G02926,4,Charger Adaptor,0.99979526,True
+Charger Adaptor/charger_adaptor_0017.jpg,Charger Adaptor,4,G02934,4,Charger Adaptor,0.99175745,True
+Charger Adaptor/charger_adaptor_0044.jpg,Charger Adaptor,4,G02955,4,Charger Adaptor,0.99997103,True
+Charger Adaptor/charger_adaptor_0048.jpg,Charger Adaptor,4,G02959,4,Charger Adaptor,0.9994753,True
+Charger Adaptor/charger_adaptor_0056.jpg,Charger Adaptor,4,G02967,4,Charger Adaptor,0.99781656,True
+Charger Adaptor/charger_adaptor_0059.jpg,Charger Adaptor,4,G02970,4,Charger Adaptor,0.99964225,True
+Charger Adaptor/charger_adaptor_0075.jpg,Charger Adaptor,4,G02986,4,Charger Adaptor,0.99976844,True
+Charger Adaptor/charger_adaptor_0077.jpg,Charger Adaptor,4,G02988,4,Charger Adaptor,0.99999285,True
+Charger Adaptor/charger_adaptor_0079.jpg,Charger Adaptor,4,G02990,4,Charger Adaptor,0.9902299,True
+Charger Adaptor/charger_adaptor_0085.jpg,Charger Adaptor,4,G02996,4,Charger Adaptor,0.98545945,True
+Charger Adaptor/charger_adaptor_0086.jpg,Charger Adaptor,4,G02997,4,Charger Adaptor,0.74515444,True
+Charger Adaptor/charger_adaptor_0094.jpg,Charger Adaptor,4,G03004,4,Charger Adaptor,0.99997413,True
+Charger Adaptor/charger_adaptor_0104.jpg,Charger Adaptor,4,G03014,4,Charger Adaptor,0.99995255,True
+Charger Adaptor/charger_adaptor_0106.jpg,Charger Adaptor,4,G03016,4,Charger Adaptor,0.9997367,True
+Charger Adaptor/charger_adaptor_0109.jpg,Charger Adaptor,4,G03019,4,Charger Adaptor,0.9987956,True
+Charger Adaptor/charger_adaptor_0111.jpg,Charger Adaptor,4,G03021,4,Charger Adaptor,0.99999857,True
+Charger Adaptor/charger_adaptor_0123.jpg,Charger Adaptor,4,G03033,4,Charger Adaptor,0.9993963,True
+Charger Adaptor/charger_adaptor_0132.jpg,Charger Adaptor,4,G03019,4,Charger Adaptor,0.9989054,True
+Charger Adaptor/charger_adaptor_0136.jpg,Charger Adaptor,4,G03045,4,Charger Adaptor,0.9997392,True
+Charger Adaptor/charger_adaptor_0157.jpg,Charger Adaptor,4,G03064,4,Charger Adaptor,0.9978941,True
+Charger Adaptor/charger_adaptor_0158.jpg,Charger Adaptor,4,G03065,4,Charger Adaptor,0.99996924,True
+Charger Adaptor/charger_adaptor_0159.jpg,Charger Adaptor,4,G03066,4,Charger Adaptor,0.9999783,True
+Charger Adaptor/charger_adaptor_0167.jpg,Charger Adaptor,4,G03073,4,Charger Adaptor,0.95302963,True
+Charger Adaptor/charger_adaptor_0171.jpg,Charger Adaptor,4,G03077,4,Charger Adaptor,0.9991026,True
+Charger Adaptor/charger_adaptor_0173.jpg,Charger Adaptor,4,G03079,4,Charger Adaptor,0.9962716,True
+Charger Adaptor/charger_adaptor_0179.jpg,Charger Adaptor,4,G03085,4,Charger Adaptor,0.9999852,True
+Charger Adaptor/charger_adaptor_0189.jpg,Charger Adaptor,4,G03095,4,Charger Adaptor,0.9982382,True
+Charger Adaptor/charger_adaptor_0203.jpg,Charger Adaptor,4,G03109,4,Charger Adaptor,0.9999907,True
+Charger Adaptor/charger_adaptor_0207.jpg,Charger Adaptor,4,G03113,4,Charger Adaptor,0.9999807,True
+Charger Adaptor/charger_adaptor_0224.jpg,Charger Adaptor,4,G03129,4,Charger Adaptor,0.9999387,True
+Charger Adaptor/charger_adaptor_0231.jpg,Charger Adaptor,4,G03135,4,Charger Adaptor,0.9973449,True
+Charger Adaptor/charger_adaptor_0241.jpg,Charger Adaptor,4,G03144,4,Charger Adaptor,0.99946433,True
+Charger Adaptor/charger_adaptor_0250.jpg,Charger Adaptor,4,G03153,4,Charger Adaptor,0.9998535,True
+Charger Adaptor/charger_adaptor_0264.jpg,Charger Adaptor,4,G03167,4,Charger Adaptor,0.99333364,True
+Charger Adaptor/charger_adaptor_0269.jpg,Charger Adaptor,4,G03171,4,Charger Adaptor,0.9997577,True
+Charger Adaptor/charger_adaptor_0273.jpg,Charger Adaptor,4,G03174,4,Charger Adaptor,0.9999591,True
+Charger Adaptor/charger_adaptor_0279.jpg,Charger Adaptor,4,G03180,4,Charger Adaptor,0.99212986,True
+Charger Adaptor/charger_adaptor_0281.jpg,Charger Adaptor,4,G03182,4,Charger Adaptor,0.99428964,True
+Charger Adaptor/charger_adaptor_0285.jpg,Charger Adaptor,4,G03184,4,Charger Adaptor,0.9998367,True
+Charger Adaptor/charger_adaptor_0293.jpg,Charger Adaptor,4,G03190,4,Charger Adaptor,0.9999716,True
+Charger Adaptor/charger_adaptor_0324.jpg,Charger Adaptor,4,G03200,4,Charger Adaptor,0.9954723,True
+Charger Adaptor/charger_adaptor_0325.jpg,Charger Adaptor,4,G03201,4,Charger Adaptor,0.99800044,True
+Charger Adaptor/charger_adaptor_0326.jpg,Charger Adaptor,4,G03202,4,Charger Adaptor,0.9998301,True
+Charger Adaptor/charger_adaptor_0329.jpg,Charger Adaptor,4,G03205,4,Charger Adaptor,0.99940264,True
+Charger Adaptor/charger_adaptor_0353.jpg,Charger Adaptor,4,G03221,4,Charger Adaptor,0.9971322,True
+Charger Adaptor/charger_adaptor_0361.jpg,Charger Adaptor,4,G03229,4,Charger Adaptor,0.99990785,True
+Charger Adaptor/charger_adaptor_0362.jpg,Charger Adaptor,4,G03230,4,Charger Adaptor,0.9997533,True
+Charger Adaptor/charger_adaptor_0371.jpg,Charger Adaptor,4,G03239,4,Charger Adaptor,0.9962281,True
+Charger Adaptor/charger_adaptor_0375.jpg,Charger Adaptor,4,G03243,4,Charger Adaptor,0.99994636,True
+Charger Adaptor/charger_adaptor_0379.jpg,Charger Adaptor,4,G03247,4,Charger Adaptor,0.99980634,True
+Charger Adaptor/charger_adaptor_0385.jpg,Charger Adaptor,4,G03253,4,Charger Adaptor,0.99999356,True
+Charger Adaptor/charger_adaptor_0399.jpg,Charger Adaptor,4,G03265,4,Charger Adaptor,0.9999987,True
+Charger Adaptor/charger_adaptor_0406.jpg,Charger Adaptor,4,G03271,4,Charger Adaptor,0.99977666,True
+Charger Adaptor/charger_adaptor_0417.jpg,Charger Adaptor,4,G03281,4,Charger Adaptor,0.9999145,True
+Charger Adaptor/charger_adaptor_0428.jpg,Charger Adaptor,4,G03292,4,Charger Adaptor,0.99978524,True
+Charger Adaptor/charger_adaptor_0431.jpg,Charger Adaptor,4,G03295,4,Charger Adaptor,0.9999821,True
+Charger Adaptor/charger_adaptor_0433.jpg,Charger Adaptor,4,G03297,4,Charger Adaptor,0.9981725,True
+Charger Adaptor/charger_adaptor_0437.jpg,Charger Adaptor,4,G03301,4,Charger Adaptor,0.9995596,True
+Charger Adaptor/charger_adaptor_0460.jpg,Charger Adaptor,4,G03324,4,Charger Adaptor,0.9991554,True
+Charger Adaptor/charger_adaptor_0465.jpg,Charger Adaptor,4,G03329,4,Charger Adaptor,0.99994075,True
+Charger Adaptor/charger_adaptor_0466.jpg,Charger Adaptor,4,G03330,4,Charger Adaptor,0.9999827,True
+Charger Adaptor/charger_adaptor_0467.jpg,Charger Adaptor,4,G03331,4,Charger Adaptor,0.99997175,True
+Charger Adaptor/charger_adaptor_0473.jpg,Charger Adaptor,4,G03337,4,Charger Adaptor,0.94739056,True
+Charger Adaptor/charger_adaptor_0479.jpg,Charger Adaptor,4,G03343,4,Charger Adaptor,0.9989956,True
+Charger Adaptor/charger_adaptor_0493.jpg,Charger Adaptor,4,G03356,4,Charger Adaptor,0.9999751,True
+Charger Adaptor/charger_adaptor_0510.jpg,Charger Adaptor,4,G03373,4,Charger Adaptor,0.9999107,True
+Charger Adaptor/charger_adaptor_0513.jpg,Charger Adaptor,4,G03376,4,Charger Adaptor,0.92315656,True
+Charger Adaptor/charger_adaptor_0526.jpg,Charger Adaptor,4,G03389,4,Charger Adaptor,0.75840294,True
+Charger Adaptor/charger_adaptor_0529.jpg,Charger Adaptor,4,G03392,4,Charger Adaptor,0.9998518,True
+Charger Adaptor/charger_adaptor_0532.jpg,Charger Adaptor,4,G03395,18,Remote,0.6148423,False
+Charger Adaptor/charger_adaptor_0533.jpg,Charger Adaptor,4,G03396,4,Charger Adaptor,0.9966595,True
+Charger Adaptor/charger_adaptor_0538.jpg,Charger Adaptor,4,G03401,4,Charger Adaptor,0.9989261,True
+Charger Adaptor/charger_adaptor_0555.jpg,Charger Adaptor,4,G02986,4,Charger Adaptor,0.9995252,True
+Charger Adaptor/charger_adaptor_0556.jpg,Charger Adaptor,4,G02986,4,Charger Adaptor,0.99953806,True
+Charger Adaptor/charger_adaptor_0568.jpg,Charger Adaptor,4,G03425,4,Charger Adaptor,0.99998605,True
+Charger Adaptor/charger_adaptor_0579.jpg,Charger Adaptor,4,G03436,4,Charger Adaptor,0.99979407,True
+Charger Adaptor/charger_adaptor_0588.jpg,Charger Adaptor,4,G03445,4,Charger Adaptor,0.99784696,True
+Charger Adaptor/charger_adaptor_0589.jpg,Charger Adaptor,4,G03445,4,Charger Adaptor,0.99877137,True
+Charger Adaptor/charger_adaptor_0598.jpg,Charger Adaptor,4,G03454,4,Charger Adaptor,0.9999354,True
+Charger Adaptor/charger_adaptor_0602.jpg,Charger Adaptor,4,G03458,4,Charger Adaptor,0.9945918,True
+Charger Adaptor/charger_adaptor_0608.jpg,Charger Adaptor,4,G03464,4,Charger Adaptor,0.99872416,True
+Charger Adaptor/charger_adaptor_0621.jpg,Charger Adaptor,4,G03477,4,Charger Adaptor,0.9999198,True
+Charger Adaptor/charger_adaptor_0622.jpg,Charger Adaptor,4,G03478,4,Charger Adaptor,0.9996923,True
+Charger Adaptor/charger_adaptor_0624.jpg,Charger Adaptor,4,G03480,4,Charger Adaptor,0.99804187,True
+Charger Adaptor/charger_adaptor_0635.jpg,Charger Adaptor,4,G03488,4,Charger Adaptor,0.9980615,True
+Charger Adaptor/charger_adaptor_0660.jpg,Charger Adaptor,4,G03513,4,Charger Adaptor,0.9995796,True
+Charger Adaptor/charger_adaptor_0661.jpg,Charger Adaptor,4,G03514,4,Charger Adaptor,0.99903274,True
+Charger Adaptor/charger_adaptor_0667.jpg,Charger Adaptor,4,G03520,4,Charger Adaptor,0.97692853,True
+Charger Adaptor/charger_adaptor_0680.jpg,Charger Adaptor,4,G03532,4,Charger Adaptor,0.9986493,True
+Charger Adaptor/charger_adaptor_0686.jpg,Charger Adaptor,4,G03538,4,Charger Adaptor,0.9817094,True
+Charger Adaptor/charger_adaptor_0687.jpg,Charger Adaptor,4,G03539,4,Charger Adaptor,0.99403304,True
+Charger Adaptor/charger_adaptor_0694.jpg,Charger Adaptor,4,G03546,8,Headphone,0.9756756,False
+Charger Adaptor/charger_adaptor_0695.jpg,Charger Adaptor,4,G03546,8,Headphone,0.87835324,False
+Charger Adaptor/charger_adaptor_0698.jpg,Charger Adaptor,4,G03548,4,Charger Adaptor,0.5138539,True
+Charger Adaptor/charger_adaptor_0699.jpg,Charger Adaptor,4,G03548,8,Headphone,0.66459745,False
+Charger Adaptor/charger_adaptor_0701.jpg,Charger Adaptor,4,G03550,8,Headphone,0.71718603,False
+Charger Adaptor/charger_adaptor_0702.jpg,Charger Adaptor,4,G03550,8,Headphone,0.9945058,False
+Charger Adaptor/charger_adaptor_0703.jpg,Charger Adaptor,4,G03551,8,Headphone,0.95568746,False
+Charger Adaptor/charger_adaptor_0708.jpg,Charger Adaptor,4,G03556,4,Charger Adaptor,0.9999813,True
+Charger Adaptor/charger_adaptor_0726.jpg,Charger Adaptor,4,G03574,14,Mobile,0.74637735,False
+Charger Adaptor/charger_adaptor_0736.jpg,Charger Adaptor,4,G03582,4,Charger Adaptor,0.9977825,True
+Charger Adaptor/charger_adaptor_0749.jpg,Charger Adaptor,4,G03594,8,Headphone,0.4807331,False
+Charger Adaptor/charger_adaptor_0752.jpg,Charger Adaptor,4,G03597,4,Charger Adaptor,0.9954359,True
+Charger Adaptor/charger_adaptor_0761.jpg,Charger Adaptor,4,G03606,4,Charger Adaptor,0.97607887,True
+Charger Adaptor/charger_adaptor_0762.jpg,Charger Adaptor,4,G03607,4,Charger Adaptor,0.72362554,True
+Charger Adaptor/charger_adaptor_0766.jpg,Charger Adaptor,4,G03611,4,Charger Adaptor,0.9990337,True
+Charger Adaptor/charger_adaptor_0767.jpg,Charger Adaptor,4,G03612,4,Charger Adaptor,0.9349919,True
+Charger Adaptor/charger_adaptor_0773.jpg,Charger Adaptor,4,G03618,4,Charger Adaptor,0.9990237,True
+Charger Adaptor/charger_adaptor_0779.jpg,Charger Adaptor,4,G03624,4,Charger Adaptor,0.97838676,True
+Charger Adaptor/charger_adaptor_0782.jpg,Charger Adaptor,4,G03627,4,Charger Adaptor,0.9977083,True
+Charger Adaptor/charger_adaptor_0800.jpg,Charger Adaptor,4,G03645,4,Charger Adaptor,0.90721434,True
+Charger Adaptor/charger_adaptor_0801.jpg,Charger Adaptor,4,G03646,4,Charger Adaptor,0.9801726,True
+Charger Adaptor/charger_adaptor_0805.jpg,Charger Adaptor,4,G03650,4,Charger Adaptor,0.99926275,True
+Charger Adaptor/charger_adaptor_0808.jpg,Charger Adaptor,4,G03653,4,Charger Adaptor,0.91967887,True
+Charger Adaptor/charger_adaptor_0814.jpg,Charger Adaptor,4,G03659,4,Charger Adaptor,0.999972,True
+Charger Adaptor/charger_adaptor_0825.jpg,Charger Adaptor,4,G03670,4,Charger Adaptor,0.6730833,True
+Charger Adaptor/charger_adaptor_0828.jpg,Charger Adaptor,4,G03673,4,Charger Adaptor,0.99723756,True
+Charger Adaptor/charger_adaptor_0830.jpg,Charger Adaptor,4,G03675,4,Charger Adaptor,0.99658823,True
+Charger Adaptor/charger_adaptor_0852.jpg,Charger Adaptor,4,G03697,4,Charger Adaptor,0.7799671,True
+Charger Adaptor/charger_adaptor_0855.jpg,Charger Adaptor,4,G03700,4,Charger Adaptor,0.9876511,True
+Charger Adaptor/charger_adaptor_0872.jpg,Charger Adaptor,4,G03716,4,Charger Adaptor,0.999985,True
+Charger Adaptor/charger_adaptor_0879.jpg,Charger Adaptor,4,G03721,4,Charger Adaptor,0.9994887,True
+Charger Adaptor/charger_adaptor_0880.jpg,Charger Adaptor,4,G03722,4,Charger Adaptor,0.9999993,True
+Charger Adaptor/charger_adaptor_0906.jpg,Charger Adaptor,4,G03741,4,Charger Adaptor,0.99982613,True
+Charger Adaptor/charger_adaptor_0907.jpg,Charger Adaptor,4,G03742,4,Charger Adaptor,0.99722207,True
+Charger Adaptor/charger_adaptor_0915.jpg,Charger Adaptor,4,G03750,4,Charger Adaptor,0.99862003,True
+Charger Adaptor/charger_adaptor_0916.jpg,Charger Adaptor,4,G03751,4,Charger Adaptor,0.9926005,True
+Charger Adaptor/charger_adaptor_0917.jpg,Charger Adaptor,4,G03752,4,Charger Adaptor,0.99990976,True
+Charger Adaptor/charger_adaptor_0920.jpg,Charger Adaptor,4,G03755,4,Charger Adaptor,0.9357841,True
+Charger Adaptor/charger_adaptor_0921.jpg,Charger Adaptor,4,G03756,4,Charger Adaptor,0.91473556,True
+Charger Adaptor/charger_adaptor_0922.jpg,Charger Adaptor,4,G03757,4,Charger Adaptor,0.99983466,True
+Charger Adaptor/charger_adaptor_0927.jpg,Charger Adaptor,4,G03762,4,Charger Adaptor,0.6504332,True
+Charger Adaptor/charger_adaptor_0928.jpg,Charger Adaptor,4,G03763,4,Charger Adaptor,0.9893869,True
+Digital Oscilloscope/digital_oscilloscope_0004.jpg,Digital Oscilloscope,5,G03769,5,Digital Oscilloscope,0.9960853,True
+Digital Oscilloscope/digital_oscilloscope_0006.jpg,Digital Oscilloscope,5,G03771,5,Digital Oscilloscope,0.9995371,True
+Digital Oscilloscope/digital_oscilloscope_0026.jpg,Digital Oscilloscope,5,G03769,5,Digital Oscilloscope,0.9973592,True
+Digital Oscilloscope/digital_oscilloscope_0035.jpg,Digital Oscilloscope,5,G03797,5,Digital Oscilloscope,0.9965089,True
+Digital Oscilloscope/digital_oscilloscope_0051.jpg,Digital Oscilloscope,5,G03809,5,Digital Oscilloscope,0.99931145,True
+Digital Oscilloscope/digital_oscilloscope_0052.jpg,Digital Oscilloscope,5,G03809,5,Digital Oscilloscope,0.99898976,True
+Digital Oscilloscope/digital_oscilloscope_0056.jpg,Digital Oscilloscope,5,G03813,5,Digital Oscilloscope,0.99960226,True
+Digital Oscilloscope/digital_oscilloscope_0059.jpg,Digital Oscilloscope,5,G03816,5,Digital Oscilloscope,0.99913627,True
+Digital Oscilloscope/digital_oscilloscope_0066.jpg,Digital Oscilloscope,5,G03822,5,Digital Oscilloscope,0.9997396,True
+Digital Oscilloscope/digital_oscilloscope_0067.jpg,Digital Oscilloscope,5,G03823,5,Digital Oscilloscope,0.9980221,True
+Digital Oscilloscope/digital_oscilloscope_0068.jpg,Digital Oscilloscope,5,G03823,5,Digital Oscilloscope,0.99784124,True
+Digital Oscilloscope/digital_oscilloscope_0093.jpg,Digital Oscilloscope,5,G03846,5,Digital Oscilloscope,0.99952376,True
+Digital Oscilloscope/digital_oscilloscope_0106.jpg,Digital Oscilloscope,5,G03859,5,Digital Oscilloscope,0.999864,True
+Digital Oscilloscope/digital_oscilloscope_0107.jpg,Digital Oscilloscope,5,G03859,5,Digital Oscilloscope,0.9998129,True
+Digital Oscilloscope/digital_oscilloscope_0111.jpg,Digital Oscilloscope,5,G03863,5,Digital Oscilloscope,0.99978167,True
+Digital Oscilloscope/digital_oscilloscope_0117.jpg,Digital Oscilloscope,5,G03868,5,Digital Oscilloscope,0.9998789,True
+Digital Oscilloscope/digital_oscilloscope_0120.jpg,Digital Oscilloscope,5,G03871,5,Digital Oscilloscope,0.9996716,True
+Digital Oscilloscope/digital_oscilloscope_0125.jpg,Digital Oscilloscope,5,G03876,5,Digital Oscilloscope,0.9997805,True
+Digital Oscilloscope/digital_oscilloscope_0131.jpg,Digital Oscilloscope,5,G03881,5,Digital Oscilloscope,0.99831724,True
+Digital Oscilloscope/digital_oscilloscope_0133.jpg,Digital Oscilloscope,5,G03883,5,Digital Oscilloscope,0.9961434,True
+Digital Oscilloscope/digital_oscilloscope_0143.jpg,Digital Oscilloscope,5,G03893,5,Digital Oscilloscope,0.99993396,True
+Digital Oscilloscope/digital_oscilloscope_0155.jpg,Digital Oscilloscope,5,G03905,5,Digital Oscilloscope,0.9995639,True
+Digital Oscilloscope/digital_oscilloscope_0167.jpg,Digital Oscilloscope,5,G03822,5,Digital Oscilloscope,0.9998004,True
+Digital Oscilloscope/digital_oscilloscope_0168.jpg,Digital Oscilloscope,5,G03823,5,Digital Oscilloscope,0.99765056,True
+Digital Oscilloscope/digital_oscilloscope_0175.jpg,Digital Oscilloscope,5,G03920,5,Digital Oscilloscope,0.9977477,True
+Digital Oscilloscope/digital_oscilloscope_0182.jpg,Digital Oscilloscope,5,G03926,5,Digital Oscilloscope,0.99934727,True
+Digital Oscilloscope/digital_oscilloscope_0186.jpg,Digital Oscilloscope,5,G03930,5,Digital Oscilloscope,0.9996462,True
+Digital Oscilloscope/digital_oscilloscope_0189.jpg,Digital Oscilloscope,5,G03933,5,Digital Oscilloscope,0.9998932,True
+Digital Oscilloscope/digital_oscilloscope_0190.jpg,Digital Oscilloscope,5,G03934,5,Digital Oscilloscope,0.99979705,True
+Digital Oscilloscope/digital_oscilloscope_0192.jpg,Digital Oscilloscope,5,G03936,5,Digital Oscilloscope,0.99917006,True
+Digital Oscilloscope/digital_oscilloscope_0194.jpg,Digital Oscilloscope,5,G03938,5,Digital Oscilloscope,0.99984765,True
+Digital Oscilloscope/digital_oscilloscope_0195.jpg,Digital Oscilloscope,5,G03939,5,Digital Oscilloscope,0.99995375,True
+Diode/diode_0013.jpg,Diode,6,G03952,6,Diode,0.9858957,True
+Diode/diode_0032.jpg,Diode,6,G03971,6,Diode,0.947144,True
+Diode/diode_0047.jpg,Diode,6,G03985,6,Diode,0.9490218,True
+Diode/diode_0086.jpg,Diode,6,G04017,6,Diode,0.975583,True
+Diode/diode_0087.jpg,Diode,6,G04018,6,Diode,0.9888181,True
+Diode/diode_0089.jpg,Diode,6,G04020,6,Diode,0.9910693,True
+Diode/diode_0090.jpg,Diode,6,G04021,6,Diode,0.9934111,True
+Diode/diode_0118.jpg,Diode,6,G04047,19,Resistor,0.7115095,False
+Diode/diode_0127.jpg,Diode,6,G04056,6,Diode,0.99870527,True
+Diode/diode_0139.jpg,Diode,6,G04068,6,Diode,0.80489373,True
+Diode/diode_0144.jpg,Diode,6,G04073,6,Diode,0.9320325,True
+Diode/diode_0155.jpg,Diode,6,G04084,6,Diode,0.99305856,True
+Diode/diode_0161.jpg,Diode,6,G04090,6,Diode,0.9735649,True
+Diode/diode_0168.jpg,Diode,6,G04097,6,Diode,0.9979032,True
+Diode/diode_0171.jpg,Diode,6,G04100,6,Diode,0.9896791,True
+Diode/diode_0182.jpg,Diode,6,G04111,6,Diode,0.97689784,True
+Diode/diode_0188.jpg,Diode,6,G04117,6,Diode,0.9980573,True
+Diode/diode_0189.jpg,Diode,6,G04118,6,Diode,0.9983729,True
+Diode/diode_0199.jpg,Diode,6,G04128,6,Diode,0.9975299,True
+Diode/diode_0201.jpg,Diode,6,G04130,6,Diode,0.9946404,True
+Diode/diode_0202.jpg,Diode,6,G04131,6,Diode,0.99440867,True
+Diode/diode_0205.jpg,Diode,6,G04134,6,Diode,0.99474525,True
+Diode/diode_0211.jpg,Diode,6,G04140,6,Diode,0.997769,True
+Diode/diode_0223.jpg,Diode,6,G04150,6,Diode,0.99140245,True
+Diode/diode_0226.jpg,Diode,6,G04153,6,Diode,0.9936864,True
+Diode/diode_0227.jpg,Diode,6,G04154,6,Diode,0.99680555,True
+Diode/diode_0230.jpg,Diode,6,G04157,6,Diode,0.9921394,True
+Diode/diode_0235.jpg,Diode,6,G04162,6,Diode,0.99545175,True
+Diode/diode_0241.jpg,Diode,6,G04168,6,Diode,0.8597531,True
+Diode/diode_0247.jpg,Diode,6,G04174,6,Diode,0.63367486,True
+Diode/diode_0249.jpg,Diode,6,G04176,19,Resistor,0.5273708,False
+Diode/diode_0252.jpg,Diode,6,G04179,6,Diode,0.88334465,True
+Diode/diode_0253.jpg,Diode,6,G04180,6,Diode,0.990622,True
+Diode/diode_0256.jpg,Diode,6,G04183,6,Diode,0.9817587,True
+Diode/diode_0257.jpg,Diode,6,G04184,6,Diode,0.98048407,True
+Diode/diode_0258.jpg,Diode,6,G04185,6,Diode,0.9179992,True
+Diode/diode_0259.jpg,Diode,6,G04186,6,Diode,0.9446085,True
+Diode/diode_0275.jpg,Diode,6,G04202,6,Diode,0.86211735,True
+Diode/diode_0276.jpg,Diode,6,G04203,6,Diode,0.995484,True
+Diode/diode_0295.jpg,Diode,6,G04221,6,Diode,0.99366003,True
+Diode/diode_0297.jpg,Diode,6,G04222,6,Diode,0.99789137,True
+Diode/diode_0313.jpg,Diode,6,G04238,6,Diode,0.707018,True
+Diode/diode_0321.jpg,Diode,6,G04246,6,Diode,0.5805958,True
+Diode/diode_0323.jpg,Diode,6,G04248,19,Resistor,0.79521585,False
+Diode/diode_0325.jpg,Diode,6,G04250,3,Capacitor,0.5113106,False
+Diode/diode_0329.jpg,Diode,6,G04254,6,Diode,0.9263444,True
+Diode/diode_0330.jpg,Diode,6,G04255,6,Diode,0.5995447,True
+Diode/diode_0337.jpg,Diode,6,G04262,19,Resistor,0.8496505,False
+Diode/diode_0338.jpg,Diode,6,G06758,11,LED,0.54572076,False
+Diode/diode_0343.jpg,Diode,6,G04267,19,Resistor,0.90871024,False
+Diode/diode_0345.jpg,Diode,6,G04269,6,Diode,0.8241186,True
+Diode/diode_0356.jpg,Diode,6,G04279,6,Diode,0.84604526,True
+Diode/diode_0361.jpg,Diode,6,G04284,6,Diode,0.76065767,True
+Diode/diode_0372.jpg,Diode,6,G04294,6,Diode,0.99570113,True
+Diode/diode_0374.jpg,Diode,6,G04296,6,Diode,0.9937534,True
+Diode/diode_0379.jpg,Diode,6,G04301,6,Diode,0.9935906,True
+Diode/diode_0382.jpg,Diode,6,G04304,6,Diode,0.9935865,True
+Diode/diode_0396.jpg,Diode,6,G04317,6,Diode,0.99770206,True
+Diode/diode_0397.jpg,Diode,6,G04202,6,Diode,0.7656424,True
+Flashdrive/flashdrive_0003.jpg,Flashdrive,7,G04329,7,Flashdrive,0.99897766,True
+Flashdrive/flashdrive_0005.jpg,Flashdrive,7,G04331,7,Flashdrive,0.99912757,True
+Flashdrive/flashdrive_0011.jpg,Flashdrive,7,G04337,7,Flashdrive,0.9147021,True
+Flashdrive/flashdrive_0030.jpg,Flashdrive,7,G04356,7,Flashdrive,0.97692114,True
+Flashdrive/flashdrive_0032.jpg,Flashdrive,7,G04358,7,Flashdrive,0.9898499,True
+Flashdrive/flashdrive_0034.jpg,Flashdrive,7,G04360,7,Flashdrive,0.8569026,True
+Flashdrive/flashdrive_0037.jpg,Flashdrive,7,G04363,7,Flashdrive,0.99896157,True
+Flashdrive/flashdrive_0043.jpg,Flashdrive,7,G04369,7,Flashdrive,0.9843716,True
+Flashdrive/flashdrive_0049.jpg,Flashdrive,7,G04375,7,Flashdrive,0.9644703,True
+Flashdrive/flashdrive_0058.jpg,Flashdrive,7,G04384,7,Flashdrive,0.7840312,True
+Flashdrive/flashdrive_0062.jpg,Flashdrive,7,G04387,7,Flashdrive,0.9529569,True
+Flashdrive/flashdrive_0063.jpg,Flashdrive,7,G04388,7,Flashdrive,0.9094056,True
+Flashdrive/flashdrive_0065.jpg,Flashdrive,7,G04390,7,Flashdrive,0.95954674,True
+Flashdrive/flashdrive_0073.jpg,Flashdrive,7,G04396,14,Mobile,0.44040537,False
+Flashdrive/flashdrive_0074.jpg,Flashdrive,7,G04397,21,Transistor,0.51627064,False
+Flashdrive/flashdrive_0077.jpg,Flashdrive,7,G04399,7,Flashdrive,0.8017671,True
+Flashdrive/flashdrive_0106.jpg,Flashdrive,7,G04427,7,Flashdrive,0.9798211,True
+Flashdrive/flashdrive_0114.jpg,Flashdrive,7,G04435,7,Flashdrive,0.99656975,True
+Flashdrive/flashdrive_0116.jpg,Flashdrive,7,G04437,7,Flashdrive,0.9992453,True
+Flashdrive/flashdrive_0121.jpg,Flashdrive,7,G04442,7,Flashdrive,0.9190754,True
+Flashdrive/flashdrive_0147.jpg,Flashdrive,7,G04468,7,Flashdrive,0.9181702,True
+Flashdrive/flashdrive_0152.jpg,Flashdrive,7,G04473,7,Flashdrive,0.871591,True
+Flashdrive/flashdrive_0153.jpg,Flashdrive,7,G04474,7,Flashdrive,0.7768737,True
+Flashdrive/flashdrive_0155.jpg,Flashdrive,7,G04476,7,Flashdrive,0.6463963,True
+Flashdrive/flashdrive_0157.jpg,Flashdrive,7,G04478,7,Flashdrive,0.9947306,True
+Flashdrive/flashdrive_0161.jpg,Flashdrive,7,G04482,7,Flashdrive,0.99746776,True
+Flashdrive/flashdrive_0169.jpg,Flashdrive,7,G04490,7,Flashdrive,0.9871995,True
+Flashdrive/flashdrive_0181.jpg,Flashdrive,7,G04501,7,Flashdrive,0.9947018,True
+Flashdrive/flashdrive_0184.jpg,Flashdrive,7,G04504,7,Flashdrive,0.6641277,True
+Headphone/headphone_0010.jpg,Headphone,8,G04517,8,Headphone,0.9976439,True
+Headphone/headphone_0019.jpg,Headphone,8,G04523,8,Headphone,0.9993303,True
+Headphone/headphone_0020.jpg,Headphone,8,G04524,8,Headphone,0.9759753,True
+Headphone/headphone_0023.jpg,Headphone,8,G04527,8,Headphone,0.99964035,True
+Headphone/headphone_0032.jpg,Headphone,8,G04536,8,Headphone,0.99027073,True
+Headphone/headphone_0036.jpg,Headphone,8,G04540,8,Headphone,0.9990044,True
+Headphone/headphone_0037.jpg,Headphone,8,G04541,8,Headphone,0.9995821,True
+Headphone/headphone_0044.jpg,Headphone,8,G04548,8,Headphone,0.9556233,True
+Headphone/headphone_0046.jpg,Headphone,8,G04550,8,Headphone,0.54920965,True
+Headphone/headphone_0047.jpg,Headphone,8,G04551,8,Headphone,0.9999423,True
+Headphone/headphone_0060.jpg,Headphone,8,G04564,8,Headphone,0.9539625,True
+Headphone/headphone_0061.jpg,Headphone,8,G04565,8,Headphone,0.96594363,True
+Headphone/headphone_0065.jpg,Headphone,8,G04569,8,Headphone,0.9983407,True
+Headphone/headphone_0066.jpg,Headphone,8,G04570,8,Headphone,0.9995184,True
+Headphone/headphone_0071.jpg,Headphone,8,G04575,8,Headphone,0.99066204,True
+Headphone/headphone_0077.jpg,Headphone,8,G04581,8,Headphone,0.9882544,True
+Headphone/headphone_0082.jpg,Headphone,8,G04586,8,Headphone,0.6187199,True
+Headphone/headphone_0087.jpg,Headphone,8,G04591,8,Headphone,0.9955161,True
+Headphone/headphone_0093.jpg,Headphone,8,G04597,8,Headphone,0.9995189,True
+Headphone/headphone_0094.jpg,Headphone,8,G04598,8,Headphone,0.496651,True
+Headphone/headphone_0095.jpg,Headphone,8,G04599,8,Headphone,0.9999783,True
+Headphone/headphone_0096.jpg,Headphone,8,G04602,8,Headphone,0.99597424,True
+Headphone/headphone_0097.jpg,Headphone,8,G05254,8,Headphone,0.99939847,True
+Headphone/headphone_0103.jpg,Headphone,8,G04602,8,Headphone,0.99133307,True
+Headphone/headphone_0109.jpg,Headphone,8,G04604,4,Charger Adaptor,0.8339669,False
+Headphone/headphone_0110.jpg,Headphone,8,G04604,4,Charger Adaptor,0.81597,False
+Headphone/headphone_0118.jpg,Headphone,8,G04609,8,Headphone,0.99954444,True
+Headphone/headphone_0123.jpg,Headphone,8,G04614,8,Headphone,0.9987943,True
+Headphone/headphone_0133.jpg,Headphone,8,G04624,8,Headphone,0.9946261,True
+Headphone/headphone_0147.jpg,Headphone,8,G04637,8,Headphone,0.9998017,True
+Headphone/headphone_0148.jpg,Headphone,8,G04638,8,Headphone,0.990986,True
+Headphone/headphone_0170.jpg,Headphone,8,G04517,8,Headphone,0.9993849,True
+Headphone/headphone_0174.jpg,Headphone,8,G04660,15,Mouse,0.8936782,False
+Headphone/headphone_0205.jpg,Headphone,8,G04665,8,Headphone,0.9994947,True
+Headphone/headphone_0208.jpg,Headphone,8,G04668,8,Headphone,0.99918073,True
+Headphone/headphone_0219.jpg,Headphone,8,G04674,8,Headphone,0.99864036,True
+Headphone/headphone_0252.jpg,Headphone,8,G04707,8,Headphone,0.9995085,True
+Headphone/headphone_0279.jpg,Headphone,8,G04733,8,Headphone,0.9997949,True
+Headphone/headphone_0282.jpg,Headphone,8,G04736,8,Headphone,0.99980694,True
+Headphone/headphone_0283.jpg,Headphone,8,G04737,8,Headphone,0.99863666,True
+Headphone/headphone_0291.jpg,Headphone,8,G04745,8,Headphone,0.99707425,True
+Headphone/headphone_0306.jpg,Headphone,8,G04760,8,Headphone,0.9715665,True
+Headphone/headphone_0308.jpg,Headphone,8,G04762,8,Headphone,0.9976476,True
+Headphone/headphone_0311.jpg,Headphone,8,G04765,8,Headphone,0.827184,True
+Headphone/headphone_0312.jpg,Headphone,8,G04766,8,Headphone,0.6681217,True
+Headphone/headphone_0314.jpg,Headphone,8,G04768,8,Headphone,0.997623,True
+Headphone/headphone_0316.jpg,Headphone,8,G04770,8,Headphone,0.9802955,True
+Headphone/headphone_0321.jpg,Headphone,8,G04775,8,Headphone,0.9977823,True
+Headphone/headphone_0325.jpg,Headphone,8,G04779,8,Headphone,0.92652005,True
+Headphone/headphone_0328.jpg,Headphone,8,G04782,8,Headphone,0.9856716,True
+Headphone/headphone_0345.jpg,Headphone,8,G04799,4,Charger Adaptor,0.56736416,False
+Headphone/headphone_0351.jpg,Headphone,8,G04805,8,Headphone,0.9987184,True
+Headphone/headphone_0355.jpg,Headphone,8,G04809,8,Headphone,0.99975187,True
+Headphone/headphone_0359.jpg,Headphone,8,G04812,3,Capacitor,0.65505874,False
+Headphone/headphone_0364.jpg,Headphone,8,G04817,8,Headphone,0.99957997,True
+Headphone/headphone_0381.jpg,Headphone,8,G04834,8,Headphone,0.9884751,True
+Headphone/headphone_0382.jpg,Headphone,8,G04835,8,Headphone,0.9953922,True
+Headphone/headphone_0383.jpg,Headphone,8,G04836,8,Headphone,0.95745295,True
+Headphone/headphone_0384.jpg,Headphone,8,G04837,8,Headphone,0.9675981,True
+Headphone/headphone_0385.jpg,Headphone,8,G04838,8,Headphone,0.99391234,True
+Headphone/headphone_0392.jpg,Headphone,8,G04845,8,Headphone,0.99947983,True
+Headphone/headphone_0402.jpg,Headphone,8,G04855,8,Headphone,0.99886703,True
+Headphone/headphone_0408.jpg,Headphone,8,G04861,8,Headphone,0.9924251,True
+Headphone/headphone_0440.jpg,Headphone,8,G04892,3,Capacitor,0.36685768,False
+Headphone/headphone_0448.jpg,Headphone,8,G04900,8,Headphone,0.9871925,True
+Headphone/headphone_0452.jpg,Headphone,8,G04904,8,Headphone,0.87682605,True
+Headphone/headphone_0465.jpg,Headphone,8,G04917,8,Headphone,0.9668151,True
+Headphone/headphone_0468.jpg,Headphone,8,G04920,8,Headphone,0.997122,True
+Headphone/headphone_0480.jpg,Headphone,8,G04932,8,Headphone,0.9738999,True
+Headphone/headphone_0486.jpg,Headphone,8,G04938,8,Headphone,0.9860898,True
+Headphone/headphone_0490.jpg,Headphone,8,G04942,8,Headphone,0.9555133,True
+Headphone/headphone_0493.jpg,Headphone,8,G04945,8,Headphone,0.98906296,True
+Headphone/headphone_0525.jpg,Headphone,8,G04977,8,Headphone,0.9785646,True
+Headphone/headphone_0540.jpg,Headphone,8,G04992,8,Headphone,0.9918167,True
+Headphone/headphone_0549.jpg,Headphone,8,G05001,8,Headphone,0.9944623,True
+Headphone/headphone_0550.jpg,Headphone,8,G05002,8,Headphone,0.9930207,True
+Headphone/headphone_0555.jpg,Headphone,8,G05007,8,Headphone,0.99116474,True
+Headphone/headphone_0556.jpg,Headphone,8,G05008,8,Headphone,0.7149016,True
+Headphone/headphone_0560.jpg,Headphone,8,G05012,8,Headphone,0.99956626,True
+Headphone/headphone_0571.jpg,Headphone,8,G05022,8,Headphone,0.99570674,True
+Headphone/headphone_0591.jpg,Headphone,8,G05042,8,Headphone,0.99975723,True
+Headphone/headphone_0599.jpg,Headphone,8,G05050,8,Headphone,0.91740155,True
+Headphone/headphone_0606.jpg,Headphone,8,G05057,8,Headphone,0.99876356,True
+Headphone/headphone_0607.jpg,Headphone,8,G05058,8,Headphone,0.99988556,True
+Headphone/headphone_0611.jpg,Headphone,8,G05062,8,Headphone,0.96829057,True
+Headphone/headphone_0616.jpg,Headphone,8,G05067,8,Headphone,0.8269895,True
+Headphone/headphone_0619.jpg,Headphone,8,G05070,8,Headphone,0.4930557,True
+Headphone/headphone_0624.jpg,Headphone,8,G05075,8,Headphone,0.9697778,True
+Headphone/headphone_0628.jpg,Headphone,8,G05078,8,Headphone,0.9989685,True
+Headphone/headphone_0636.jpg,Headphone,8,G05086,8,Headphone,0.9785422,True
+Headphone/headphone_0643.jpg,Headphone,8,G05093,8,Headphone,0.99960774,True
+Headphone/headphone_0650.jpg,Headphone,8,G05100,8,Headphone,0.97200733,True
+Headphone/headphone_0651.jpg,Headphone,8,G05101,8,Headphone,0.9922522,True
+Headphone/headphone_0653.jpg,Headphone,8,G05103,8,Headphone,0.52937293,True
+Headphone/headphone_0660.jpg,Headphone,8,G05110,8,Headphone,0.8991099,True
+Headphone/headphone_0673.jpg,Headphone,8,G05123,8,Headphone,0.888533,True
+Headphone/headphone_0690.jpg,Headphone,8,G05140,8,Headphone,0.9994679,True
+Headphone/headphone_0691.jpg,Headphone,8,G05141,8,Headphone,0.9993235,True
+Headphone/headphone_0700.jpg,Headphone,8,G05149,8,Headphone,0.9919471,True
+Headphone/headphone_0704.jpg,Headphone,8,G05153,8,Headphone,0.99855334,True
+Headphone/headphone_0717.jpg,Headphone,8,G05166,8,Headphone,0.9985745,True
+Headphone/headphone_0718.jpg,Headphone,8,G05166,8,Headphone,0.97264796,True
+Headphone/headphone_0721.jpg,Headphone,8,G05169,8,Headphone,0.9923224,True
+Headphone/headphone_0722.jpg,Headphone,8,G05170,8,Headphone,0.99952173,True
+Headphone/headphone_0768.jpg,Headphone,8,G05215,8,Headphone,0.9974668,True
+Headphone/headphone_0771.jpg,Headphone,8,G05218,8,Headphone,0.9997818,True
+Headphone/headphone_0782.jpg,Headphone,8,G05229,8,Headphone,0.99438405,True
+Headphone/headphone_0784.jpg,Headphone,8,G05231,8,Headphone,0.9990927,True
+Headphone/headphone_0813.jpg,Headphone,8,G04602,8,Headphone,0.99480116,True
+Headphone/headphone_0817.jpg,Headphone,8,G05254,8,Headphone,0.9997688,True
+Headphone/headphone_0818.jpg,Headphone,8,G05254,8,Headphone,0.99980897,True
+Headphone/headphone_0819.jpg,Headphone,8,G05254,8,Headphone,0.9994562,True
+Headphone/headphone_0820.jpg,Headphone,8,G05254,8,Headphone,0.99955124,True
+Headphone/headphone_0821.jpg,Headphone,8,G05254,8,Headphone,0.99910957,True
+Headphone/headphone_0822.jpg,Headphone,8,G04602,8,Headphone,0.9946674,True
+Headphone/headphone_0823.jpg,Headphone,8,G05254,8,Headphone,0.9994215,True
+Headphone/headphone_0832.jpg,Headphone,8,G04602,8,Headphone,0.99556786,True
+Headphone/headphone_0838.jpg,Headphone,8,G04602,8,Headphone,0.99767953,True
+Headphone/headphone_0852.jpg,Headphone,8,G04602,8,Headphone,0.99631834,True
+Headphone/headphone_0861.jpg,Headphone,8,G04602,8,Headphone,0.9963959,True
+Headphone/headphone_0877.jpg,Headphone,8,G04604,4,Charger Adaptor,0.84142435,False
+Headphone/headphone_0878.jpg,Headphone,8,G04604,4,Charger Adaptor,0.9017146,False
+Headphone/headphone_0879.jpg,Headphone,8,G04604,4,Charger Adaptor,0.8378708,False
+Headphone/headphone_0880.jpg,Headphone,8,G04604,4,Charger Adaptor,0.9313553,False
+Headphone/headphone_0892.jpg,Headphone,8,G05264,8,Headphone,0.9982414,True
+Headphone/headphone_0893.jpg,Headphone,8,G05264,8,Headphone,0.9978235,True
+Headphone/headphone_0894.jpg,Headphone,8,G05264,8,Headphone,0.99764735,True
+Headphone/headphone_0895.jpg,Headphone,8,G05264,8,Headphone,0.9965056,True
+Headphone/headphone_0896.jpg,Headphone,8,G05264,8,Headphone,0.99641967,True
+Headphone/headphone_0940.jpg,Headphone,8,G04665,8,Headphone,0.99954516,True
+Headphone/headphone_0944.jpg,Headphone,8,G05285,8,Headphone,0.99993277,True
+Headphone/headphone_0945.jpg,Headphone,8,G05286,8,Headphone,0.9996176,True
+Headphone/headphone_0952.jpg,Headphone,8,G05293,8,Headphone,0.9999856,True
+Headphone/headphone_0956.jpg,Headphone,8,G05297,8,Headphone,0.99432665,True
+Headphone/headphone_0957.jpg,Headphone,8,G05298,8,Headphone,0.9998435,True
+Headphone/headphone_0958.jpg,Headphone,8,G05299,8,Headphone,0.9998568,True
+Headphone/headphone_0960.jpg,Headphone,8,G05301,8,Headphone,0.99994445,True
+Headphone/headphone_0964.jpg,Headphone,8,G05305,8,Headphone,0.99831104,True
+Headphone/headphone_0965.jpg,Headphone,8,G05306,8,Headphone,0.9978998,True
+Headphone/headphone_0978.jpg,Headphone,8,G05319,8,Headphone,0.9999888,True
+Headphone/headphone_0979.jpg,Headphone,8,G05320,8,Headphone,0.45243588,True
+Headphone/headphone_0996.jpg,Headphone,8,G05337,8,Headphone,0.8077566,True
+Headphone/headphone_1012.jpg,Headphone,8,G05353,15,Mouse,0.9656145,False
+Headphone/headphone_1020.jpg,Headphone,8,G05361,8,Headphone,0.67841935,True
+Headphone/headphone_1021.jpg,Headphone,8,G05362,4,Charger Adaptor,0.6523676,False
+Headphone/headphone_1033.jpg,Headphone,8,G05374,8,Headphone,0.99284405,True
+Headphone/headphone_1039.jpg,Headphone,8,G05380,8,Headphone,0.99692696,True
+Headphone/headphone_1040.jpg,Headphone,8,G05381,8,Headphone,0.998884,True
+Headphone/headphone_1043.jpg,Headphone,8,G05384,8,Headphone,0.8628061,True
+Headphone/headphone_1055.jpg,Headphone,8,G05394,8,Headphone,0.9350509,True
+Headphone/headphone_1059.jpg,Headphone,8,G05398,8,Headphone,0.5019958,True
+Headphone/headphone_1067.jpg,Headphone,8,G05406,8,Headphone,0.5253439,True
+Headphone/headphone_1071.jpg,Headphone,8,G05410,8,Headphone,0.99627006,True
+Headphone/headphone_1078.jpg,Headphone,8,G05417,8,Headphone,0.96188325,True
+Headphone/headphone_1081.jpg,Headphone,8,G05420,8,Headphone,0.99860746,True
+Headphone/headphone_1083.jpg,Headphone,8,G05422,8,Headphone,0.9996196,True
+Headphone/headphone_1090.jpg,Headphone,8,G05429,8,Headphone,0.9637091,True
+Headphone/headphone_1092.jpg,Headphone,8,G05431,8,Headphone,0.9964765,True
+Headphone/headphone_1104.jpg,Headphone,8,G05442,8,Headphone,0.9999746,True
+IC/ic_0008.jpg,IC,9,G05455,9,IC,0.9957628,True
+IC/ic_0010.jpg,IC,9,G05457,9,IC,0.98938096,True
+IC/ic_0015.jpg,IC,9,G05462,9,IC,0.9992999,True
+IC/ic_0024.jpg,IC,9,G05471,9,IC,0.9971277,True
+IC/ic_0034.jpg,IC,9,G05481,9,IC,0.6614536,True
+IC/ic_0042.jpg,IC,9,G05488,9,IC,0.99936694,True
+IC/ic_0053.jpg,IC,9,G05496,9,IC,0.9862918,True
+IC/ic_0064.jpg,IC,9,G05504,9,IC,0.878215,True
+IC/ic_0066.jpg,IC,9,G05505,9,IC,0.9150192,True
+IC/ic_0076.jpg,IC,9,G05515,9,IC,0.96577436,True
+IC/ic_0078.jpg,IC,9,G05517,9,IC,0.8522219,True
+IC/ic_0079.jpg,IC,9,G05518,9,IC,0.98175424,True
+IC/ic_0093.jpg,IC,9,G05528,9,IC,0.83956623,True
+IC/ic_0096.jpg,IC,9,G05531,9,IC,0.5825701,True
+IC/ic_0102.jpg,IC,9,G05535,9,IC,0.9967338,True
+IC/ic_0109.jpg,IC,9,G05538,9,IC,0.98269707,True
+Keyboard/keyboard_0001.jpg,Keyboard,10,G05541,10,Keyboard,0.99995005,True
+Keyboard/keyboard_0002.jpg,Keyboard,10,G05542,10,Keyboard,0.99950194,True
+Keyboard/keyboard_0003.jpg,Keyboard,10,G05543,10,Keyboard,0.99518114,True
+Keyboard/keyboard_0011.jpg,Keyboard,10,G05551,10,Keyboard,0.9969023,True
+Keyboard/keyboard_0020.jpg,Keyboard,10,G05560,10,Keyboard,0.99653083,True
+Keyboard/keyboard_0030.jpg,Keyboard,10,G05570,10,Keyboard,0.99990296,True
+Keyboard/keyboard_0033.jpg,Keyboard,10,G05542,10,Keyboard,0.99962306,True
+Keyboard/keyboard_0042.jpg,Keyboard,10,G05581,10,Keyboard,0.99522614,True
+Keyboard/keyboard_0047.jpg,Keyboard,10,G05586,10,Keyboard,0.9502141,True
+Keyboard/keyboard_0055.jpg,Keyboard,10,G05594,10,Keyboard,0.9987697,True
+Keyboard/keyboard_0093.jpg,Keyboard,10,G05632,10,Keyboard,0.99697065,True
+Keyboard/keyboard_0105.jpg,Keyboard,10,G05644,10,Keyboard,0.9973369,True
+Keyboard/keyboard_0106.jpg,Keyboard,10,G05645,10,Keyboard,0.9851628,True
+Keyboard/keyboard_0111.jpg,Keyboard,10,G05650,10,Keyboard,0.9985839,True
+Keyboard/keyboard_0115.jpg,Keyboard,10,G05654,8,Headphone,0.89347595,False
+Keyboard/keyboard_0122.jpg,Keyboard,10,G05661,10,Keyboard,0.9995473,True
+Keyboard/keyboard_0123.jpg,Keyboard,10,G05662,10,Keyboard,0.9998093,True
+Keyboard/keyboard_0124.jpg,Keyboard,10,G05663,10,Keyboard,0.9945971,True
+Keyboard/keyboard_0125.jpg,Keyboard,10,G05664,10,Keyboard,0.999624,True
+Keyboard/keyboard_0129.jpg,Keyboard,10,G05668,10,Keyboard,0.9137993,True
+Keyboard/keyboard_0136.jpg,Keyboard,10,G05675,14,Mobile,0.5245935,False
+Keyboard/keyboard_0142.jpg,Keyboard,10,G05681,10,Keyboard,0.9254667,True
+Keyboard/keyboard_0146.jpg,Keyboard,10,G05685,10,Keyboard,0.9272495,True
+Keyboard/keyboard_0153.jpg,Keyboard,10,G05692,10,Keyboard,0.99982774,True
+Keyboard/keyboard_0156.jpg,Keyboard,10,G05695,10,Keyboard,0.9951079,True
+Keyboard/keyboard_0161.jpg,Keyboard,10,G05700,10,Keyboard,0.9982651,True
+Keyboard/keyboard_0164.jpg,Keyboard,10,G05703,10,Keyboard,0.99913496,True
+Keyboard/keyboard_0172.jpg,Keyboard,10,G05711,10,Keyboard,0.9994993,True
+Keyboard/keyboard_0174.jpg,Keyboard,10,G05713,10,Keyboard,0.99864835,True
+Keyboard/keyboard_0175.jpg,Keyboard,10,G05714,10,Keyboard,0.9993868,True
+Keyboard/keyboard_0177.jpg,Keyboard,10,G05716,10,Keyboard,0.9996413,True
+Keyboard/keyboard_0181.jpg,Keyboard,10,G05720,10,Keyboard,0.99960583,True
+Keyboard/keyboard_0183.jpg,Keyboard,10,G05722,10,Keyboard,0.9893668,True
+Keyboard/keyboard_0185.jpg,Keyboard,10,G05724,10,Keyboard,0.9992736,True
+Keyboard/keyboard_0194.jpg,Keyboard,10,G05733,10,Keyboard,0.9997198,True
+Keyboard/keyboard_0197.jpg,Keyboard,10,G05736,10,Keyboard,0.99997866,True
+Keyboard/keyboard_0213.jpg,Keyboard,10,G05752,10,Keyboard,0.99868697,True
+Keyboard/keyboard_0227.jpg,Keyboard,10,G05766,10,Keyboard,0.98958606,True
+Keyboard/keyboard_0229.jpg,Keyboard,10,G05768,10,Keyboard,0.99486744,True
+Keyboard/keyboard_0230.jpg,Keyboard,10,G05769,10,Keyboard,0.9985166,True
+Keyboard/keyboard_0240.jpg,Keyboard,10,G05779,10,Keyboard,0.9998568,True
+Keyboard/keyboard_0244.jpg,Keyboard,10,G05783,10,Keyboard,0.99991727,True
+Keyboard/keyboard_0246.jpg,Keyboard,10,G05785,10,Keyboard,0.6213322,True
+Keyboard/keyboard_0264.jpg,Keyboard,10,G05803,10,Keyboard,0.99247324,True
+Keyboard/keyboard_0275.jpg,Keyboard,10,G05814,10,Keyboard,0.98655033,True
+Keyboard/keyboard_0276.jpg,Keyboard,10,G05815,10,Keyboard,0.84715974,True
+Keyboard/keyboard_0291.jpg,Keyboard,10,G05830,10,Keyboard,0.98662937,True
+Keyboard/keyboard_0295.jpg,Keyboard,10,G05834,10,Keyboard,0.904347,True
+Keyboard/keyboard_0299.jpg,Keyboard,10,G05838,12,Laptop,0.3622613,False
+Keyboard/keyboard_0312.jpg,Keyboard,10,G05851,10,Keyboard,0.9999398,True
+Keyboard/keyboard_0313.jpg,Keyboard,10,G05852,10,Keyboard,0.9931759,True
+Keyboard/keyboard_0326.jpg,Keyboard,10,G05865,10,Keyboard,0.99759465,True
+Keyboard/keyboard_0336.jpg,Keyboard,10,G05875,10,Keyboard,0.99481755,True
+Keyboard/keyboard_0342.jpg,Keyboard,10,G05881,10,Keyboard,0.6830702,True
+Keyboard/keyboard_0348.jpg,Keyboard,10,G05887,10,Keyboard,0.9986785,True
+Keyboard/keyboard_0350.jpg,Keyboard,10,G05889,10,Keyboard,0.99860865,True
+Keyboard/keyboard_0381.jpg,Keyboard,10,G05920,10,Keyboard,0.9992893,True
+Keyboard/keyboard_0391.jpg,Keyboard,10,G05929,10,Keyboard,0.95395684,True
+Keyboard/keyboard_0392.jpg,Keyboard,10,G05930,10,Keyboard,0.99889225,True
+Keyboard/keyboard_0402.jpg,Keyboard,10,G05939,10,Keyboard,0.999739,True
+Keyboard/keyboard_0403.jpg,Keyboard,10,G05940,10,Keyboard,0.9999449,True
+Keyboard/keyboard_0408.jpg,Keyboard,10,G05944,10,Keyboard,0.9998803,True
+Keyboard/keyboard_0419.jpg,Keyboard,10,G05955,10,Keyboard,0.9996338,True
+Keyboard/keyboard_0424.jpg,Keyboard,10,G05960,10,Keyboard,0.99026465,True
+Keyboard/keyboard_0430.jpg,Keyboard,10,G05966,10,Keyboard,0.9998306,True
+Keyboard/keyboard_0432.jpg,Keyboard,10,G05968,10,Keyboard,0.9999367,True
+Keyboard/keyboard_0433.jpg,Keyboard,10,G05969,10,Keyboard,0.99995565,True
+Keyboard/keyboard_0437.jpg,Keyboard,10,G05973,12,Laptop,0.68577784,False
+Keyboard/keyboard_0443.jpg,Keyboard,10,G05979,10,Keyboard,0.9983193,True
+Keyboard/keyboard_0452.jpg,Keyboard,10,G05988,10,Keyboard,0.9986767,True
+Keyboard/keyboard_0455.jpg,Keyboard,10,G05991,10,Keyboard,0.99762505,True
+Keyboard/keyboard_0456.jpg,Keyboard,10,G05992,10,Keyboard,0.99993646,True
+Keyboard/keyboard_0462.jpg,Keyboard,10,G05998,10,Keyboard,0.99996614,True
+Keyboard/keyboard_0464.jpg,Keyboard,10,G06000,10,Keyboard,0.99997854,True
+Keyboard/keyboard_0467.jpg,Keyboard,10,G06003,10,Keyboard,0.99986327,True
+Keyboard/keyboard_0472.jpg,Keyboard,10,G06008,10,Keyboard,0.9999895,True
+Keyboard/keyboard_0476.jpg,Keyboard,10,G06012,10,Keyboard,0.99996245,True
+Keyboard/keyboard_0486.jpg,Keyboard,10,G06022,10,Keyboard,0.99972934,True
+Keyboard/keyboard_0487.jpg,Keyboard,10,G06023,10,Keyboard,0.9999007,True
+Keyboard/keyboard_0488.jpg,Keyboard,10,G06024,10,Keyboard,0.9999188,True
+Keyboard/keyboard_0489.jpg,Keyboard,10,G06025,10,Keyboard,0.9999578,True
+Keyboard/keyboard_0503.jpg,Keyboard,10,G06039,10,Keyboard,0.9999883,True
+Keyboard/keyboard_0511.jpg,Keyboard,10,G06047,10,Keyboard,0.99225885,True
+Keyboard/keyboard_0523.jpg,Keyboard,10,G06059,10,Keyboard,0.99970883,True
+Keyboard/keyboard_0539.jpg,Keyboard,10,G06075,10,Keyboard,0.99996126,True
+Keyboard/keyboard_0543.jpg,Keyboard,10,G06079,10,Keyboard,0.9998355,True
+Keyboard/keyboard_0553.jpg,Keyboard,10,G06089,10,Keyboard,0.9998153,True
+Keyboard/keyboard_0554.jpg,Keyboard,10,G06090,10,Keyboard,0.99984384,True
+Keyboard/keyboard_0558.jpg,Keyboard,10,G06094,10,Keyboard,0.9964545,True
+Keyboard/keyboard_0572.jpg,Keyboard,10,G06108,10,Keyboard,0.99995995,True
+Keyboard/keyboard_0574.jpg,Keyboard,10,G06110,10,Keyboard,0.9891237,True
+Keyboard/keyboard_0579.jpg,Keyboard,10,G06115,10,Keyboard,0.9999777,True
+Keyboard/keyboard_0582.jpg,Keyboard,10,G06118,10,Keyboard,0.99993193,True
+Keyboard/keyboard_0595.jpg,Keyboard,10,G06131,10,Keyboard,0.9998398,True
+Keyboard/keyboard_0612.jpg,Keyboard,10,G06148,10,Keyboard,0.99996936,True
+Keyboard/keyboard_0624.jpg,Keyboard,10,G06160,10,Keyboard,0.99533075,True
+Keyboard/keyboard_0653.jpg,Keyboard,10,G06189,10,Keyboard,0.9999366,True
+Keyboard/keyboard_0658.jpg,Keyboard,10,G06194,10,Keyboard,0.99961203,True
+Keyboard/keyboard_0664.jpg,Keyboard,10,G06200,10,Keyboard,0.99973816,True
+Keyboard/keyboard_0665.jpg,Keyboard,10,G06201,10,Keyboard,0.9996927,True
+Keyboard/keyboard_0674.jpg,Keyboard,10,G06210,10,Keyboard,0.99950194,True
+Keyboard/keyboard_0681.jpg,Keyboard,10,G06217,10,Keyboard,0.9875306,True
+LED/led_0011.jpg,LED,11,G06232,11,LED,0.9991841,True
+LED/led_0012.jpg,LED,11,G06233,11,LED,0.9979411,True
+LED/led_0023.jpg,LED,11,G06244,11,LED,0.998047,True
+LED/led_0025.jpg,LED,11,G06246,11,LED,0.99401385,True
+LED/led_0050.jpg,LED,11,G06271,11,LED,0.98303944,True
+LED/led_0052.jpg,LED,11,G12792,3,Capacitor,0.7131207,False
+LED/led_0059.jpg,LED,11,G06278,11,LED,0.99163,True
+LED/led_0081.jpg,LED,11,G06298,11,LED,0.9860285,True
+LED/led_0097.jpg,LED,11,G06314,11,LED,0.9999666,True
+LED/led_0098.jpg,LED,11,G06315,11,LED,0.99986255,True
+LED/led_0124.jpg,LED,11,G06341,11,LED,0.965987,True
+LED/led_0136.jpg,LED,11,G06352,11,LED,0.99801314,True
+LED/led_0139.jpg,LED,11,G06355,11,LED,0.9995401,True
+LED/led_0168.jpg,LED,11,G06384,11,LED,0.9906193,True
+LED/led_0179.jpg,LED,11,G06394,11,LED,0.691894,True
+LED/led_0182.jpg,LED,11,G06397,11,LED,0.9624496,True
+LED/led_0192.jpg,LED,11,G06407,11,LED,0.95863605,True
+LED/led_0224.jpg,LED,11,G06438,11,LED,0.9987337,True
+LED/led_0226.jpg,LED,11,G06440,11,LED,0.9980678,True
+LED/led_0232.jpg,LED,11,G06446,11,LED,0.9951788,True
+LED/led_0235.jpg,LED,11,G06449,11,LED,0.9988796,True
+LED/led_0249.jpg,LED,11,G06463,11,LED,0.9875887,True
+LED/led_0253.jpg,LED,11,G06467,11,LED,0.9883378,True
+LED/led_0256.jpg,LED,11,G06470,11,LED,0.99772733,True
+LED/led_0264.jpg,LED,11,G06478,11,LED,0.8500778,True
+LED/led_0275.jpg,LED,11,G06489,11,LED,0.8846673,True
+LED/led_0283.jpg,LED,11,G06497,11,LED,0.99493104,True
+LED/led_0288.jpg,LED,11,G06502,11,LED,0.96384895,True
+LED/led_0289.jpg,LED,11,G06503,11,LED,0.9666578,True
+LED/led_0292.jpg,LED,11,G06506,11,LED,0.99286133,True
+LED/led_0297.jpg,LED,11,G06511,11,LED,0.99883443,True
+LED/led_0299.jpg,LED,11,G06513,11,LED,0.92970186,True
+LED/led_0301.jpg,LED,11,G06515,11,LED,0.9441944,True
+LED/led_0303.jpg,LED,11,G06517,11,LED,0.99991274,True
+LED/led_0306.jpg,LED,11,G06520,11,LED,0.99963677,True
+LED/led_0308.jpg,LED,11,G06522,11,LED,0.99896765,True
+LED/led_0311.jpg,LED,11,G06525,11,LED,0.99618065,True
+LED/led_0324.jpg,LED,11,G06537,11,LED,0.9999894,True
+LED/led_0333.jpg,LED,11,G06546,11,LED,0.99916244,True
+LED/led_0345.jpg,LED,11,G06558,11,LED,0.9999876,True
+LED/led_0346.jpg,LED,11,G06559,11,LED,0.9999962,True
+LED/led_0347.jpg,LED,11,G06560,11,LED,0.9999026,True
+LED/led_0352.jpg,LED,11,G06564,11,LED,0.99999774,True
+LED/led_0388.jpg,LED,11,G06598,11,LED,0.95642155,True
+LED/led_0390.jpg,LED,11,G06600,11,LED,0.99150556,True
+LED/led_0393.jpg,LED,11,G06603,11,LED,0.99999154,True
+LED/led_0394.jpg,LED,11,G06604,11,LED,0.99999154,True
+LED/led_0404.jpg,LED,11,G06614,11,LED,0.9999629,True
+LED/led_0414.jpg,LED,11,G06624,11,LED,0.9999722,True
+LED/led_0422.jpg,LED,11,G06632,11,LED,0.9999205,True
+LED/led_0432.jpg,LED,11,G06641,11,LED,0.99996924,True
+LED/led_0433.jpg,LED,11,G06642,11,LED,0.9999721,True
+LED/led_0455.jpg,LED,11,G06664,11,LED,0.99790287,True
+LED/led_0458.jpg,LED,11,G06667,11,LED,0.9821993,True
+LED/led_0464.jpg,LED,11,G06673,11,LED,0.9999864,True
+LED/led_0465.jpg,LED,11,G06674,11,LED,0.9999943,True
+LED/led_0468.jpg,LED,11,G06677,11,LED,0.99853766,True
+LED/led_0476.jpg,LED,11,G06685,11,LED,0.9999535,True
+LED/led_0478.jpg,LED,11,G06687,11,LED,0.99983454,True
+LED/led_0485.jpg,LED,11,G06694,11,LED,0.99979764,True
+LED/led_0496.jpg,LED,11,G06705,11,LED,0.9999696,True
+LED/led_0502.jpg,LED,11,G06711,11,LED,0.99994695,True
+LED/led_0505.jpg,LED,11,G06714,11,LED,0.99990153,True
+LED/led_0506.jpg,LED,11,G06715,11,LED,0.9999782,True
+LED/led_0509.jpg,LED,11,G06718,11,LED,0.99586135,True
+LED/led_0537.jpg,LED,11,G06745,11,LED,0.9990256,True
+LED/led_0542.jpg,LED,11,G06750,11,LED,0.94405806,True
+LED/led_0550.jpg,LED,11,G06758,3,Capacitor,0.9351857,False
+LED/led_0551.jpg,LED,11,G06758,11,LED,0.99936837,True
+LED/led_0560.jpg,LED,11,G06764,11,LED,0.9997867,True
+LED/led_0587.jpg,LED,11,G06780,11,LED,0.9990393,True
+LED/led_0594.jpg,LED,11,G06785,11,LED,0.9880265,True
+LED/led_0601.jpg,LED,11,G06792,19,Resistor,0.6944048,False
+LED/led_0614.jpg,LED,11,G06804,11,LED,0.99400866,True
+LED/led_0619.jpg,LED,11,G06809,12,Laptop,0.91864866,False
+LED/led_0622.jpg,LED,11,G06812,11,LED,0.75021017,True
+LED/led_0623.jpg,LED,11,G06813,11,LED,0.9903244,True
+LED/led_0630.jpg,LED,11,G06820,11,LED,0.96085906,True
+LED/led_0642.jpg,LED,11,G06832,11,LED,0.995685,True
+LED/led_0645.jpg,LED,11,G06835,11,LED,0.9422857,True
+LED/led_0648.jpg,LED,11,G06838,11,LED,0.9926564,True
+LED/led_0676.jpg,LED,11,G06864,11,LED,0.80699474,True
+LED/led_0688.jpg,LED,11,G06876,11,LED,0.9869818,True
+LED/led_0689.jpg,LED,11,G06877,11,LED,0.99564916,True
+LED/led_0704.jpg,LED,11,G06892,11,LED,0.97705895,True
+LED/led_0707.jpg,LED,11,G06895,11,LED,0.9914601,True
+LED/led_0719.jpg,LED,11,G06907,11,LED,0.99051267,True
+LED/led_0721.jpg,LED,11,G06909,11,LED,0.88782316,True
+LED/led_0727.jpg,LED,11,G06915,11,LED,0.9971691,True
+LED/led_0729.jpg,LED,11,G06917,11,LED,0.9874686,True
+LED/led_0738.jpg,LED,11,G06925,11,LED,0.87678456,True
+LED/led_0746.jpg,LED,11,G06933,11,LED,0.8697138,True
+LED/led_0752.jpg,LED,11,G06939,11,LED,0.9585657,True
+LED/led_0753.jpg,LED,11,G06940,11,LED,0.93900806,True
+LED/led_0772.jpg,LED,11,G06959,11,LED,0.8880401,True
+LED/led_0793.jpg,LED,11,G06980,11,LED,0.81175894,True
+LED/led_0797.jpg,LED,11,G06984,11,LED,0.97890407,True
+LED/led_0806.jpg,LED,11,G06993,11,LED,0.98938936,True
+LED/led_0814.jpg,LED,11,G07001,11,LED,0.79342145,True
+LED/led_0823.jpg,LED,11,G07010,11,LED,0.9492932,True
+LED/led_0825.jpg,LED,11,G07012,11,LED,0.8399563,True
+LED/led_0833.jpg,LED,11,G07020,11,LED,0.81820714,True
+LED/led_0847.jpg,LED,11,G07034,11,LED,0.6941651,True
+LED/led_0863.jpg,LED,11,G07050,11,LED,0.9998715,True
+LED/led_0864.jpg,LED,11,G07051,11,LED,0.9981019,True
+LED/led_0869.jpg,LED,11,G07055,11,LED,0.99695444,True
+LED/led_0878.jpg,LED,11,G07064,11,LED,0.9999558,True
+LED/led_0880.jpg,LED,11,G07066,11,LED,0.9996043,True
+LED/led_0894.jpg,LED,11,G07079,11,LED,0.99947995,True
+LED/led_0897.jpg,LED,11,G07082,11,LED,0.99964595,True
+LED/led_0899.jpg,LED,11,G07084,11,LED,0.9977549,True
+LED/led_0907.jpg,LED,11,G06497,11,LED,0.99849033,True
+LED/led_0911.jpg,LED,11,G07094,11,LED,0.99971336,True
+LED/led_0917.jpg,LED,11,G07100,11,LED,0.998928,True
+LED/led_0919.jpg,LED,11,G07102,11,LED,0.9986527,True
+LED/led_0929.jpg,LED,11,G07112,11,LED,0.9999503,True
+LED/led_0940.jpg,LED,11,G07123,11,LED,0.9967462,True
+LED/led_0943.jpg,LED,11,G07126,11,LED,0.9993825,True
+LED/led_0946.jpg,LED,11,G07129,11,LED,0.9997708,True
+LED/led_0952.jpg,LED,11,G07135,11,LED,0.99994504,True
+LED/led_0955.jpg,LED,11,G07138,11,LED,0.99994767,True
+LED/led_0972.jpg,LED,11,G07154,11,LED,0.9997503,True
+LED/led_0978.jpg,LED,11,G07159,11,LED,0.9964645,True
+LED/led_0980.jpg,LED,11,G07161,11,LED,0.8087609,True
+LED/led_0996.jpg,LED,11,G07171,11,LED,0.993396,True
+Laptop/laptop_0002.jpg,Laptop,12,G07174,12,Laptop,0.9987184,True
+Laptop/laptop_0004.jpg,Laptop,12,G07176,12,Laptop,0.63016135,True
+Laptop/laptop_0006.jpg,Laptop,12,G07178,14,Mobile,0.5440243,False
+Laptop/laptop_0030.jpg,Laptop,12,G07202,12,Laptop,0.9993967,True
+Laptop/laptop_0031.jpg,Laptop,12,G07203,12,Laptop,0.99727565,True
+Laptop/laptop_0038.jpg,Laptop,12,G07210,12,Laptop,0.97542816,True
+Laptop/laptop_0049.jpg,Laptop,12,G07221,12,Laptop,0.7076993,True
+Laptop/laptop_0054.jpg,Laptop,12,G07226,12,Laptop,0.99577564,True
+Laptop/laptop_0064.jpg,Laptop,12,G07236,12,Laptop,0.99728,True
+Laptop/laptop_0066.jpg,Laptop,12,G07238,19,Resistor,0.5890565,False
+Laptop/laptop_0072.jpg,Laptop,12,G07244,12,Laptop,0.4688118,True
+Laptop/laptop_0076.jpg,Laptop,12,G07248,12,Laptop,0.8634443,True
+Laptop/laptop_0087.jpg,Laptop,12,G07259,12,Laptop,0.9998816,True
+Laptop/laptop_0088.jpg,Laptop,12,G07260,12,Laptop,0.9983645,True
+Laptop/laptop_0119.jpg,Laptop,12,G07291,12,Laptop,0.992874,True
+Laptop/laptop_0122.jpg,Laptop,12,G07294,12,Laptop,0.9997814,True
+Laptop/laptop_0135.jpg,Laptop,12,G07307,12,Laptop,0.99876344,True
+Laptop/laptop_0147.jpg,Laptop,12,G07319,12,Laptop,0.98455125,True
+Laptop/laptop_0161.jpg,Laptop,12,G07333,12,Laptop,0.9944511,True
+Laptop/laptop_0162.jpg,Laptop,12,G07334,12,Laptop,0.9971173,True
+Laptop/laptop_0166.jpg,Laptop,12,G07338,12,Laptop,0.98204607,True
+Laptop/laptop_0168.jpg,Laptop,12,G07340,12,Laptop,0.995395,True
+Laptop/laptop_0171.jpg,Laptop,12,G07343,12,Laptop,0.99969506,True
+Laptop/laptop_0175.jpg,Laptop,12,G07347,12,Laptop,0.78078645,True
+Laptop/laptop_0179.jpg,Laptop,12,G07351,12,Laptop,0.59124136,True
+Laptop/laptop_0180.jpg,Laptop,12,G07352,12,Laptop,0.9160674,True
+Laptop/laptop_0183.jpg,Laptop,12,G07355,12,Laptop,0.9977297,True
+Laptop/laptop_0190.jpg,Laptop,12,G07362,12,Laptop,0.98052543,True
+Laptop/laptop_0194.jpg,Laptop,12,G07366,12,Laptop,0.9027606,True
+Laptop/laptop_0198.jpg,Laptop,12,G07370,12,Laptop,0.91922516,True
+Laptop/laptop_0212.jpg,Laptop,12,G07384,12,Laptop,0.98842794,True
+Laptop/laptop_0218.jpg,Laptop,12,G07390,12,Laptop,0.76759905,True
+Laptop/laptop_0220.jpg,Laptop,12,G07392,12,Laptop,0.99960333,True
+Laptop/laptop_0222.jpg,Laptop,12,G07394,12,Laptop,0.99966836,True
+Laptop/laptop_0223.jpg,Laptop,12,G07395,12,Laptop,0.9957546,True
+Laptop/laptop_0244.jpg,Laptop,12,G07416,12,Laptop,0.99976903,True
+Laptop/laptop_0261.jpg,Laptop,12,G07433,12,Laptop,0.999376,True
+Laptop/laptop_0265.jpg,Laptop,12,G07435,12,Laptop,0.8735637,True
+Laptop/laptop_0266.jpg,Laptop,12,G07436,12,Laptop,0.999433,True
+Laptop/laptop_0273.jpg,Laptop,12,G07443,12,Laptop,0.9887981,True
+Laptop/laptop_0293.jpg,Laptop,12,G07461,12,Laptop,0.98056936,True
+Laptop/laptop_0302.jpg,Laptop,12,G07470,12,Laptop,0.8627462,True
+Laptop/laptop_0315.jpg,Laptop,12,G07483,12,Laptop,0.9988971,True
+Laptop/laptop_0320.jpg,Laptop,12,G07488,12,Laptop,0.9008866,True
+Laptop/laptop_0323.jpg,Laptop,12,G07491,12,Laptop,0.9997465,True
+Laptop/laptop_0326.jpg,Laptop,12,G07494,12,Laptop,0.9999639,True
+Laptop/laptop_0329.jpg,Laptop,12,G07497,12,Laptop,0.9999846,True
+Laptop/laptop_0340.jpg,Laptop,12,G07508,12,Laptop,0.9999808,True
+Laptop/laptop_0341.jpg,Laptop,12,G07509,12,Laptop,0.9999764,True
+Laptop/laptop_0345.jpg,Laptop,12,G07513,12,Laptop,0.9999864,True
+Laptop/laptop_0350.jpg,Laptop,12,G07518,12,Laptop,0.999281,True
+Laptop/laptop_0363.jpg,Laptop,12,G07531,12,Laptop,0.9997645,True
+Laptop/laptop_0367.jpg,Laptop,12,G07535,12,Laptop,0.9997009,True
+Laptop/laptop_0374.jpg,Laptop,12,G07542,12,Laptop,0.99971384,True
+Laptop/laptop_0378.jpg,Laptop,12,G07546,12,Laptop,0.9996691,True
+Laptop/laptop_0381.jpg,Laptop,12,G07549,12,Laptop,0.9989355,True
+Laptop/laptop_0383.jpg,Laptop,12,G07551,12,Laptop,0.9977094,True
+Laptop/laptop_0390.jpg,Laptop,12,G07558,12,Laptop,0.99869424,True
+Laptop/laptop_0400.jpg,Laptop,12,G07568,12,Laptop,0.999866,True
+Laptop/laptop_0402.jpg,Laptop,12,G07570,12,Laptop,0.99990106,True
+Laptop/laptop_0403.jpg,Laptop,12,G07571,12,Laptop,0.99991727,True
+Laptop/laptop_0419.jpg,Laptop,12,G07587,12,Laptop,0.9999869,True
+Laptop/laptop_0425.jpg,Laptop,12,G07593,12,Laptop,0.9895583,True
+Laptop/laptop_0426.jpg,Laptop,12,G07594,12,Laptop,0.9770513,True
+Laptop/laptop_0429.jpg,Laptop,12,G07597,12,Laptop,0.9999609,True
+Laptop/laptop_0437.jpg,Laptop,12,G07605,12,Laptop,0.9999615,True
+Laptop/laptop_0439.jpg,Laptop,12,G07607,12,Laptop,0.99894184,True
+Laptop/laptop_0444.jpg,Laptop,12,G07612,12,Laptop,0.99998593,True
+Laptop/laptop_0452.jpg,Laptop,12,G07620,12,Laptop,0.999982,True
+Laptop/laptop_0461.jpg,Laptop,12,G07629,12,Laptop,0.9998696,True
+Laptop/laptop_0465.jpg,Laptop,12,G07633,12,Laptop,0.999966,True
+Laptop/laptop_0482.jpg,Laptop,12,G07650,12,Laptop,0.99992776,True
+Laptop/laptop_0484.jpg,Laptop,12,G07652,12,Laptop,0.9978181,True
+Laptop/laptop_0491.jpg,Laptop,12,G07659,12,Laptop,0.99944395,True
+Laptop/laptop_0493.jpg,Laptop,12,G07661,12,Laptop,0.9991609,True
+Laptop/laptop_0514.jpg,Laptop,12,G07681,12,Laptop,0.7026235,True
+Light Bulb/light_bulb_0006.jpg,Light Bulb,13,G07696,13,Light Bulb,0.8196227,True
+Light Bulb/light_bulb_0007.jpg,Light Bulb,13,G07697,13,Light Bulb,0.9786765,True
+Light Bulb/light_bulb_0024.jpg,Light Bulb,13,G07785,13,Light Bulb,0.99992037,True
+Light Bulb/light_bulb_0025.jpg,Light Bulb,13,G07709,13,Light Bulb,0.999511,True
+Light Bulb/light_bulb_0026.jpg,Light Bulb,13,G07710,13,Light Bulb,0.99860865,True
+Light Bulb/light_bulb_0028.jpg,Light Bulb,13,G07712,13,Light Bulb,0.999895,True
+Light Bulb/light_bulb_0029.jpg,Light Bulb,13,G07712,13,Light Bulb,0.9998394,True
+Light Bulb/light_bulb_0044.jpg,Light Bulb,13,G07723,13,Light Bulb,0.99091387,True
+Light Bulb/light_bulb_0049.jpg,Light Bulb,13,G07728,8,Headphone,0.33070397,False
+Light Bulb/light_bulb_0050.jpg,Light Bulb,13,G07729,3,Capacitor,0.40355498,False
+Light Bulb/light_bulb_0052.jpg,Light Bulb,13,G07731,13,Light Bulb,0.9283185,True
+Light Bulb/light_bulb_0055.jpg,Light Bulb,13,G07734,18,Remote,0.48992595,False
+Light Bulb/light_bulb_0062.jpg,Light Bulb,13,G07741,13,Light Bulb,0.95179176,True
+Light Bulb/light_bulb_0071.jpg,Light Bulb,13,G07750,13,Light Bulb,0.95108473,True
+Light Bulb/light_bulb_0076.jpg,Light Bulb,13,G07755,13,Light Bulb,0.9987735,True
+Light Bulb/light_bulb_0080.jpg,Light Bulb,13,G07759,13,Light Bulb,0.9995104,True
+Light Bulb/light_bulb_0103.jpg,Light Bulb,13,G07772,13,Light Bulb,0.9997725,True
+Light Bulb/light_bulb_0104.jpg,Light Bulb,13,G07772,13,Light Bulb,0.9995492,True
+Light Bulb/light_bulb_0105.jpg,Light Bulb,13,G07772,13,Light Bulb,0.9996612,True
+Light Bulb/light_bulb_0106.jpg,Light Bulb,13,G07772,13,Light Bulb,0.9995448,True
+Light Bulb/light_bulb_0112.jpg,Light Bulb,13,G07778,13,Light Bulb,0.9997576,True
+Light Bulb/light_bulb_0116.jpg,Light Bulb,13,G07781,13,Light Bulb,0.9999745,True
+Light Bulb/light_bulb_0118.jpg,Light Bulb,13,G07783,13,Light Bulb,0.9999819,True
+Light Bulb/light_bulb_0119.jpg,Light Bulb,13,G07784,13,Light Bulb,0.9997552,True
+Light Bulb/light_bulb_0120.jpg,Light Bulb,13,G07785,13,Light Bulb,0.9999311,True
+Light Bulb/light_bulb_0121.jpg,Light Bulb,13,G07785,13,Light Bulb,0.99998367,True
+Light Bulb/light_bulb_0133.jpg,Light Bulb,13,G07709,13,Light Bulb,0.9984687,True
+Light Bulb/light_bulb_0135.jpg,Light Bulb,13,G07710,13,Light Bulb,0.9994042,True
+Light Bulb/light_bulb_0138.jpg,Light Bulb,13,G07796,13,Light Bulb,0.9985783,True
+Light Bulb/light_bulb_0139.jpg,Light Bulb,13,G07712,13,Light Bulb,0.9991648,True
+Light Bulb/light_bulb_0140.jpg,Light Bulb,13,G07797,13,Light Bulb,0.99541426,True
+Light Bulb/light_bulb_0164.jpg,Light Bulb,13,G07816,13,Light Bulb,0.9998696,True
+Light Bulb/light_bulb_0170.jpg,Light Bulb,13,G07819,13,Light Bulb,0.9999814,True
+Light Bulb/light_bulb_0171.jpg,Light Bulb,13,G07819,13,Light Bulb,0.99998295,True
+Light Bulb/light_bulb_0178.jpg,Light Bulb,13,G07826,13,Light Bulb,0.831541,True
+Light Bulb/light_bulb_0197.jpg,Light Bulb,13,G07781,13,Light Bulb,0.9999348,True
+Light Bulb/light_bulb_0199.jpg,Light Bulb,13,G07796,13,Light Bulb,0.99672556,True
+Light Bulb/light_bulb_0201.jpg,Light Bulb,13,G07840,13,Light Bulb,0.5249025,True
+Mobile/mobile_0004.jpg,Mobile,14,G07844,14,Mobile,0.72465664,True
+Mobile/mobile_0011.jpg,Mobile,14,G07851,14,Mobile,0.9996761,True
+Mobile/mobile_0013.jpg,Mobile,14,G07853,14,Mobile,0.99657494,True
+Mobile/mobile_0016.jpg,Mobile,14,G07856,14,Mobile,0.9905206,True
+Mobile/mobile_0019.jpg,Mobile,14,G07859,14,Mobile,0.99183077,True
+Mobile/mobile_0023.jpg,Mobile,14,G07863,14,Mobile,0.99927264,True
+Mobile/mobile_0024.jpg,Mobile,14,G07864,14,Mobile,0.91716623,True
+Mobile/mobile_0026.jpg,Mobile,14,G07866,14,Mobile,0.9531904,True
+Mobile/mobile_0031.jpg,Mobile,14,G07871,14,Mobile,0.804095,True
+Mobile/mobile_0033.jpg,Mobile,14,G07873,14,Mobile,0.98375976,True
+Mobile/mobile_0057.jpg,Mobile,14,G07897,14,Mobile,0.87460274,True
+Mobile/mobile_0065.jpg,Mobile,14,G07905,14,Mobile,0.9999814,True
+Mobile/mobile_0084.jpg,Mobile,14,G07924,14,Mobile,0.6537209,True
+Mobile/mobile_0088.jpg,Mobile,14,G07928,14,Mobile,0.9921083,True
+Mobile/mobile_0089.jpg,Mobile,14,G07929,14,Mobile,0.99785304,True
+Mobile/mobile_0095.jpg,Mobile,14,G07935,14,Mobile,0.9987972,True
+Mobile/mobile_0106.jpg,Mobile,14,G07946,14,Mobile,0.38734484,True
+Mobile/mobile_0118.jpg,Mobile,14,G07958,14,Mobile,0.9999517,True
+Mobile/mobile_0120.jpg,Mobile,14,G07960,14,Mobile,0.99695444,True
+Mobile/mobile_0122.jpg,Mobile,14,G07962,14,Mobile,0.9856264,True
+Mobile/mobile_0128.jpg,Mobile,14,G07968,14,Mobile,0.9203928,True
+Mobile/mobile_0149.jpg,Mobile,14,G07989,14,Mobile,0.99995124,True
+Mobile/mobile_0158.jpg,Mobile,14,G07998,14,Mobile,0.99639505,True
+Mobile/mobile_0163.jpg,Mobile,14,G08003,14,Mobile,0.9966695,True
+Mobile/mobile_0164.jpg,Mobile,14,G08004,14,Mobile,0.99998486,True
+Mobile/mobile_0170.jpg,Mobile,14,G08010,14,Mobile,0.9909608,True
+Mobile/mobile_0182.jpg,Mobile,14,G08022,14,Mobile,0.9871185,True
+Mobile/mobile_0191.jpg,Mobile,14,G08031,14,Mobile,0.99311006,True
+Mobile/mobile_0195.jpg,Mobile,14,G08035,14,Mobile,0.9996655,True
+Mobile/mobile_0196.jpg,Mobile,14,G08036,14,Mobile,0.9999522,True
+Mobile/mobile_0198.jpg,Mobile,14,G08038,14,Mobile,0.98224306,True
+Mobile/mobile_0203.jpg,Mobile,14,G08043,14,Mobile,0.9995858,True
+Mobile/mobile_0223.jpg,Mobile,14,G08063,14,Mobile,0.87013304,True
+Mobile/mobile_0235.jpg,Mobile,14,G08075,14,Mobile,0.99051696,True
+Mobile/mobile_0247.jpg,Mobile,14,G08087,14,Mobile,0.9991492,True
+Mobile/mobile_0259.jpg,Mobile,14,G08099,14,Mobile,0.9997863,True
+Mobile/mobile_0263.jpg,Mobile,14,G08103,14,Mobile,0.9584871,True
+Mobile/mobile_0265.jpg,Mobile,14,G08105,14,Mobile,0.9774645,True
+Mobile/mobile_0295.jpg,Mobile,14,G08128,14,Mobile,0.9999311,True
+Mobile/mobile_0323.jpg,Mobile,14,G08150,14,Mobile,0.9963482,True
+Mobile/mobile_0325.jpg,Mobile,14,G08152,14,Mobile,0.99976486,True
+Mobile/mobile_0332.jpg,Mobile,14,G08159,4,Charger Adaptor,0.44248998,False
+Mobile/mobile_0344.jpg,Mobile,14,G08171,14,Mobile,0.998495,True
+Mobile/mobile_0347.jpg,Mobile,14,G08174,14,Mobile,0.9995285,True
+Mobile/mobile_0348.jpg,Mobile,14,G08175,14,Mobile,0.999015,True
+Mobile/mobile_0353.jpg,Mobile,14,G08180,14,Mobile,0.9999341,True
+Mobile/mobile_0356.jpg,Mobile,14,G08183,14,Mobile,0.9998685,True
+Mobile/mobile_0377.jpg,Mobile,14,G08204,14,Mobile,0.98082924,True
+Mobile/mobile_0387.jpg,Mobile,14,G08214,14,Mobile,0.9535153,True
+Mobile/mobile_0390.jpg,Mobile,14,G08217,14,Mobile,0.97199494,True
+Mobile/mobile_0392.jpg,Mobile,14,G08219,14,Mobile,0.99152035,True
+Mobile/mobile_0394.jpg,Mobile,14,G08221,14,Mobile,0.9986646,True
+Mobile/mobile_0403.jpg,Mobile,14,G08230,14,Mobile,0.99760985,True
+Mobile/mobile_0414.jpg,Mobile,14,G08241,14,Mobile,0.99212474,True
+Mobile/mobile_0426.jpg,Mobile,14,G08253,14,Mobile,0.97757566,True
+Mobile/mobile_0429.jpg,Mobile,14,G08256,14,Mobile,0.9888371,True
+Mobile/mobile_0437.jpg,Mobile,14,G08264,14,Mobile,0.9732089,True
+Mobile/mobile_0441.jpg,Mobile,14,G08268,14,Mobile,0.9997379,True
+Mobile/mobile_0444.jpg,Mobile,14,G08271,14,Mobile,0.9995989,True
+Mobile/mobile_0451.jpg,Mobile,14,G08278,14,Mobile,0.9923194,True
+Mobile/mobile_0456.jpg,Mobile,14,G08283,14,Mobile,0.99974746,True
+Mobile/mobile_0467.jpg,Mobile,14,G08294,14,Mobile,0.9443073,True
+Mobile/mobile_0472.jpg,Mobile,14,G08299,14,Mobile,0.9996642,True
+Mobile/mobile_0473.jpg,Mobile,14,G08300,14,Mobile,0.9989748,True
+Mobile/mobile_0474.jpg,Mobile,14,G08301,14,Mobile,0.9725001,True
+Mobile/mobile_0479.jpg,Mobile,14,G08306,14,Mobile,0.6708411,True
+Mobile/mobile_0492.jpg,Mobile,14,G08319,14,Mobile,0.9979419,True
+Mobile/mobile_0497.jpg,Mobile,14,G08324,14,Mobile,0.6937814,True
+Mobile/mobile_0500.jpg,Mobile,14,G08327,14,Mobile,0.9988838,True
+Mobile/mobile_0508.jpg,Mobile,14,G08332,14,Mobile,0.9998319,True
+Mobile/mobile_0527.jpg,Mobile,14,G08351,14,Mobile,0.9935004,True
+Mobile/mobile_0539.jpg,Mobile,14,G08363,14,Mobile,0.9982309,True
+Mobile/mobile_0546.jpg,Mobile,14,G08370,14,Mobile,0.9841447,True
+Mobile/mobile_0549.jpg,Mobile,14,G08373,14,Mobile,0.99039793,True
+Mobile/mobile_0559.jpg,Mobile,14,G08382,14,Mobile,0.9921927,True
+Mobile/mobile_0563.jpg,Mobile,14,G08386,14,Mobile,0.98809695,True
+Mobile/mobile_0583.jpg,Mobile,14,G08406,14,Mobile,0.9979734,True
+Mobile/mobile_0589.jpg,Mobile,14,G08412,14,Mobile,0.99447036,True
+Mobile/mobile_0591.jpg,Mobile,14,G08414,14,Mobile,0.9102523,True
+Mobile/mobile_0604.jpg,Mobile,14,G08427,14,Mobile,0.9999763,True
+Mobile/mobile_0605.jpg,Mobile,14,G08428,14,Mobile,0.9999187,True
+Mobile/mobile_0607.jpg,Mobile,14,G08430,14,Mobile,0.98580235,True
+Mobile/mobile_0613.jpg,Mobile,14,G08436,14,Mobile,0.97358227,True
+Mobile/mobile_0614.jpg,Mobile,14,G08437,14,Mobile,0.9946287,True
+Mobile/mobile_0615.jpg,Mobile,14,G08438,14,Mobile,0.99956435,True
+Mobile/mobile_0619.jpg,Mobile,14,G08442,14,Mobile,0.9755986,True
+Mobile/mobile_0620.jpg,Mobile,14,G08443,14,Mobile,0.998434,True
+Mobile/mobile_0622.jpg,Mobile,14,G08445,14,Mobile,0.9999082,True
+Mobile/mobile_0633.jpg,Mobile,14,G08456,14,Mobile,0.99520665,True
+Mobile/mobile_0638.jpg,Mobile,14,G08461,14,Mobile,0.9226106,True
+Mobile/mobile_0647.jpg,Mobile,14,G08470,14,Mobile,0.96394426,True
+Mobile/mobile_0649.jpg,Mobile,14,G08472,14,Mobile,0.99953485,True
+Mobile/mobile_0659.jpg,Mobile,14,G08482,14,Mobile,0.9983741,True
+Mobile/mobile_0660.jpg,Mobile,14,G08483,14,Mobile,0.87661624,True
+Mobile/mobile_0664.jpg,Mobile,14,G08487,14,Mobile,0.9996785,True
+Mobile/mobile_0667.jpg,Mobile,14,G08490,14,Mobile,0.86315924,True
+Mobile/mobile_0671.jpg,Mobile,14,G08494,14,Mobile,0.9115164,True
+Mobile/mobile_0678.jpg,Mobile,14,G08501,14,Mobile,0.99989104,True
+Mobile/mobile_0694.jpg,Mobile,14,G08517,14,Mobile,0.9997961,True
+Mobile/mobile_0718.jpg,Mobile,14,G08541,14,Mobile,0.8275177,True
+Mobile/mobile_0719.jpg,Mobile,14,G08542,14,Mobile,0.73872465,True
+Mobile/mobile_0725.jpg,Mobile,14,G08548,14,Mobile,0.99997234,True
+Mobile/mobile_0728.jpg,Mobile,14,G08551,14,Mobile,0.99564373,True
+Mobile/mobile_0745.jpg,Mobile,14,G08568,14,Mobile,0.99996626,True
+Mobile/mobile_0763.jpg,Mobile,14,G08586,14,Mobile,0.9999126,True
+Mobile/mobile_0770.jpg,Mobile,14,G08593,14,Mobile,0.9967384,True
+Mobile/mobile_0779.jpg,Mobile,14,G08602,14,Mobile,0.99912256,True
+Mobile/mobile_0788.jpg,Mobile,14,G08611,14,Mobile,0.9997004,True
+Mobile/mobile_0799.jpg,Mobile,14,G08622,14,Mobile,0.9585028,True
+Mobile/mobile_0805.jpg,Mobile,14,G08628,14,Mobile,0.99997604,True
+Mobile/mobile_0808.jpg,Mobile,14,G08631,14,Mobile,0.99630874,True
+Mobile/mobile_0810.jpg,Mobile,14,G08633,14,Mobile,0.9998115,True
+Mobile/mobile_0811.jpg,Mobile,14,G08634,14,Mobile,0.99999845,True
+Mobile/mobile_0812.jpg,Mobile,14,G08635,14,Mobile,0.9877987,True
+Mobile/mobile_0814.jpg,Mobile,14,G08637,14,Mobile,0.99998415,True
+Mobile/mobile_0819.jpg,Mobile,14,G08642,14,Mobile,0.9999739,True
+Mobile/mobile_0824.jpg,Mobile,14,G08647,14,Mobile,0.99999285,True
+Mobile/mobile_0825.jpg,Mobile,14,G08648,14,Mobile,0.9999981,True
+Mobile/mobile_0837.jpg,Mobile,14,G08660,14,Mobile,0.99997544,True
+Mobile/mobile_0841.jpg,Mobile,14,G08664,14,Mobile,0.99997735,True
+Mobile/mobile_0846.jpg,Mobile,14,G08669,14,Mobile,0.9998703,True
+Mobile/mobile_0849.jpg,Mobile,14,G08672,14,Mobile,0.9999918,True
+Mobile/mobile_0850.jpg,Mobile,14,G08673,14,Mobile,0.99997926,True
+Mobile/mobile_0868.jpg,Mobile,14,G08691,14,Mobile,0.99987674,True
+Mobile/mobile_0871.jpg,Mobile,14,G08694,14,Mobile,0.9999957,True
+Mobile/mobile_0872.jpg,Mobile,14,G08695,14,Mobile,0.99998903,True
+Mobile/mobile_0876.jpg,Mobile,14,G08699,14,Mobile,0.9505875,True
+Mobile/mobile_0882.jpg,Mobile,14,G08705,14,Mobile,0.9999865,True
+Mobile/mobile_0894.jpg,Mobile,14,G08717,14,Mobile,0.99996614,True
+Mobile/mobile_0895.jpg,Mobile,14,G08718,14,Mobile,0.9999958,True
+Mobile/mobile_0924.jpg,Mobile,14,G08747,14,Mobile,0.99310404,True
+Mobile/mobile_0935.jpg,Mobile,14,G08758,14,Mobile,0.99998796,True
+Mobile/mobile_0936.jpg,Mobile,14,G08759,14,Mobile,0.99999547,True
+Mobile/mobile_0939.jpg,Mobile,14,G08762,14,Mobile,0.9996679,True
+Mobile/mobile_0940.jpg,Mobile,14,G08763,14,Mobile,0.9999814,True
+Mobile/mobile_0945.jpg,Mobile,14,G08768,14,Mobile,0.99999857,True
+Mobile/mobile_0951.jpg,Mobile,14,G08774,14,Mobile,0.9999224,True
+Mobile/mobile_0958.jpg,Mobile,14,G08781,14,Mobile,0.9983012,True
+Mobile/mobile_0984.jpg,Mobile,14,G08807,14,Mobile,0.5289322,True
+Mobile/mobile_0992.jpg,Mobile,14,G08815,14,Mobile,0.99919826,True
+Mobile/mobile_0993.jpg,Mobile,14,G08816,14,Mobile,0.99994016,True
+Mobile/mobile_0999.jpg,Mobile,14,G08822,14,Mobile,0.9243083,True
+Mobile/mobile_1023.jpg,Mobile,14,G08846,14,Mobile,0.9898968,True
+Mobile/mobile_1035.jpg,Mobile,14,G08855,14,Mobile,0.99440914,True
+Mobile/mobile_1037.jpg,Mobile,14,G08857,14,Mobile,0.8095205,True
+Mobile/mobile_1053.jpg,Mobile,14,G08865,14,Mobile,0.9546262,True
+Mobile/mobile_1055.jpg,Mobile,14,G08865,14,Mobile,0.9703803,True
+Mobile/mobile_1057.jpg,Mobile,14,G08866,14,Mobile,0.9766872,True
+Mobile/mobile_1066.jpg,Mobile,14,G08872,14,Mobile,0.68452805,True
+Mobile/mobile_1093.jpg,Mobile,14,G08884,14,Mobile,0.94655704,True
+Mobile/mobile_1097.jpg,Mobile,14,G08885,14,Mobile,0.9587594,True
+Mobile/mobile_1100.jpg,Mobile,14,G08865,14,Mobile,0.97902334,True
+Mobile/mobile_1104.jpg,Mobile,14,G08888,14,Mobile,0.99242884,True
+Mobile/mobile_1105.jpg,Mobile,14,G08866,14,Mobile,0.9763739,True
+Mobile/mobile_1108.jpg,Mobile,14,G08890,14,Mobile,0.9738835,True
+Mobile/mobile_1111.jpg,Mobile,14,G08892,14,Mobile,0.9530919,True
+Mobile/mobile_1114.jpg,Mobile,14,G08894,14,Mobile,0.9704484,True
+Mobile/mobile_1115.jpg,Mobile,14,G08895,14,Mobile,0.98446566,True
+Mouse/mouse_0006.jpg,Mouse,15,G08906,15,Mouse,0.99984,True
+Mouse/mouse_0022.jpg,Mouse,15,G08922,15,Mouse,0.9999652,True
+Mouse/mouse_0023.jpg,Mouse,15,G08923,15,Mouse,0.9998455,True
+Mouse/mouse_0035.jpg,Mouse,15,G08935,15,Mouse,0.9999093,True
+Mouse/mouse_0046.jpg,Mouse,15,G08946,15,Mouse,0.99772316,True
+Mouse/mouse_0048.jpg,Mouse,15,G08948,15,Mouse,0.9999728,True
+Mouse/mouse_0053.jpg,Mouse,15,G08953,15,Mouse,0.9998752,True
+Mouse/mouse_0058.jpg,Mouse,15,G08958,15,Mouse,0.9853505,True
+Mouse/mouse_0062.jpg,Mouse,15,G08962,15,Mouse,0.9998153,True
+Mouse/mouse_0063.jpg,Mouse,15,G08963,15,Mouse,0.99991274,True
+Mouse/mouse_0066.jpg,Mouse,15,G08966,15,Mouse,0.99587667,True
+Mouse/mouse_0076.jpg,Mouse,15,G08976,15,Mouse,0.93995166,True
+Mouse/mouse_0084.jpg,Mouse,15,G08984,15,Mouse,0.9996331,True
+Mouse/mouse_0085.jpg,Mouse,15,G08985,15,Mouse,0.9869186,True
+Mouse/mouse_0089.jpg,Mouse,15,G08989,15,Mouse,0.9427434,True
+Mouse/mouse_0091.jpg,Mouse,15,G08991,15,Mouse,0.9992379,True
+Mouse/mouse_0092.jpg,Mouse,15,G08992,15,Mouse,0.999997,True
+Mouse/mouse_0095.jpg,Mouse,15,G08995,15,Mouse,0.996863,True
+Mouse/mouse_0099.jpg,Mouse,15,G08999,15,Mouse,0.9994815,True
+Mouse/mouse_0106.jpg,Mouse,15,G09006,15,Mouse,0.79184836,True
+Mouse/mouse_0113.jpg,Mouse,15,G09013,15,Mouse,0.8779584,True
+Mouse/mouse_0125.jpg,Mouse,15,G09025,15,Mouse,0.99990296,True
+Mouse/mouse_0133.jpg,Mouse,15,G09033,15,Mouse,0.99983037,True
+Mouse/mouse_0145.jpg,Mouse,15,G09045,15,Mouse,0.99990666,True
+Mouse/mouse_0156.jpg,Mouse,15,G09056,15,Mouse,0.997888,True
+Mouse/mouse_0164.jpg,Mouse,15,G09064,15,Mouse,0.99967945,True
+Mouse/mouse_0165.jpg,Mouse,15,G09065,15,Mouse,0.9994418,True
+Mouse/mouse_0173.jpg,Mouse,15,G09073,15,Mouse,0.99995494,True
+Mouse/mouse_0175.jpg,Mouse,15,G09075,15,Mouse,0.9989543,True
+Mouse/mouse_0184.jpg,Mouse,15,G09084,15,Mouse,0.9996439,True
+Mouse/mouse_0188.jpg,Mouse,15,G09088,15,Mouse,0.9997298,True
+Mouse/mouse_0192.jpg,Mouse,15,G09092,15,Mouse,0.99560994,True
+Mouse/mouse_0195.jpg,Mouse,15,G09095,15,Mouse,0.9998179,True
+Mouse/mouse_0202.jpg,Mouse,15,G09102,15,Mouse,0.99525887,True
+Mouse/mouse_0204.jpg,Mouse,15,G09104,15,Mouse,0.99980515,True
+Mouse/mouse_0219.jpg,Mouse,15,G09119,15,Mouse,0.91938454,True
+Mouse/mouse_0220.jpg,Mouse,15,G09120,15,Mouse,0.99576485,True
+Mouse/mouse_0223.jpg,Mouse,15,G09123,15,Mouse,0.9998517,True
+Mouse/mouse_0227.jpg,Mouse,15,G09127,15,Mouse,0.99999344,True
+Mouse/mouse_0229.jpg,Mouse,15,G09129,15,Mouse,0.999987,True
+Mouse/mouse_0232.jpg,Mouse,15,G09132,15,Mouse,0.9999938,True
+Mouse/mouse_0235.jpg,Mouse,15,G09135,15,Mouse,0.99465334,True
+Mouse/mouse_0240.jpg,Mouse,15,G09140,15,Mouse,0.9998485,True
+Mouse/mouse_0248.jpg,Mouse,15,G09148,15,Mouse,0.99993837,True
+Mouse/mouse_0257.jpg,Mouse,15,G09157,15,Mouse,0.99835724,True
+Mouse/mouse_0300.jpg,Mouse,15,G09200,15,Mouse,0.9999908,True
+Mouse/mouse_0306.jpg,Mouse,15,G09206,15,Mouse,0.9999988,True
+Mouse/mouse_0311.jpg,Mouse,15,G09211,15,Mouse,0.9999833,True
+Mouse/mouse_0321.jpg,Mouse,15,G09221,15,Mouse,0.9990677,True
+Mouse/mouse_0329.jpg,Mouse,15,G09229,15,Mouse,0.9441305,True
+Mouse/mouse_0330.jpg,Mouse,15,G09230,15,Mouse,0.9999026,True
+Mouse/mouse_0334.jpg,Mouse,15,G09234,15,Mouse,0.99955374,True
+Mouse/mouse_0354.jpg,Mouse,15,G09254,15,Mouse,0.9999995,True
+Mouse/mouse_0357.jpg,Mouse,15,G09257,15,Mouse,0.9999881,True
+Mouse/mouse_0371.jpg,Mouse,15,G09271,15,Mouse,0.9994748,True
+Mouse/mouse_0375.jpg,Mouse,15,G09275,15,Mouse,0.99999785,True
+Mouse/mouse_0383.jpg,Mouse,15,G09283,15,Mouse,0.999368,True
+Mouse/mouse_0388.jpg,Mouse,15,G09288,15,Mouse,0.99998415,True
+Mouse/mouse_0397.jpg,Mouse,15,G09297,15,Mouse,0.99999833,True
+Mouse/mouse_0413.jpg,Mouse,15,G09313,15,Mouse,0.99999964,True
+Mouse/mouse_0414.jpg,Mouse,15,G09314,15,Mouse,0.99998367,True
+Mouse/mouse_0415.jpg,Mouse,15,G09315,15,Mouse,0.9997446,True
+Mouse/mouse_0420.jpg,Mouse,15,G09320,15,Mouse,0.99997103,True
+Mouse/mouse_0425.jpg,Mouse,15,G09325,15,Mouse,0.9958456,True
+Mouse/mouse_0431.jpg,Mouse,15,G09331,15,Mouse,0.9165781,True
+Mouse/mouse_0440.jpg,Mouse,15,G09340,15,Mouse,0.99980205,True
+Mouse/mouse_0442.jpg,Mouse,15,G09342,15,Mouse,0.99976856,True
+Mouse/mouse_0443.jpg,Mouse,15,G09343,15,Mouse,0.9966546,True
+Mouse/mouse_0481.jpg,Mouse,15,G09381,15,Mouse,0.9999968,True
+Mouse/mouse_0483.jpg,Mouse,15,G09383,15,Mouse,0.9999758,True
+Mouse/mouse_0502.jpg,Mouse,15,G09402,15,Mouse,0.99710065,True
+Mouse/mouse_0503.jpg,Mouse,15,G09403,15,Mouse,0.99911135,True
+Mouse/mouse_0529.jpg,Mouse,15,G09429,15,Mouse,0.99554163,True
+Mouse/mouse_0532.jpg,Mouse,15,G09432,15,Mouse,0.99979085,True
+Mouse/mouse_0533.jpg,Mouse,15,G09433,15,Mouse,0.99996984,True
+Mouse/mouse_0534.jpg,Mouse,15,G09434,15,Mouse,0.9998503,True
+Mouse/mouse_0538.jpg,Mouse,15,G09438,15,Mouse,0.9978788,True
+Mouse/mouse_0542.jpg,Mouse,15,G09442,15,Mouse,0.9999726,True
+Mouse/mouse_0544.jpg,Mouse,15,G09444,15,Mouse,0.9998498,True
+Mouse/mouse_0548.jpg,Mouse,15,G09448,15,Mouse,0.9998288,True
+Mouse/mouse_0555.jpg,Mouse,15,G09455,15,Mouse,0.9999875,True
+Mouse/mouse_0568.jpg,Mouse,15,G09468,15,Mouse,0.9999244,True
+Mouse/mouse_0572.jpg,Mouse,15,G09472,15,Mouse,0.9999027,True
+Mouse/mouse_0575.jpg,Mouse,15,G09475,15,Mouse,0.9991875,True
+Mouse/mouse_0586.jpg,Mouse,15,G09486,15,Mouse,0.9997751,True
+Mouse/mouse_0589.jpg,Mouse,15,G09489,15,Mouse,0.9998933,True
+Mouse/mouse_0595.jpg,Mouse,15,G09495,15,Mouse,0.99996126,True
+Mouse/mouse_0610.jpg,Mouse,15,G09510,15,Mouse,0.9982052,True
+Mouse/mouse_0615.jpg,Mouse,15,G09515,15,Mouse,0.9941261,True
+Mouse/mouse_0620.jpg,Mouse,15,G09520,15,Mouse,0.99984074,True
+Mouse/mouse_0629.jpg,Mouse,15,G09529,15,Mouse,0.9999014,True
+Mouse/mouse_0630.jpg,Mouse,15,G09530,15,Mouse,0.99788386,True
+Mouse/mouse_0637.jpg,Mouse,15,G09537,15,Mouse,0.9998828,True
+Mouse/mouse_0644.jpg,Mouse,15,G09544,15,Mouse,0.99982893,True
+Mouse/mouse_0648.jpg,Mouse,15,G09548,15,Mouse,0.9999969,True
+Mouse/mouse_0665.jpg,Mouse,15,G09565,15,Mouse,0.999956,True
+Mouse/mouse_0673.jpg,Mouse,15,G09573,15,Mouse,0.9998436,True
+Mouse/mouse_0681.jpg,Mouse,15,G09581,15,Mouse,0.9424629,True
+Mouse/mouse_0692.jpg,Mouse,15,G09591,15,Mouse,0.9944376,True
+Mouse/mouse_0696.jpg,Mouse,15,G09595,15,Mouse,0.99965394,True
+Mouse/mouse_0715.jpg,Mouse,15,G09614,15,Mouse,0.9999602,True
+Mouse/mouse_0719.jpg,Mouse,15,G09617,15,Mouse,0.99967444,True
+Mouse/mouse_0724.jpg,Mouse,15,G09622,15,Mouse,0.9993274,True
+Mouse/mouse_0725.jpg,Mouse,15,G09623,15,Mouse,0.99884677,True
+Mouse/mouse_0737.jpg,Mouse,15,G09635,15,Mouse,0.9944983,True
+Mouse/mouse_0738.jpg,Mouse,15,G09636,15,Mouse,0.9646988,True
+Mouse/mouse_0743.jpg,Mouse,15,G09641,15,Mouse,0.9974011,True
+Mouse/mouse_0752.jpg,Mouse,15,G09650,15,Mouse,0.9903583,True
+Mouse/mouse_0780.jpg,Mouse,15,G09678,15,Mouse,0.8609307,True
+Mouse/mouse_0788.jpg,Mouse,15,G09686,15,Mouse,0.9999856,True
+Mouse/mouse_0789.jpg,Mouse,15,G09687,15,Mouse,0.99999666,True
+Mouse/mouse_0791.jpg,Mouse,15,G09689,15,Mouse,0.9999995,True
+Mouse/mouse_0796.jpg,Mouse,15,G09694,15,Mouse,0.9999646,True
+Mouse/mouse_0798.jpg,Mouse,15,G09696,15,Mouse,0.99999416,True
+Mouse/mouse_0812.jpg,Mouse,15,G09710,15,Mouse,0.9980988,True
+Mouse/mouse_0814.jpg,Mouse,15,G09712,15,Mouse,0.9996557,True
+Mouse/mouse_0817.jpg,Mouse,15,G09715,15,Mouse,0.9994998,True
+Mouse/mouse_0824.jpg,Mouse,15,G09722,15,Mouse,0.99794143,True
+Mouse/mouse_0825.jpg,Mouse,15,G09723,15,Mouse,0.99896646,True
+Mouse/mouse_0826.jpg,Mouse,15,G09724,15,Mouse,0.9999963,True
+Mouse/mouse_0867.jpg,Mouse,15,G09765,15,Mouse,0.999985,True
+Mouse/mouse_0873.jpg,Mouse,15,G09771,15,Mouse,0.9999914,True
+Mouse/mouse_0875.jpg,Mouse,15,G09773,15,Mouse,0.9999831,True
+Mouse/mouse_0882.jpg,Mouse,15,G09780,15,Mouse,0.9999981,True
+Mouse/mouse_0887.jpg,Mouse,15,G09785,15,Mouse,0.9999981,True
+Mouse/mouse_0894.jpg,Mouse,15,G09792,15,Mouse,0.99979025,True
+Mouse/mouse_0913.jpg,Mouse,15,G09811,15,Mouse,0.99922705,True
+Mouse/mouse_0916.jpg,Mouse,15,G09814,15,Mouse,0.99984825,True
+Mouse/mouse_0917.jpg,Mouse,15,G09815,15,Mouse,0.9999889,True
+Mouse/mouse_0918.jpg,Mouse,15,G09816,15,Mouse,0.9999926,True
+Mouse/mouse_0923.jpg,Mouse,15,G09821,15,Mouse,0.99999845,True
+Mouse/mouse_0934.jpg,Mouse,15,G09832,15,Mouse,0.9999764,True
+Mouse/mouse_0944.jpg,Mouse,15,G09842,15,Mouse,0.9999987,True
+Mouse/mouse_0948.jpg,Mouse,15,G09846,15,Mouse,0.9999918,True
+Mouse/mouse_0951.jpg,Mouse,15,G09849,15,Mouse,0.9999895,True
+Mouse/mouse_0974.jpg,Mouse,15,G09872,15,Mouse,0.99999785,True
+Mouse/mouse_0994.jpg,Mouse,15,G09892,15,Mouse,0.99997604,True
+Mouse/mouse_0995.jpg,Mouse,15,G09893,15,Mouse,0.9999807,True
+Mouse/mouse_0996.jpg,Mouse,15,G09894,15,Mouse,0.99998593,True
+Mouse/mouse_1000.jpg,Mouse,15,G09898,15,Mouse,0.99999833,True
+Mouse/mouse_1005.jpg,Mouse,15,G09903,15,Mouse,0.9999876,True
+Mouse/mouse_1010.jpg,Mouse,15,G09908,15,Mouse,0.9999993,True
+Mouse/mouse_1015.jpg,Mouse,15,G09913,15,Mouse,0.9999994,True
+Mouse/mouse_1020.jpg,Mouse,15,G09918,15,Mouse,0.9999951,True
+Mouse/mouse_1026.jpg,Mouse,15,G09924,15,Mouse,0.9998641,True
+Mouse/mouse_1029.jpg,Mouse,15,G09927,15,Mouse,0.9960587,True
+Mouse/mouse_1037.jpg,Mouse,15,G09935,15,Mouse,0.99699175,True
+Mouse/mouse_1045.jpg,Mouse,15,G09943,15,Mouse,0.99438405,True
+Mouse/mouse_1061.jpg,Mouse,15,G09959,15,Mouse,0.9919229,True
+Mouse/mouse_1070.jpg,Mouse,15,G09967,15,Mouse,0.99990463,True
+Mouse/mouse_1075.jpg,Mouse,15,G09971,15,Mouse,0.9954932,True
+Mouse/mouse_1077.jpg,Mouse,15,G09973,15,Mouse,0.9917121,True
+Mouse/mouse_1081.jpg,Mouse,15,G09976,15,Mouse,0.97856325,True
+Mouse/mouse_1091.jpg,Mouse,15,G08865,15,Mouse,0.99410325,True
+PCB/pcb_0003.jpg,PCB,16,G09987,16,PCB,0.999949,True
+PCB/pcb_0009.jpg,PCB,16,G09993,16,PCB,0.9999609,True
+PCB/pcb_0010.jpg,PCB,16,G09994,16,PCB,0.99999154,True
+PCB/pcb_0011.jpg,PCB,16,G09995,16,PCB,0.9997187,True
+PCB/pcb_0034.jpg,PCB,16,G10018,16,PCB,0.99956244,True
+PCB/pcb_0059.jpg,PCB,16,G10043,16,PCB,0.9999604,True
+PCB/pcb_0078.jpg,PCB,16,G10062,16,PCB,0.99998176,True
+PCB/pcb_0079.jpg,PCB,16,G10063,16,PCB,0.9999944,True
+PCB/pcb_0092.jpg,PCB,16,G10076,16,PCB,0.9999472,True
+PCB/pcb_0111.jpg,PCB,16,G10095,16,PCB,0.9999883,True
+PCB/pcb_0113.jpg,PCB,16,G10097,16,PCB,0.9999664,True
+PCB/pcb_0114.jpg,PCB,16,G10098,16,PCB,0.99998593,True
+PCB/pcb_0117.jpg,PCB,16,G10101,16,PCB,0.999972,True
+PCB/pcb_0120.jpg,PCB,16,G10104,16,PCB,0.9999573,True
+PCB/pcb_0126.jpg,PCB,16,G10110,16,PCB,0.99998283,True
+PCB/pcb_0131.jpg,PCB,16,G10115,16,PCB,0.99999607,True
+PCB/pcb_0135.jpg,PCB,16,G10119,16,PCB,0.9999821,True
+PCB/pcb_0136.jpg,PCB,16,G10120,16,PCB,0.9999938,True
+PCB/pcb_0145.jpg,PCB,16,G10129,16,PCB,0.9998443,True
+PCB/pcb_0155.jpg,PCB,16,G10139,16,PCB,0.9999931,True
+PCB/pcb_0157.jpg,PCB,16,G10141,16,PCB,0.9999951,True
+PCB/pcb_0170.jpg,PCB,16,G10154,16,PCB,0.99997747,True
+PCB/pcb_0173.jpg,PCB,16,G10157,16,PCB,0.9999286,True
+PCB/pcb_0179.jpg,PCB,16,G10163,16,PCB,0.9999883,True
+PCB/pcb_0184.jpg,PCB,16,G10168,16,PCB,0.9999707,True
+PCB/pcb_0185.jpg,PCB,16,G10169,16,PCB,0.99997246,True
+PCB/pcb_0186.jpg,PCB,16,G10170,16,PCB,0.99997413,True
+PCB/pcb_0195.jpg,PCB,16,G10179,16,PCB,0.9999993,True
+PCB/pcb_0213.jpg,PCB,16,G10197,16,PCB,0.9999932,True
+PCB/pcb_0214.jpg,PCB,16,G10198,16,PCB,0.9999988,True
+PCB/pcb_0228.jpg,PCB,16,G10212,16,PCB,0.999959,True
+PCB/pcb_0237.jpg,PCB,16,G10221,16,PCB,0.9999932,True
+PCB/pcb_0245.jpg,PCB,16,G10229,16,PCB,0.99999607,True
+PCB/pcb_0246.jpg,PCB,16,G10230,16,PCB,0.99979633,True
+PCB/pcb_0247.jpg,PCB,16,G10231,16,PCB,0.9999918,True
+PCB/pcb_0256.jpg,PCB,16,G10240,16,PCB,0.9999851,True
+PCB/pcb_0257.jpg,PCB,16,G10241,16,PCB,0.9999931,True
+PCB/pcb_0265.jpg,PCB,16,G10249,16,PCB,0.9999919,True
+PCB/pcb_0267.jpg,PCB,16,G10251,16,PCB,0.9999275,True
+PCB/pcb_0279.jpg,PCB,16,G10263,16,PCB,0.99975425,True
+PCB/pcb_0292.jpg,PCB,16,G10276,16,PCB,0.99996424,True
+PCB/pcb_0300.jpg,PCB,16,G10284,16,PCB,0.99996793,True
+PCB/pcb_0308.jpg,PCB,16,G10292,16,PCB,0.9997583,True
+PCB/pcb_0313.jpg,PCB,16,G10297,16,PCB,0.99995327,True
+PCB/pcb_0315.jpg,PCB,16,G10299,16,PCB,0.9998241,True
+PCB/pcb_0318.jpg,PCB,16,G10302,16,PCB,0.9988745,True
+PCB/pcb_0320.jpg,PCB,16,G10304,16,PCB,0.9999131,True
+PCB/pcb_0324.jpg,PCB,16,G10308,16,PCB,0.99943477,True
+PCB/pcb_0343.jpg,PCB,16,G10327,16,PCB,0.9999926,True
+PCB/pcb_0344.jpg,PCB,16,G10328,16,PCB,0.999985,True
+PCB/pcb_0346.jpg,PCB,16,G10330,16,PCB,0.9998795,True
+PCB/pcb_0348.jpg,PCB,16,G10332,16,PCB,0.9999819,True
+PCB/pcb_0353.jpg,PCB,16,G10337,16,PCB,0.999984,True
+PCB/pcb_0358.jpg,PCB,16,G10342,16,PCB,0.9998472,True
+PCB/pcb_0360.jpg,PCB,16,G10344,16,PCB,0.99998903,True
+PCB/pcb_0365.jpg,PCB,16,G10349,16,PCB,0.9999685,True
+PCB/pcb_0381.jpg,PCB,16,G10365,16,PCB,0.9999919,True
+PCB/pcb_0398.jpg,PCB,16,G10382,16,PCB,0.999962,True
+PCB/pcb_0401.jpg,PCB,16,G10385,16,PCB,0.99998105,True
+PCB/pcb_0402.jpg,PCB,16,G10386,16,PCB,0.999931,True
+PCB/pcb_0405.jpg,PCB,16,G10389,16,PCB,0.9999689,True
+PCB/pcb_0414.jpg,PCB,16,G10398,16,PCB,0.99929607,True
+PCB/pcb_0418.jpg,PCB,16,G10402,16,PCB,0.9999753,True
+PCB/pcb_0421.jpg,PCB,16,G10405,16,PCB,0.9999739,True
+PCB/pcb_0422.jpg,PCB,16,G10406,16,PCB,0.9999784,True
+PCB/pcb_0423.jpg,PCB,16,G10407,16,PCB,0.99997187,True
+PCB/pcb_0425.jpg,PCB,16,G10409,16,PCB,0.9999678,True
+PCB/pcb_0429.jpg,PCB,16,G10413,16,PCB,0.99996185,True
+PCB/pcb_0431.jpg,PCB,16,G10415,16,PCB,0.99999297,True
+PCB/pcb_0433.jpg,PCB,16,G10417,16,PCB,0.99995506,True
+PCB/pcb_0435.jpg,PCB,16,G10419,16,PCB,0.9998252,True
+PCB/pcb_0452.jpg,PCB,16,G10436,16,PCB,0.99999404,True
+PCB/pcb_0456.jpg,PCB,16,G10440,16,PCB,0.99991965,True
+PCB/pcb_0460.jpg,PCB,16,G10444,16,PCB,0.9999945,True
+PCB/pcb_0461.jpg,PCB,16,G10445,16,PCB,0.99998665,True
+PCB/pcb_0466.jpg,PCB,16,G10450,16,PCB,0.9999938,True
+PCB/pcb_0467.jpg,PCB,16,G10451,16,PCB,0.9999963,True
+PCB/pcb_0474.jpg,PCB,16,G10458,16,PCB,0.99997306,True
+PCB/pcb_0484.jpg,PCB,16,G10468,16,PCB,0.9999888,True
+PCB/pcb_0492.jpg,PCB,16,G10476,16,PCB,0.99990106,True
+PCB/pcb_0512.jpg,PCB,16,G10496,16,PCB,0.99998283,True
+PCB/pcb_0514.jpg,PCB,16,G10498,16,PCB,0.99999654,True
+PCB/pcb_0515.jpg,PCB,16,G10499,16,PCB,0.99998355,True
+PCB/pcb_0522.jpg,PCB,16,G10506,16,PCB,0.9999906,True
+PCB/pcb_0523.jpg,PCB,16,G10507,16,PCB,0.999764,True
+PCB/pcb_0526.jpg,PCB,16,G10510,16,PCB,0.99998224,True
+PCB/pcb_0532.jpg,PCB,16,G10516,16,PCB,0.99998796,True
+PCB/pcb_0544.jpg,PCB,16,G10528,16,PCB,0.999992,True
+PCB/pcb_0546.jpg,PCB,16,G10530,16,PCB,0.99998105,True
+PCB/pcb_0548.jpg,PCB,16,G10532,16,PCB,0.9999906,True
+PCB/pcb_0549.jpg,PCB,16,G10533,16,PCB,0.9999968,True
+PCB/pcb_0550.jpg,PCB,16,G10534,16,PCB,0.9999857,True
+PCB/pcb_0551.jpg,PCB,16,G10535,16,PCB,0.9999958,True
+PCB/pcb_0554.jpg,PCB,16,G10538,16,PCB,0.999905,True
+PCB/pcb_0556.jpg,PCB,16,G10540,16,PCB,0.99999607,True
+PCB/pcb_0559.jpg,PCB,16,G10543,16,PCB,0.99998677,True
+PCB/pcb_0581.jpg,PCB,16,G10565,16,PCB,0.99998724,True
+PCB/pcb_0583.jpg,PCB,16,G10567,16,PCB,0.9999975,True
+PCB/pcb_0586.jpg,PCB,16,G10570,16,PCB,0.99999106,True
+PCB/pcb_0593.jpg,PCB,16,G10577,16,PCB,0.9999994,True
+PCB/pcb_0596.jpg,PCB,16,G10580,16,PCB,0.9999933,True
+PCB/pcb_0605.jpg,PCB,16,G10589,16,PCB,0.9998293,True
+PCB/pcb_0621.jpg,PCB,16,G10605,16,PCB,0.9999732,True
+PCB/pcb_0622.jpg,PCB,16,G10606,16,PCB,0.99998105,True
+PCB/pcb_0628.jpg,PCB,16,G10612,16,PCB,0.99985945,True
+PCB/pcb_0637.jpg,PCB,16,G10621,16,PCB,0.9478094,True
+PCB/pcb_0641.jpg,PCB,16,G10625,16,PCB,0.8054652,True
+PCB/pcb_0646.jpg,PCB,16,G10630,16,PCB,0.9109318,True
+PCB/pcb_0647.jpg,PCB,16,G10631,16,PCB,0.9262171,True
+PCB/pcb_0654.jpg,PCB,16,G10638,16,PCB,0.9997278,True
+PCB/pcb_0655.jpg,PCB,16,G10639,16,PCB,0.9939984,True
+PCB/pcb_0656.jpg,PCB,16,G10640,16,PCB,0.99197996,True
+PCB/pcb_0662.jpg,PCB,16,G10646,16,PCB,0.98227763,True
+PCB/pcb_0668.jpg,PCB,16,G10652,16,PCB,0.9900254,True
+PCB/pcb_0673.jpg,PCB,16,G10657,16,PCB,0.99997485,True
+PCB/pcb_0675.jpg,PCB,16,G10659,16,PCB,0.97362345,True
+PCB/pcb_0681.jpg,PCB,16,G10665,16,PCB,0.9979164,True
+PCB/pcb_0683.jpg,PCB,16,G10667,16,PCB,0.9961882,True
+PCB/pcb_0684.jpg,PCB,16,G10668,16,PCB,0.9999467,True
+PCB/pcb_0688.jpg,PCB,16,G10672,16,PCB,0.9993531,True
+PCB/pcb_0689.jpg,PCB,16,G10673,16,PCB,0.99954873,True
+PCB/pcb_0690.jpg,PCB,16,G10674,16,PCB,0.99967384,True
+PCB/pcb_0692.jpg,PCB,16,G10676,16,PCB,0.9978103,True
+PCB/pcb_0693.jpg,PCB,16,G10677,16,PCB,0.99997485,True
+PCB/pcb_0696.jpg,PCB,16,G10680,16,PCB,0.99939585,True
+PCB/pcb_0699.jpg,PCB,16,G10683,16,PCB,0.99981934,True
+PCB/pcb_0700.jpg,PCB,16,G10684,16,PCB,0.99989843,True
+PCB/pcb_0702.jpg,PCB,16,G10676,16,PCB,0.9926375,True
+PCB/pcb_0706.jpg,PCB,16,G10689,16,PCB,0.99991155,True
+PCB/pcb_0708.jpg,PCB,16,G10691,16,PCB,0.99960047,True
+PCB/pcb_0710.jpg,PCB,16,G10693,16,PCB,0.9997229,True
+PCB/pcb_0712.jpg,PCB,16,G10695,16,PCB,0.9999851,True
+PCB/pcb_0714.jpg,PCB,16,G10697,16,PCB,0.99999547,True
+PCB/pcb_0716.jpg,PCB,16,G10699,16,PCB,0.99999154,True
+PCB/pcb_0724.jpg,PCB,16,G10707,16,PCB,0.99996114,True
+PCB/pcb_0728.jpg,PCB,16,G10711,16,PCB,0.9999981,True
+PCB/pcb_0733.jpg,PCB,16,G10716,16,PCB,0.99999666,True
+PCB/pcb_0739.jpg,PCB,16,G10722,16,PCB,0.99049956,True
+PCB/pcb_0741.jpg,PCB,16,G10724,16,PCB,0.9971572,True
+PCB/pcb_0749.jpg,PCB,16,G10732,16,PCB,0.9999925,True
+PCB/pcb_0752.jpg,PCB,16,G10735,16,PCB,0.99862456,True
+PCB/pcb_0754.jpg,PCB,16,G10737,16,PCB,0.99957436,True
+PCB/pcb_0756.jpg,PCB,16,G10739,16,PCB,0.9998099,True
+PCB/pcb_0765.jpg,PCB,16,G10748,16,PCB,0.99981064,True
+PCB/pcb_0772.jpg,PCB,16,G10755,16,PCB,0.99965656,True
+PCB/pcb_0780.jpg,PCB,16,G10763,16,PCB,0.99169767,True
+PCB/pcb_0781.jpg,PCB,16,G10764,16,PCB,0.9647499,True
+PCB/pcb_0787.jpg,PCB,16,G10770,16,PCB,0.8053588,True
+PCB/pcb_0798.jpg,PCB,16,G10781,16,PCB,0.999796,True
+PCB/pcb_0816.jpg,PCB,16,G10799,16,PCB,0.99974185,True
+PCB/pcb_0822.jpg,PCB,16,G10805,16,PCB,0.8394222,True
+PCB/pcb_0823.jpg,PCB,16,G10806,16,PCB,0.8331527,True
+PCB/pcb_0832.jpg,PCB,16,G10815,16,PCB,0.99865925,True
+PCB/pcb_0838.jpg,PCB,16,G10821,16,PCB,0.9971693,True
+PCB/pcb_0848.jpg,PCB,16,G10831,16,PCB,0.9990238,True
+PCB/pcb_0853.jpg,PCB,16,G10836,16,PCB,0.9956958,True
+PCB/pcb_0861.jpg,PCB,16,G10844,16,PCB,0.99857175,True
+PCB/pcb_0863.jpg,PCB,16,G10846,16,PCB,0.999851,True
+PCB/pcb_0866.jpg,PCB,16,G10849,16,PCB,0.99919814,True
+PCB/pcb_0873.jpg,PCB,16,G10856,16,PCB,0.9983772,True
+PCB/pcb_0876.jpg,PCB,16,G10859,16,PCB,0.9997497,True
+PCB/pcb_0889.jpg,PCB,16,G10872,16,PCB,0.9994504,True
+PCB/pcb_0921.jpg,PCB,16,G10904,16,PCB,0.9999789,True
+PCB/pcb_0931.jpg,PCB,16,G10914,16,PCB,0.974719,True
+PCB/pcb_0941.jpg,PCB,16,G10924,16,PCB,0.95363116,True
+PCB/pcb_0944.jpg,PCB,16,G10927,16,PCB,0.99981767,True
+PCB/pcb_0946.jpg,PCB,16,G10929,16,PCB,0.99338114,True
+PCB/pcb_0953.jpg,PCB,16,G10936,16,PCB,0.9945312,True
+PCB/pcb_0961.jpg,PCB,16,G10944,16,PCB,0.9996189,True
+PCB/pcb_0965.jpg,PCB,16,G10948,16,PCB,0.9900815,True
+PCB/pcb_0971.jpg,PCB,16,G10954,16,PCB,0.9997782,True
+PCB/pcb_0980.jpg,PCB,16,G10963,16,PCB,0.99986005,True
+PCB/pcb_0993.jpg,PCB,16,G10976,16,PCB,0.9998435,True
+PCB/pcb_0995.jpg,PCB,16,G10978,16,PCB,0.99970007,True
+PCB/pcb_0996.jpg,PCB,16,G10979,16,PCB,0.9386876,True
+PCB/pcb_0999.jpg,PCB,16,G10982,16,PCB,0.9858269,True
+PCB/pcb_1012.jpg,PCB,16,G10995,16,PCB,0.9905005,True
+PCB/pcb_1022.jpg,PCB,16,G11005,16,PCB,0.99970704,True
+PCB/pcb_1024.jpg,PCB,16,G11007,16,PCB,0.9945062,True
+PCB/pcb_1026.jpg,PCB,16,G11009,16,PCB,0.9865804,True
+PCB/pcb_1037.jpg,PCB,16,G11020,16,PCB,0.99924505,True
+PCB/pcb_1040.jpg,PCB,16,G11023,16,PCB,0.9944892,True
+PCB/pcb_1065.jpg,PCB,16,G11048,16,PCB,0.99976784,True
+PCB/pcb_1070.jpg,PCB,16,G11053,16,PCB,0.9997025,True
+PCB/pcb_1075.jpg,PCB,16,G11058,16,PCB,0.9981608,True
+PCB/pcb_1080.jpg,PCB,16,G11063,16,PCB,0.9991848,True
+PCB/pcb_1096.jpg,PCB,16,G11079,16,PCB,0.99826616,True
+PCB/pcb_1097.jpg,PCB,16,G11080,16,PCB,0.9992405,True
+PCB/pcb_1099.jpg,PCB,16,G11082,16,PCB,0.9938974,True
+PCB/pcb_1115.jpg,PCB,16,G11098,16,PCB,0.97424424,True
+PCB/pcb_1119.jpg,PCB,16,G11102,16,PCB,0.52343595,True
+Photovoltaic Panel/photovoltaic_panel_0004.jpg,Photovoltaic Panel,17,G11108,17,Photovoltaic Panel,0.99995863,True
+Photovoltaic Panel/photovoltaic_panel_0013.jpg,Photovoltaic Panel,17,G11117,18,Remote,0.16739543,False
+Photovoltaic Panel/photovoltaic_panel_0019.jpg,Photovoltaic Panel,17,G11123,17,Photovoltaic Panel,0.9977447,True
+Photovoltaic Panel/photovoltaic_panel_0022.jpg,Photovoltaic Panel,17,G11126,17,Photovoltaic Panel,0.9983713,True
+Photovoltaic Panel/photovoltaic_panel_0035.jpg,Photovoltaic Panel,17,G11139,17,Photovoltaic Panel,0.9999418,True
+Photovoltaic Panel/photovoltaic_panel_0036.jpg,Photovoltaic Panel,17,G11140,17,Photovoltaic Panel,0.99973565,True
+Photovoltaic Panel/photovoltaic_panel_0038.jpg,Photovoltaic Panel,17,G11142,17,Photovoltaic Panel,0.9991794,True
+Photovoltaic Panel/photovoltaic_panel_0043.jpg,Photovoltaic Panel,17,G11147,17,Photovoltaic Panel,0.9999838,True
+Photovoltaic Panel/photovoltaic_panel_0045.jpg,Photovoltaic Panel,17,G11149,17,Photovoltaic Panel,0.99998236,True
+Photovoltaic Panel/photovoltaic_panel_0047.jpg,Photovoltaic Panel,17,G11151,17,Photovoltaic Panel,0.9997472,True
+Photovoltaic Panel/photovoltaic_panel_0049.jpg,Photovoltaic Panel,17,G11153,17,Photovoltaic Panel,0.9999974,True
+Photovoltaic Panel/photovoltaic_panel_0057.jpg,Photovoltaic Panel,17,G11161,17,Photovoltaic Panel,0.9999819,True
+Photovoltaic Panel/photovoltaic_panel_0060.jpg,Photovoltaic Panel,17,G11164,17,Photovoltaic Panel,0.99449074,True
+Photovoltaic Panel/photovoltaic_panel_0062.jpg,Photovoltaic Panel,17,G11166,17,Photovoltaic Panel,0.9978593,True
+Photovoltaic Panel/photovoltaic_panel_0066.jpg,Photovoltaic Panel,17,G11170,17,Photovoltaic Panel,0.99842656,True
+Photovoltaic Panel/photovoltaic_panel_0071.jpg,Photovoltaic Panel,17,G11175,17,Photovoltaic Panel,0.9999572,True
+Photovoltaic Panel/photovoltaic_panel_0077.jpg,Photovoltaic Panel,17,G11181,17,Photovoltaic Panel,0.9999937,True
+Photovoltaic Panel/photovoltaic_panel_0079.jpg,Photovoltaic Panel,17,G11183,17,Photovoltaic Panel,0.99990106,True
+Photovoltaic Panel/photovoltaic_panel_0083.jpg,Photovoltaic Panel,17,G11187,17,Photovoltaic Panel,0.9999852,True
+Photovoltaic Panel/photovoltaic_panel_0091.jpg,Photovoltaic Panel,17,G11195,17,Photovoltaic Panel,0.9998654,True
+Photovoltaic Panel/photovoltaic_panel_0093.jpg,Photovoltaic Panel,17,G11197,17,Photovoltaic Panel,0.9999937,True
+Photovoltaic Panel/photovoltaic_panel_0096.jpg,Photovoltaic Panel,17,G11200,17,Photovoltaic Panel,0.9999471,True
+Photovoltaic Panel/photovoltaic_panel_0135.jpg,Photovoltaic Panel,17,G11236,17,Photovoltaic Panel,0.9999356,True
+Photovoltaic Panel/photovoltaic_panel_0150.jpg,Photovoltaic Panel,17,G11250,17,Photovoltaic Panel,0.99947494,True
+Photovoltaic Panel/photovoltaic_panel_0157.jpg,Photovoltaic Panel,17,G11257,17,Photovoltaic Panel,0.51932824,True
+Remote/remote_0002.jpg,Remote,18,G11259,18,Remote,0.99982834,True
+Remote/remote_0011.jpg,Remote,18,G11268,18,Remote,0.99999845,True
+Remote/remote_0018.jpg,Remote,18,G11274,18,Remote,0.99964535,True
+Remote/remote_0028.jpg,Remote,18,G11284,18,Remote,0.9999733,True
+Remote/remote_0040.jpg,Remote,18,G11294,18,Remote,0.997959,True
+Remote/remote_0041.jpg,Remote,18,G11295,18,Remote,0.99554306,True
+Remote/remote_0044.jpg,Remote,18,G11298,18,Remote,0.95238394,True
+Remote/remote_0057.jpg,Remote,18,G11309,18,Remote,0.9995327,True
+Remote/remote_0064.jpg,Remote,18,G11313,18,Remote,0.8343634,True
+Remote/remote_0080.jpg,Remote,18,G11328,18,Remote,0.9980348,True
+Remote/remote_0083.jpg,Remote,18,G11331,18,Remote,0.99973434,True
+Remote/remote_0085.jpg,Remote,18,G11333,18,Remote,0.99984217,True
+Remote/remote_0100.jpg,Remote,18,G11348,18,Remote,0.99309087,True
+Remote/remote_0104.jpg,Remote,18,G11352,18,Remote,0.97173786,True
+Remote/remote_0109.jpg,Remote,18,G11357,18,Remote,0.9994134,True
+Remote/remote_0125.jpg,Remote,18,G11373,18,Remote,0.91677874,True
+Remote/remote_0130.jpg,Remote,18,G11378,18,Remote,0.99909425,True
+Remote/remote_0136.jpg,Remote,18,G11384,18,Remote,0.9231037,True
+Remote/remote_0144.jpg,Remote,18,G11392,4,Charger Adaptor,0.46300665,False
+Remote/remote_0159.jpg,Remote,18,G11407,18,Remote,0.99995065,True
+Remote/remote_0166.jpg,Remote,18,G11414,18,Remote,0.9999914,True
+Remote/remote_0168.jpg,Remote,18,G11416,18,Remote,0.9998054,True
+Remote/remote_0185.jpg,Remote,18,G11423,18,Remote,0.99996936,True
+Remote/remote_0188.jpg,Remote,18,G11294,18,Remote,0.9999907,True
+Remote/remote_0193.jpg,Remote,18,G11295,18,Remote,0.9998591,True
+Remote/remote_0194.jpg,Remote,18,G11295,18,Remote,0.9999225,True
+Remote/remote_0195.jpg,Remote,18,G11295,18,Remote,0.9999262,True
+Remote/remote_0196.jpg,Remote,18,G11295,18,Remote,0.99993527,True
+Remote/remote_0197.jpg,Remote,18,G11295,18,Remote,0.9999547,True
+Remote/remote_0219.jpg,Remote,18,G11440,18,Remote,0.99866426,True
+Remote/remote_0230.jpg,Remote,18,G11450,18,Remote,0.99998,True
+Remote/remote_0234.jpg,Remote,18,G11453,18,Remote,0.9999912,True
+Remote/remote_0244.jpg,Remote,18,G11462,18,Remote,0.99971384,True
+Remote/remote_0253.jpg,Remote,18,G11469,18,Remote,0.99964786,True
+Remote/remote_0255.jpg,Remote,18,G11471,3,Capacitor,0.6893247,False
+Remote/remote_0265.jpg,Remote,18,G11480,7,Flashdrive,0.4699248,False
+Remote/remote_0271.jpg,Remote,18,G11485,18,Remote,0.99968255,True
+Remote/remote_0272.jpg,Remote,18,G11486,18,Remote,0.99901533,True
+Remote/remote_0276.jpg,Remote,18,G11489,18,Remote,0.99999046,True
+Remote/remote_0282.jpg,Remote,18,G11495,18,Remote,0.999962,True
+Remote/remote_0283.jpg,Remote,18,G11495,18,Remote,0.99996555,True
+Remote/remote_0287.jpg,Remote,18,G11499,18,Remote,0.9999994,True
+Remote/remote_0298.jpg,Remote,18,G11510,18,Remote,0.99974936,True
+Remote/remote_0318.jpg,Remote,18,G11524,18,Remote,0.9999969,True
+Remote/remote_0319.jpg,Remote,18,G11525,18,Remote,0.9999926,True
+Remote/remote_0321.jpg,Remote,18,G11527,18,Remote,0.99999297,True
+Remote/remote_0324.jpg,Remote,18,G11530,18,Remote,0.99998546,True
+Remote/remote_0325.jpg,Remote,18,G11531,18,Remote,0.99996233,True
+Remote/remote_0326.jpg,Remote,18,G11532,18,Remote,0.9998859,True
+Remote/remote_0327.jpg,Remote,18,G11533,18,Remote,0.9999871,True
+Remote/remote_0341.jpg,Remote,18,G11546,18,Remote,0.999969,True
+Remote/remote_0343.jpg,Remote,18,G11548,18,Remote,0.9999405,True
+Remote/remote_0345.jpg,Remote,18,G11525,18,Remote,0.9999838,True
+Remote/remote_0347.jpg,Remote,18,G11551,18,Remote,0.9999987,True
+Remote/remote_0348.jpg,Remote,18,G11552,18,Remote,0.9999349,True
+Remote/remote_0354.jpg,Remote,18,G11557,18,Remote,0.999948,True
+Remote/remote_0355.jpg,Remote,18,G11558,18,Remote,0.9999858,True
+Remote/remote_0356.jpg,Remote,18,G11559,18,Remote,0.9999949,True
+Remote/remote_0364.jpg,Remote,18,G11567,18,Remote,0.9999242,True
+Remote/remote_0366.jpg,Remote,18,G11569,18,Remote,0.9999995,True
+Remote/remote_0368.jpg,Remote,18,G11571,18,Remote,0.9999987,True
+Remote/remote_0374.jpg,Remote,18,G11577,18,Remote,0.99999547,True
+Remote/remote_0375.jpg,Remote,18,G11578,18,Remote,0.99998355,True
+Remote/remote_0378.jpg,Remote,18,G11581,18,Remote,0.99998724,True
+Remote/remote_0400.jpg,Remote,18,G11602,18,Remote,0.9443538,True
+Remote/remote_0404.jpg,Remote,18,G11606,18,Remote,0.9991105,True
+Remote/remote_0411.jpg,Remote,18,G11613,18,Remote,0.95588243,True
+Remote/remote_0417.jpg,Remote,18,G11619,18,Remote,0.99990714,True
+Remote/remote_0418.jpg,Remote,18,G11259,18,Remote,0.999997,True
+Remote/remote_0419.jpg,Remote,18,G11620,18,Remote,0.99999714,True
+Remote/remote_0424.jpg,Remote,18,G11625,18,Remote,0.9993793,True
+Remote/remote_0426.jpg,Remote,18,G11627,18,Remote,0.9986002,True
+Remote/remote_0440.jpg,Remote,18,G11641,18,Remote,0.99995375,True
+Remote/remote_0463.jpg,Remote,18,G11654,18,Remote,0.9999869,True
+Remote/remote_0470.jpg,Remote,18,G11658,18,Remote,0.9990075,True
+Remote/remote_0474.jpg,Remote,18,G11662,18,Remote,0.9997414,True
+Remote/remote_0475.jpg,Remote,18,G11662,18,Remote,0.99972683,True
+Remote/remote_0483.jpg,Remote,18,G11668,18,Remote,0.9391878,True
+Remote/remote_0496.jpg,Remote,18,G11309,18,Remote,0.9996024,True
+Remote/remote_0499.jpg,Remote,18,G11675,18,Remote,0.9988788,True
+Remote/remote_0502.jpg,Remote,18,G11675,18,Remote,0.99906796,True
+Remote/remote_0513.jpg,Remote,18,G11681,18,Remote,0.9896622,True
+Remote/remote_0525.jpg,Remote,18,G11691,18,Remote,0.98310906,True
+Remote/remote_0526.jpg,Remote,18,G11692,18,Remote,0.99979824,True
+Remote/remote_0533.jpg,Remote,18,G11694,18,Remote,0.85609776,True
+Remote/remote_0534.jpg,Remote,18,G11486,18,Remote,0.99948263,True
+Remote/remote_0542.jpg,Remote,18,G11700,18,Remote,0.999938,True
+Remote/remote_0558.jpg,Remote,18,G11715,18,Remote,0.99917525,True
+Remote/remote_0560.jpg,Remote,18,G11668,18,Remote,0.90466124,True
+Remote/remote_0562.jpg,Remote,18,G11717,18,Remote,0.9998336,True
+Remote/remote_0565.jpg,Remote,18,G11675,18,Remote,0.99949086,True
+Resistor/resistor_0002.jpg,Resistor,19,G11719,19,Resistor,0.6910142,True
+Resistor/resistor_0011.jpg,Resistor,19,G11728,19,Resistor,0.9935959,True
+Resistor/resistor_0012.jpg,Resistor,19,G11729,19,Resistor,0.9939726,True
+Resistor/resistor_0017.jpg,Resistor,19,G11734,19,Resistor,0.786094,True
+Resistor/resistor_0019.jpg,Resistor,19,G11736,19,Resistor,0.9592926,True
+Resistor/resistor_0026.jpg,Resistor,19,G11743,19,Resistor,0.99754107,True
+Resistor/resistor_0032.jpg,Resistor,19,G11749,19,Resistor,0.98907346,True
+Resistor/resistor_0035.jpg,Resistor,19,G11752,19,Resistor,0.9967014,True
+Resistor/resistor_0041.jpg,Resistor,19,G11758,19,Resistor,0.98655975,True
+Resistor/resistor_0051.jpg,Resistor,19,G11768,19,Resistor,0.91116345,True
+Resistor/resistor_0052.jpg,Resistor,19,G11769,19,Resistor,0.6324627,True
+Resistor/resistor_0059.jpg,Resistor,19,G11776,19,Resistor,0.98956114,True
+Resistor/resistor_0060.jpg,Resistor,19,G11777,19,Resistor,0.7766262,True
+Resistor/resistor_0063.jpg,Resistor,19,G11780,19,Resistor,0.9756792,True
+Resistor/resistor_0074.jpg,Resistor,19,G11790,19,Resistor,0.4524838,True
+Resistor/resistor_0077.jpg,Resistor,19,G11793,19,Resistor,0.9883189,True
+Resistor/resistor_0079.jpg,Resistor,19,G11795,19,Resistor,0.9986985,True
+Resistor/resistor_0080.jpg,Resistor,19,G11796,19,Resistor,0.9810782,True
+Resistor/resistor_0090.jpg,Resistor,19,G11806,19,Resistor,0.99570507,True
+Resistor/resistor_0092.jpg,Resistor,19,G11808,19,Resistor,0.972652,True
+Resistor/resistor_0094.jpg,Resistor,19,G11810,19,Resistor,0.98014235,True
+Resistor/resistor_0096.jpg,Resistor,19,G11812,19,Resistor,0.97833455,True
+Resistor/resistor_0103.jpg,Resistor,19,G11818,19,Resistor,0.7123385,True
+Resistor/resistor_0113.jpg,Resistor,19,G11827,11,LED,0.91775304,False
+Resistor/resistor_0130.jpg,Resistor,19,G11842,19,Resistor,0.99431014,True
+Resistor/resistor_0133.jpg,Resistor,19,G11845,19,Resistor,0.9027755,True
+Resistor/resistor_0141.jpg,Resistor,19,G11853,18,Remote,0.5692279,False
+Resistor/resistor_0148.jpg,Resistor,19,G11860,19,Resistor,0.9995553,True
+Resistor/resistor_0152.jpg,Resistor,19,G11864,3,Capacitor,0.75957674,False
+Resistor/resistor_0155.jpg,Resistor,19,G11867,19,Resistor,0.9963819,True
+Resistor/resistor_0162.jpg,Resistor,19,G11874,19,Resistor,0.99811435,True
+Resistor/resistor_0163.jpg,Resistor,19,G11875,19,Resistor,0.9956442,True
+Resistor/resistor_0164.jpg,Resistor,19,G11876,19,Resistor,0.9961087,True
+Resistor/resistor_0178.jpg,Resistor,19,G11888,19,Resistor,0.9852018,True
+Resistor/resistor_0179.jpg,Resistor,19,G11889,19,Resistor,0.99676406,True
+Resistor/resistor_0180.jpg,Resistor,19,G11890,19,Resistor,0.9962714,True
+Resistor/resistor_0181.jpg,Resistor,19,G11891,19,Resistor,0.98346406,True
+Resistor/resistor_0182.jpg,Resistor,19,G11892,19,Resistor,0.97222465,True
+Resistor/resistor_0187.jpg,Resistor,19,G11897,19,Resistor,0.99774975,True
+Resistor/resistor_0189.jpg,Resistor,19,G11899,19,Resistor,0.99391055,True
+Resistor/resistor_0190.jpg,Resistor,19,G11900,19,Resistor,0.98867995,True
+Resistor/resistor_0197.jpg,Resistor,19,G11907,19,Resistor,0.99919647,True
+Resistor/resistor_0200.jpg,Resistor,19,G11910,19,Resistor,0.9997576,True
+Resistor/resistor_0211.jpg,Resistor,19,G11921,19,Resistor,0.9935962,True
+Resistor/resistor_0216.jpg,Resistor,19,G11924,19,Resistor,0.9187575,True
+Resistor/resistor_0217.jpg,Resistor,19,G11925,19,Resistor,0.93833965,True
+Resistor/resistor_0219.jpg,Resistor,19,G11927,19,Resistor,0.9866366,True
+Resistor/resistor_0228.jpg,Resistor,19,G11936,19,Resistor,0.995589,True
+Resistor/resistor_0231.jpg,Resistor,19,G11939,19,Resistor,0.992082,True
+Resistor/resistor_0239.jpg,Resistor,19,G11947,19,Resistor,0.9692143,True
+Resistor/resistor_0243.jpg,Resistor,19,G11951,19,Resistor,0.9987588,True
+Resistor/resistor_0252.jpg,Resistor,19,G11960,19,Resistor,0.9368743,True
+Resistor/resistor_0263.jpg,Resistor,19,G11970,19,Resistor,0.99702555,True
+Resistor/resistor_0268.jpg,Resistor,19,G11975,19,Resistor,0.9957105,True
+Resistor/resistor_0281.jpg,Resistor,19,G11988,19,Resistor,0.96362895,True
+Resistor/resistor_0282.jpg,Resistor,19,G11989,19,Resistor,0.9994147,True
+Resistor/resistor_0286.jpg,Resistor,19,G11993,19,Resistor,0.9990013,True
+Resistor/resistor_0288.jpg,Resistor,19,G11995,19,Resistor,0.9973158,True
+Resistor/resistor_0289.jpg,Resistor,19,G11996,19,Resistor,0.9950826,True
+Resistor/resistor_0316.jpg,Resistor,19,G12022,19,Resistor,0.9969317,True
+Resistor/resistor_0320.jpg,Resistor,19,G12026,19,Resistor,0.9900979,True
+Resistor/resistor_0328.jpg,Resistor,19,G12033,19,Resistor,0.98967266,True
+Resistor/resistor_0329.jpg,Resistor,19,G12034,19,Resistor,0.9948324,True
+Resistor/resistor_0330.jpg,Resistor,19,G12035,19,Resistor,0.99511033,True
+Resistor/resistor_0332.jpg,Resistor,19,G12037,19,Resistor,0.9669592,True
+Resistor/resistor_0336.jpg,Resistor,19,G12041,19,Resistor,0.89794695,True
+Resistor/resistor_0339.jpg,Resistor,19,G12044,19,Resistor,0.9436235,True
+Resistor/resistor_0348.jpg,Resistor,19,G12053,19,Resistor,0.9752373,True
+Resistor/resistor_0351.jpg,Resistor,19,G12056,19,Resistor,0.89570796,True
+Resistor/resistor_0362.jpg,Resistor,19,G12067,19,Resistor,0.88177216,True
+Resistor/resistor_0366.jpg,Resistor,19,G12071,19,Resistor,0.97363573,True
+Resistor/resistor_0370.jpg,Resistor,19,G12075,19,Resistor,0.88657784,True
+Resistor/resistor_0373.jpg,Resistor,19,G12078,19,Resistor,0.65102017,True
+Resistor/resistor_0379.jpg,Resistor,19,G12083,19,Resistor,0.9909417,True
+Resistor/resistor_0383.jpg,Resistor,19,G12087,19,Resistor,0.9771106,True
+Resistor/resistor_0389.jpg,Resistor,19,G12093,19,Resistor,0.83787864,True
+Resistor/resistor_0391.jpg,Resistor,19,G12093,19,Resistor,0.962307,True
+Resistor/resistor_0423.jpg,Resistor,19,G12123,19,Resistor,0.8829284,True
+Resistor/resistor_0427.jpg,Resistor,19,G12127,19,Resistor,0.680724,True
+Resistor/resistor_0428.jpg,Resistor,19,G12128,6,Diode,0.9598654,False
+Resistor/resistor_0430.jpg,Resistor,19,G12130,19,Resistor,0.9820322,True
+Resistor/resistor_0433.jpg,Resistor,19,G12133,19,Resistor,0.7732542,True
+Resistor/resistor_0440.jpg,Resistor,19,G12140,19,Resistor,0.8254887,True
+Resistor/resistor_0446.jpg,Resistor,19,G12146,19,Resistor,0.8323861,True
+Resistor/resistor_0449.jpg,Resistor,19,G12149,19,Resistor,0.78947145,True
+Resistor/resistor_0455.jpg,Resistor,19,G12155,19,Resistor,0.7865073,True
+Resistor/resistor_0462.jpg,Resistor,19,G12162,19,Resistor,0.96776175,True
+Resistor/resistor_0473.jpg,Resistor,19,G12173,19,Resistor,0.88601017,True
+Resistor/resistor_0474.jpg,Resistor,19,G12174,19,Resistor,0.79101795,True
+Resistor/resistor_0485.jpg,Resistor,19,G12185,19,Resistor,0.8705185,True
+Resistor/resistor_0486.jpg,Resistor,19,G12186,11,LED,0.33786875,False
+Resistor/resistor_0487.jpg,Resistor,19,G12187,11,LED,0.5000313,False
+Resistor/resistor_0499.jpg,Resistor,19,G12199,19,Resistor,0.9454339,True
+Resistor/resistor_0517.jpg,Resistor,19,G12217,19,Resistor,0.9200441,True
+Resistor/resistor_0518.jpg,Resistor,19,G12218,19,Resistor,0.949725,True
+Resistor/resistor_0523.jpg,Resistor,19,G12223,19,Resistor,0.9673546,True
+Resistor/resistor_0532.jpg,Resistor,19,G12232,19,Resistor,0.96589345,True
+Resistor/resistor_0533.jpg,Resistor,19,G12233,19,Resistor,0.98382217,True
+Resistor/resistor_0535.jpg,Resistor,19,G12235,19,Resistor,0.97372276,True
+Resistor/resistor_0536.jpg,Resistor,19,G12236,19,Resistor,0.90142494,True
+Resistor/resistor_0540.jpg,Resistor,19,G12240,19,Resistor,0.9675666,True
+Resistor/resistor_0541.jpg,Resistor,19,G12241,19,Resistor,0.96956897,True
+Resistor/resistor_0547.jpg,Resistor,19,G12247,19,Resistor,0.9045242,True
+Resistor/resistor_0549.jpg,Resistor,19,G12249,19,Resistor,0.9108421,True
+Resistor/resistor_0552.jpg,Resistor,19,G12252,19,Resistor,0.8716145,True
+Resistor/resistor_0561.jpg,Resistor,19,G12261,19,Resistor,0.9664343,True
+Resistor/resistor_0562.jpg,Resistor,19,G12262,19,Resistor,0.92045873,True
+Resistor/resistor_0581.jpg,Resistor,19,G12281,19,Resistor,0.9927043,True
+Resistor/resistor_0582.jpg,Resistor,19,G12282,19,Resistor,0.96861935,True
+Resistor/resistor_0595.jpg,Resistor,19,G12295,19,Resistor,0.8437196,True
+Resistor/resistor_0598.jpg,Resistor,19,G12297,19,Resistor,0.48808536,True
+Resistor/resistor_0600.jpg,Resistor,19,G12299,11,LED,0.5197101,False
+Resistor/resistor_0611.jpg,Resistor,19,G12310,19,Resistor,0.7685945,True
+Resistor/resistor_0620.jpg,Resistor,19,G12319,19,Resistor,0.9195335,True
+Resistor/resistor_0625.jpg,Resistor,19,G12324,19,Resistor,0.9622895,True
+Resistor/resistor_0627.jpg,Resistor,19,G12326,19,Resistor,0.99431616,True
+Resistor/resistor_0631.jpg,Resistor,19,G12330,19,Resistor,0.9160819,True
+Resistor/resistor_0632.jpg,Resistor,19,G12331,19,Resistor,0.98150957,True
+Resistor/resistor_0638.jpg,Resistor,19,G12337,19,Resistor,0.98558897,True
+Resistor/resistor_0641.jpg,Resistor,19,G12340,19,Resistor,0.88317424,True
+Resistor/resistor_0642.jpg,Resistor,19,G12341,19,Resistor,0.94526184,True
+Resistor/resistor_0644.jpg,Resistor,19,G12343,19,Resistor,0.8636176,True
+Resistor/resistor_0654.jpg,Resistor,19,G12353,19,Resistor,0.9453102,True
+Resistor/resistor_0660.jpg,Resistor,19,G12358,19,Resistor,0.98015434,True
+Resistor/resistor_0682.jpg,Resistor,19,G12379,11,LED,0.6051074,False
+Resistor/resistor_0704.jpg,Resistor,19,G12400,19,Resistor,0.994568,True
+Resistor/resistor_0709.jpg,Resistor,19,G12405,19,Resistor,0.83901113,True
+Resistor/resistor_0712.jpg,Resistor,19,G12408,19,Resistor,0.9350814,True
+Resistor/resistor_0714.jpg,Resistor,19,G12410,6,Diode,0.5540682,False
+Resistor/resistor_0719.jpg,Resistor,19,G12414,19,Resistor,0.99146503,True
+Resistor/resistor_0728.jpg,Resistor,19,G12423,19,Resistor,0.98808205,True
+Resistor/resistor_0732.jpg,Resistor,19,G12427,19,Resistor,0.9903529,True
+Resistor/resistor_0736.jpg,Resistor,19,G12430,19,Resistor,0.9908954,True
+Resistor/resistor_0738.jpg,Resistor,19,G12432,19,Resistor,0.9583398,True
+Resistor/resistor_0739.jpg,Resistor,19,G12433,19,Resistor,0.9424859,True
+Resistor/resistor_0743.jpg,Resistor,19,G12437,19,Resistor,0.9635765,True
+Resistor/resistor_0768.jpg,Resistor,19,G12460,19,Resistor,0.9956449,True
+Resistor/resistor_0771.jpg,Resistor,19,G12463,19,Resistor,0.8469924,True
+Resistor/resistor_0774.jpg,Resistor,19,G12466,19,Resistor,0.934574,True
+Resistor/resistor_0775.jpg,Resistor,19,G12467,19,Resistor,0.83917564,True
+Resistor/resistor_0783.jpg,Resistor,19,G12475,19,Resistor,0.96276546,True
+Resistor/resistor_0796.jpg,Resistor,19,G12486,19,Resistor,0.94716835,True
+Resistor/resistor_0799.jpg,Resistor,19,G12489,19,Resistor,0.96123904,True
+Resistor/resistor_0800.jpg,Resistor,19,G12490,19,Resistor,0.85467696,True
+Resistor/resistor_0807.jpg,Resistor,19,G12496,19,Resistor,0.9709447,True
+Smoke Detector/smoke_detector_0010.jpg,Smoke Detector,20,G12507,20,Smoke Detector,0.999627,True
+Smoke Detector/smoke_detector_0018.jpg,Smoke Detector,20,G12515,20,Smoke Detector,0.9981614,True
+Smoke Detector/smoke_detector_0019.jpg,Smoke Detector,20,G12516,20,Smoke Detector,0.98958963,True
+Smoke Detector/smoke_detector_0023.jpg,Smoke Detector,20,G12520,20,Smoke Detector,0.99874276,True
+Smoke Detector/smoke_detector_0028.jpg,Smoke Detector,20,G12525,20,Smoke Detector,0.99374044,True
+Smoke Detector/smoke_detector_0034.jpg,Smoke Detector,20,G12531,20,Smoke Detector,0.9995912,True
+Smoke Detector/smoke_detector_0040.jpg,Smoke Detector,20,G12537,20,Smoke Detector,0.9877642,True
+Smoke Detector/smoke_detector_0046.jpg,Smoke Detector,20,G12543,20,Smoke Detector,0.99807703,True
+Smoke Detector/smoke_detector_0051.jpg,Smoke Detector,20,G12548,20,Smoke Detector,0.99783343,True
+Smoke Detector/smoke_detector_0068.jpg,Smoke Detector,20,G12565,20,Smoke Detector,0.99776757,True
+Smoke Detector/smoke_detector_0071.jpg,Smoke Detector,20,G12568,19,Resistor,0.8206606,False
+Smoke Detector/smoke_detector_0072.jpg,Smoke Detector,20,G12569,20,Smoke Detector,0.99696857,True
+Smoke Detector/smoke_detector_0074.jpg,Smoke Detector,20,G12571,20,Smoke Detector,0.99916255,True
+Smoke Detector/smoke_detector_0089.jpg,Smoke Detector,20,G12586,20,Smoke Detector,0.99949133,True
+Smoke Detector/smoke_detector_0091.jpg,Smoke Detector,20,G12588,20,Smoke Detector,0.97222984,True
+Smoke Detector/smoke_detector_0102.jpg,Smoke Detector,20,G12599,20,Smoke Detector,0.99902093,True
+Smoke Detector/smoke_detector_0127.jpg,Smoke Detector,20,G12624,20,Smoke Detector,0.87898785,True
+Smoke Detector/smoke_detector_0138.jpg,Smoke Detector,20,G12635,20,Smoke Detector,0.90635896,True
+Transistor/transistor_0008.jpg,Transistor,21,G12643,21,Transistor,0.9769428,True
+Transistor/transistor_0019.jpg,Transistor,21,G12756,21,Transistor,0.86792624,True
+Transistor/transistor_0030.jpg,Transistor,21,G12654,21,Transistor,0.9969451,True
+Transistor/transistor_0032.jpg,Transistor,21,G12656,21,Transistor,0.97939426,True
+Transistor/transistor_0034.jpg,Transistor,21,G12658,21,Transistor,0.99909353,True
+Transistor/transistor_0036.jpg,Transistor,21,G12660,21,Transistor,0.9945715,True
+Transistor/transistor_0055.jpg,Transistor,21,G12679,21,Transistor,0.99850225,True
+Transistor/transistor_0067.jpg,Transistor,21,G12691,21,Transistor,0.999338,True
+Transistor/transistor_0069.jpg,Transistor,21,G12693,21,Transistor,0.9962352,True
+Transistor/transistor_0073.jpg,Transistor,21,G12695,21,Transistor,0.998026,True
+Transistor/transistor_0078.jpg,Transistor,21,G12699,3,Capacitor,0.4687548,False
+Transistor/transistor_0079.jpg,Transistor,21,G12693,3,Capacitor,0.67134964,False
+Transistor/transistor_0081.jpg,Transistor,21,G12656,21,Transistor,0.9791453,True
+Transistor/transistor_0089.jpg,Transistor,21,G12654,21,Transistor,0.9988668,True
+Transistor/transistor_0101.jpg,Transistor,21,G12714,21,Transistor,0.9997968,True
+Transistor/transistor_0108.jpg,Transistor,21,G12720,21,Transistor,0.98750013,True
+Transistor/transistor_0135.jpg,Transistor,21,G12732,21,Transistor,0.999508,True
+Transistor/transistor_0136.jpg,Transistor,21,G12732,21,Transistor,0.9996076,True
+Transistor/transistor_0137.jpg,Transistor,21,G12732,21,Transistor,0.9997913,True
+Transistor/transistor_0145.jpg,Transistor,21,G12739,21,Transistor,0.99221474,True
+Transistor/transistor_0157.jpg,Transistor,21,G12744,21,Transistor,0.98193455,True
+Transistor/transistor_0169.jpg,Transistor,21,G12750,21,Transistor,0.98226625,True
+Transistor/transistor_0171.jpg,Transistor,21,G12750,21,Transistor,0.98261845,True
+Transistor/transistor_0179.jpg,Transistor,21,G12756,21,Transistor,0.4921658,True
+Transistor/transistor_0180.jpg,Transistor,21,G12752,21,Transistor,0.9334813,True
+Transistor/transistor_0181.jpg,Transistor,21,G12752,21,Transistor,0.95948607,True
+Transistor/transistor_0190.jpg,Transistor,21,G12756,21,Transistor,0.92899793,True
+Transistor/transistor_0191.jpg,Transistor,21,G12756,21,Transistor,0.89597654,True
+Transistor/transistor_0192.jpg,Transistor,21,G12756,21,Transistor,0.9148021,True
+Transistor/transistor_0195.jpg,Transistor,21,G12759,21,Transistor,0.72986925,True
+Transistor/transistor_0200.jpg,Transistor,21,G12764,3,Capacitor,0.77715236,False
+Transistor/transistor_0201.jpg,Transistor,21,G12765,3,Capacitor,0.8975841,False
+Transistor/transistor_0204.jpg,Transistor,21,G12768,21,Transistor,0.812758,True
+Transistor/transistor_0205.jpg,Transistor,21,G12769,21,Transistor,0.9321972,True
+Transistor/transistor_0208.jpg,Transistor,21,G12772,21,Transistor,0.98409516,True
+Transistor/transistor_0218.jpg,Transistor,21,G12782,21,Transistor,0.9422073,True
+Transistor/transistor_0223.jpg,Transistor,21,G12786,21,Transistor,0.9984725,True
+Transistor/transistor_0229.jpg,Transistor,21,G12792,3,Capacitor,0.73418355,False
+Transistor/transistor_0234.jpg,Transistor,21,G12797,21,Transistor,0.9210795,True
+Transistor/transistor_0235.jpg,Transistor,21,G12693,21,Transistor,0.4738388,True
+Transistor/transistor_0237.jpg,Transistor,21,G12792,21,Transistor,0.6793885,True
+Transistor/transistor_0238.jpg,Transistor,21,G12693,21,Transistor,0.8926511,True
+Transistor/transistor_0245.jpg,Transistor,21,G12805,21,Transistor,0.99353737,True
+Transistor/transistor_0246.jpg,Transistor,21,G12806,21,Transistor,0.99381244,True
+Transistor/transistor_0253.jpg,Transistor,21,G12813,21,Transistor,0.9463879,True
+Transistor/transistor_0254.jpg,Transistor,21,G12814,21,Transistor,0.93519044,True
+Transistor/transistor_0255.jpg,Transistor,21,G12815,21,Transistor,0.9029613,True
+Transistor/transistor_0256.jpg,Transistor,21,G12816,21,Transistor,0.99642557,True
+Transistor/transistor_0257.jpg,Transistor,21,G12817,21,Transistor,0.9948285,True
+Transistor/transistor_0264.jpg,Transistor,21,G12824,21,Transistor,0.98009723,True
+Transistor/transistor_0269.jpg,Transistor,21,G12829,21,Transistor,0.9830393,True
+Transistor/transistor_0274.jpg,Transistor,21,G12834,21,Transistor,0.87242085,True
+Transistor/transistor_0292.jpg,Transistor,21,G12852,3,Capacitor,0.46894652,False
+Transistor/transistor_0293.jpg,Transistor,21,G12853,21,Transistor,0.7547875,True
+Transistor/transistor_0295.jpg,Transistor,21,G12855,21,Transistor,0.96959645,True
+Transistor/transistor_0299.jpg,Transistor,21,G12859,21,Transistor,0.87594444,True
+Transistor/transistor_0302.jpg,Transistor,21,G12862,21,Transistor,0.9580561,True
+Transistor/transistor_0306.jpg,Transistor,21,G12866,21,Transistor,0.68884254,True
+Transistor/transistor_0308.jpg,Transistor,21,G12868,21,Transistor,0.950381,True
+Transistor/transistor_0312.jpg,Transistor,21,G12872,21,Transistor,0.99118924,True
+Transistor/transistor_0323.jpg,Transistor,21,G12882,21,Transistor,0.99609596,True
+Transistor/transistor_0332.jpg,Transistor,21,G12889,21,Transistor,0.9115392,True
+Transistor/transistor_0343.jpg,Transistor,21,G12891,21,Transistor,0.99758554,True
+Transistor/transistor_0352.jpg,Transistor,21,G12752,21,Transistor,0.92472965,True
+Transistor/transistor_0353.jpg,Transistor,21,G12752,21,Transistor,0.94913167,True
+Transistor/transistor_0360.jpg,Transistor,21,G12894,21,Transistor,0.99256223,True
+Variable Resistor/variable_resistor_0004.jpg,Variable Resistor,22,G12902,22,Variable Resistor,0.99913883,True
+Variable Resistor/variable_resistor_0007.jpg,Variable Resistor,22,G12905,22,Variable Resistor,0.99747556,True
+Variable Resistor/variable_resistor_0023.jpg,Variable Resistor,22,G12921,22,Variable Resistor,0.9995939,True
+Variable Resistor/variable_resistor_0029.jpg,Variable Resistor,22,G12927,22,Variable Resistor,0.9966382,True
+Variable Resistor/variable_resistor_0030.jpg,Variable Resistor,22,G12928,22,Variable Resistor,0.98495424,True
+Variable Resistor/variable_resistor_0034.jpg,Variable Resistor,22,G12932,22,Variable Resistor,0.70039624,True
+Variable Resistor/variable_resistor_0037.jpg,Variable Resistor,22,G12935,22,Variable Resistor,0.973503,True
+Variable Resistor/variable_resistor_0041.jpg,Variable Resistor,22,G12939,22,Variable Resistor,0.9936685,True
+Variable Resistor/variable_resistor_0053.jpg,Variable Resistor,22,G12951,22,Variable Resistor,0.9991716,True
+Variable Resistor/variable_resistor_0060.jpg,Variable Resistor,22,G12958,22,Variable Resistor,0.99855024,True
+Variable Resistor/variable_resistor_0075.jpg,Variable Resistor,22,G12973,22,Variable Resistor,0.99933857,True
+Variable Resistor/variable_resistor_0076.jpg,Variable Resistor,22,G12974,22,Variable Resistor,0.9978886,True
+Variable Resistor/variable_resistor_0083.jpg,Variable Resistor,22,G12981,22,Variable Resistor,0.99971646,True
+Variable Resistor/variable_resistor_0088.jpg,Variable Resistor,22,G12986,22,Variable Resistor,0.88466096,True
+Variable Resistor/variable_resistor_0090.jpg,Variable Resistor,22,G12988,22,Variable Resistor,0.9629954,True
+Variable Resistor/variable_resistor_0092.jpg,Variable Resistor,22,G12990,22,Variable Resistor,0.9950294,True
+Variable Resistor/variable_resistor_0096.jpg,Variable Resistor,22,G12994,22,Variable Resistor,0.98766965,True
+Variable Resistor/variable_resistor_0100.jpg,Variable Resistor,22,G12998,22,Variable Resistor,0.9999393,True
+Variable Resistor/variable_resistor_0102.jpg,Variable Resistor,22,G13000,22,Variable Resistor,0.9999101,True
+Variable Resistor/variable_resistor_0103.jpg,Variable Resistor,22,G13001,22,Variable Resistor,0.9726378,True
+Variable Resistor/variable_resistor_0112.jpg,Variable Resistor,22,G13010,22,Variable Resistor,0.99981993,True
+Variable Resistor/variable_resistor_0113.jpg,Variable Resistor,22,G13011,22,Variable Resistor,0.9993057,True
+Variable Resistor/variable_resistor_0127.jpg,Variable Resistor,22,G13024,22,Variable Resistor,0.99984765,True
+Variable Resistor/variable_resistor_0128.jpg,Variable Resistor,22,G13025,22,Variable Resistor,0.99997425,True
+Variable Resistor/variable_resistor_0130.jpg,Variable Resistor,22,G13027,22,Variable Resistor,0.9998863,True
+Variable Resistor/variable_resistor_0157.jpg,Variable Resistor,22,G13053,22,Variable Resistor,0.9994548,True
+Variable Resistor/variable_resistor_0189.jpg,Variable Resistor,22,G13084,22,Variable Resistor,0.8475284,True
+Variable Resistor/variable_resistor_0205.jpg,Variable Resistor,22,G13098,22,Variable Resistor,0.9950938,True
+Variable Resistor/variable_resistor_0207.jpg,Variable Resistor,22,G13100,22,Variable Resistor,0.9942469,True
+Variable Resistor/variable_resistor_0209.jpg,Variable Resistor,22,G13102,22,Variable Resistor,0.9998486,True
+Variable Resistor/variable_resistor_0210.jpg,Variable Resistor,22,G13103,22,Variable Resistor,0.9996208,True
+Variable Resistor/variable_resistor_0212.jpg,Variable Resistor,22,G13105,22,Variable Resistor,0.99976057,True
+Variable Resistor/variable_resistor_0213.jpg,Variable Resistor,22,G13106,22,Variable Resistor,0.8788438,True
+Variable Resistor/variable_resistor_0215.jpg,Variable Resistor,22,G13108,22,Variable Resistor,0.9997118,True
+Variable Resistor/variable_resistor_0216.jpg,Variable Resistor,22,G13109,22,Variable Resistor,0.99967253,True
+Variable Resistor/variable_resistor_0217.jpg,Variable Resistor,22,G13110,22,Variable Resistor,0.99998415,True
+Variable Resistor/variable_resistor_0221.jpg,Variable Resistor,22,G13114,22,Variable Resistor,0.9981857,True
+Variable Resistor/variable_resistor_0237.jpg,Variable Resistor,22,G13130,22,Variable Resistor,0.9990414,True
+Variable Resistor/variable_resistor_0238.jpg,Variable Resistor,22,G13131,22,Variable Resistor,0.99833965,True
+Variable Resistor/variable_resistor_0243.jpg,Variable Resistor,22,G13136,3,Capacitor,0.4736521,False

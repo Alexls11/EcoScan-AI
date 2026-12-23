@@ -1,0 +1,2312 @@
+Categoria_A,Ruta_A,Categoria_B,Ruta_B,Distancia_Hamming,Misma_Categoria
+Battery,Battery/battery_1387.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,0,False
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1382.jpg,0,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1383.jpg,0,True
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1383.jpg,0,True
+Battery,Battery/battery_1382.jpg,Battery,Battery/battery_1383.jpg,0,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1384.jpg,0,True
+Battery,Battery/battery_1368.jpg,Battery,Battery/battery_1370.jpg,0,True
+Battery,Battery/battery_1387.jpg,LED,LED/led_0001.jpg,0,False
+Keyboard,Keyboard/keyboard_0079.jpg,Keyboard,Keyboard/keyboard_0383.jpg,0,True
+Keyboard,Keyboard/keyboard_0080.jpg,Keyboard,Keyboard/keyboard_0398.jpg,0,True
+Keyboard,Keyboard/keyboard_0081.jpg,Keyboard,Keyboard/keyboard_0406.jpg,0,True
+Keyboard,Keyboard/keyboard_0035.jpg,Laptop,Laptop/laptop_0262.jpg,0,False
+Keyboard,Keyboard/keyboard_0036.jpg,Laptop,Laptop/laptop_0263.jpg,0,False
+Laptop,Laptop/laptop_0102.jpg,Laptop,Laptop/laptop_0278.jpg,0,True
+Laptop,Laptop/laptop_0103.jpg,Laptop,Laptop/laptop_0279.jpg,0,True
+Mobile,Mobile/mobile_0229.jpg,Mobile,Mobile/mobile_0283.jpg,0,True
+Mobile,Mobile/mobile_0232.jpg,Mobile,Mobile/mobile_0293.jpg,0,True
+Mobile,Mobile/mobile_0238.jpg,Mobile,Mobile/mobile_0300.jpg,0,True
+Mobile,Mobile/mobile_0241.jpg,Mobile,Mobile/mobile_0301.jpg,0,True
+Mobile,Mobile/mobile_0242.jpg,Mobile,Mobile/mobile_0303.jpg,0,True
+Mobile,Mobile/mobile_0244.jpg,Mobile,Mobile/mobile_0304.jpg,0,True
+Mobile,Mobile/mobile_0248.jpg,Mobile,Mobile/mobile_0305.jpg,0,True
+Mobile,Mobile/mobile_0270.jpg,Mobile,Mobile/mobile_0505.jpg,0,True
+Mobile,Mobile/mobile_0045.jpg,Mobile,Mobile/mobile_0556.jpg,0,True
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1384.jpg,0,True
+Battery,Battery/battery_1382.jpg,Battery,Battery/battery_1384.jpg,0,True
+Battery,Battery/battery_1383.jpg,Battery,Battery/battery_1384.jpg,0,True
+Battery,Battery/battery_1403.jpg,Mobile,Mobile/mobile_1069.jpg,0,False
+Mobile,Mobile/mobile_0230.jpg,Mobile,Mobile/mobile_0272.jpg,0,True
+Mobile,Mobile/mobile_0252.jpg,Mobile,Mobile/mobile_0275.jpg,0,True
+Mobile,Mobile/mobile_0214.jpg,Mobile,Mobile/mobile_0276.jpg,0,True
+Mobile,Mobile/mobile_0217.jpg,Mobile,Mobile/mobile_0277.jpg,0,True
+Mobile,Mobile/mobile_0225.jpg,Mobile,Mobile/mobile_0281.jpg,0,True
+Battery,Battery/battery_1408.jpg,Mobile,Mobile/mobile_1090.jpg,0,False
+Battery,Battery/battery_1409.jpg,Mobile,Mobile/mobile_1090.jpg,0,False
+Battery,Battery/battery_1368.jpg,PCB,PCB/pcb_1124.jpg,0,False
+Battery,Battery/battery_1370.jpg,PCB,PCB/pcb_1124.jpg,0,False
+Capacitor,Capacitor/capacitor_0002.jpg,PCB,PCB/pcb_1124.jpg,0,False
+Battery,Battery/battery_1404.jpg,PCB,PCB/pcb_1127.jpg,0,False
+Battery,Battery/battery_1394.jpg,PCB,PCB/pcb_1129.jpg,0,False
+Battery,Battery/battery_1386.jpg,PCB,PCB/pcb_1130.jpg,0,False
+Battery,Battery/battery_1407.jpg,PCB,PCB/pcb_1130.jpg,0,False
+Battery,Battery/battery_1381.jpg,PCB,PCB/pcb_1132.jpg,0,False
+Cable,Cable/cable_0128.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0001.jpg,0,False
+Cable,Cable/cable_0133.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0002.jpg,0,False
+Cable,Cable/cable_0134.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0003.jpg,0,False
+Battery,Battery/battery_1381.jpg,PCB,PCB/pcb_1133.jpg,0,False
+Battery,Battery/battery_1386.jpg,PCB,PCB/pcb_1134.jpg,0,False
+Battery,Battery/battery_1407.jpg,PCB,PCB/pcb_1134.jpg,0,False
+PCB,PCB/pcb_1132.jpg,PCB,PCB/pcb_1133.jpg,0,True
+Battery,Battery/battery_1383.jpg,Cable,Cable/cable_0175.jpg,0,False
+Battery,Battery/battery_1384.jpg,Cable,Cable/cable_0175.jpg,0,False
+Battery,Battery/battery_1368.jpg,Capacitor,Capacitor/capacitor_0002.jpg,0,False
+Battery,Battery/battery_1370.jpg,Capacitor,Capacitor/capacitor_0002.jpg,0,False
+PCB,PCB/pcb_1130.jpg,PCB,PCB/pcb_1134.jpg,0,True
+Battery,Battery/battery_1380.jpg,PCB,PCB/pcb_1136.jpg,0,False
+Battery,Battery/battery_1376.jpg,Cable,Cable/cable_0175.jpg,0,False
+Battery,Battery/battery_1379.jpg,Cable,Cable/cable_0175.jpg,0,False
+Battery,Battery/battery_1382.jpg,Cable,Cable/cable_0175.jpg,0,False
+Battery,Battery/battery_1404.jpg,PCB,PCB/pcb_1140.jpg,0,False
+PCB,PCB/pcb_1136.jpg,PCB,PCB/pcb_1138.jpg,0,True
+Battery,Battery/battery_1380.jpg,PCB,PCB/pcb_1138.jpg,0,False
+Battery,Battery/battery_1414.jpg,PCB,PCB/pcb_1141.jpg,0,False
+PCB,PCB/pcb_1127.jpg,PCB,PCB/pcb_1140.jpg,0,True
+Battery,Battery/battery_1389.jpg,Battery,Battery/battery_1391.jpg,0,True
+Battery,Battery/battery_1385.jpg,Battery,Battery/battery_1392.jpg,0,True
+Remote,Remote/remote_0173.jpg,Remote,Remote/remote_0174.jpg,0,True
+Remote,Remote/remote_0173.jpg,Remote,Remote/remote_0175.jpg,0,True
+Remote,Remote/remote_0174.jpg,Remote,Remote/remote_0175.jpg,0,True
+Battery,Battery/battery_1415.jpg,Battery,Battery/battery_1417.jpg,0,True
+Remote,Remote/remote_0041.jpg,Remote,Remote/remote_0196.jpg,0,True
+Battery,Battery/battery_1390.jpg,Battery,Battery/battery_1417.jpg,0,True
+Remote,Remote/remote_0042.jpg,Remote,Remote/remote_0199.jpg,0,True
+Remote,Remote/remote_0039.jpg,Remote,Remote/remote_0183.jpg,0,True
+Remote,Remote/remote_0040.jpg,Remote,Remote/remote_0188.jpg,0,True
+Remote,Remote/remote_0187.jpg,Remote,Remote/remote_0457.jpg,0,True
+Battery,Battery/battery_1390.jpg,Battery,Battery/battery_1415.jpg,0,True
+Battery,Battery/battery_1380.jpg,Resistor,Resistor/resistor_0001.jpg,0,False
+Battery,Battery/battery_1393.jpg,Battery,Battery/battery_1411.jpg,0,True
+PCB,PCB/pcb_1136.jpg,Resistor,Resistor/resistor_0001.jpg,0,False
+PCB,PCB/pcb_1138.jpg,Resistor,Resistor/resistor_0001.jpg,0,False
+Battery,Battery/battery_1408.jpg,Battery,Battery/battery_1409.jpg,0,True
+Battery,Battery/battery_1395.jpg,Battery,Battery/battery_1410.jpg,0,True
+Battery,Battery/battery_1386.jpg,Battery,Battery/battery_1407.jpg,0,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1382.jpg,0,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1379.jpg,0,True
+LED,LED/led_0001.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,0,False
+Resistor,Resistor/resistor_0001.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+PCB,PCB/pcb_1138.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+PCB,PCB/pcb_1136.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+PCB,PCB/pcb_1133.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+PCB,PCB/pcb_1132.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+PCB,PCB/pcb_1131.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+Mobile,Mobile/mobile_1089.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+Cable,Cable/cable_0175.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1379.jpg,2,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1378.jpg,2,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1377.jpg,2,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1376.jpg,2,True
+Battery,Battery/battery_1371.jpg,Battery,Battery/battery_1374.jpg,2,True
+Battery,Battery/battery_1371.jpg,Battery,Battery/battery_1373.jpg,2,True
+Battery,Battery/battery_1381.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+Battery,Battery/battery_1380.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+Battery,Battery/battery_1379.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+Battery,Battery/battery_1378.jpg,Battery,Battery/battery_1382.jpg,2,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1382.jpg,2,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1382.jpg,2,True
+Battery,Battery/battery_1380.jpg,Battery,Battery/battery_1381.jpg,2,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1381.jpg,2,True
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1380.jpg,2,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1380.jpg,2,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1380.jpg,2,True
+Battery,Battery/battery_1378.jpg,Battery,Battery/battery_1379.jpg,2,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1379.jpg,2,True
+Battery,Battery/battery_0004.jpg,Variable Resistor,Variable Resistor/variable_resistor_0148.jpg,2,False
+Variable Resistor,Variable Resistor/variable_resistor_0065.jpg,Variable Resistor,Variable Resistor/variable_resistor_0201.jpg,2,True
+Transistor,Transistor/transistor_0016.jpg,Transistor,Transistor/transistor_0160.jpg,2,True
+Transistor,Transistor/transistor_0158.jpg,Transistor,Transistor/transistor_0159.jpg,2,True
+Transistor,Transistor/transistor_0154.jpg,Transistor,Transistor/transistor_0159.jpg,2,True
+Transistor,Transistor/transistor_0016.jpg,Transistor,Transistor/transistor_0159.jpg,2,True
+Transistor,Transistor/transistor_0016.jpg,Transistor,Transistor/transistor_0158.jpg,2,True
+Transistor,Transistor/transistor_0153.jpg,Transistor,Transistor/transistor_0154.jpg,2,True
+Transistor,Transistor/transistor_0018.jpg,Transistor,Transistor/transistor_0174.jpg,2,True
+Transistor,Transistor/transistor_0168.jpg,Transistor,Transistor/transistor_0172.jpg,2,True
+Transistor,Transistor/transistor_0151.jpg,Transistor,Transistor/transistor_0163.jpg,2,True
+Transistor,Transistor/transistor_0116.jpg,Transistor,Transistor/transistor_0163.jpg,2,True
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1400.jpg,2,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1400.jpg,2,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1400.jpg,2,True
+Transistor,Transistor/transistor_0190.jpg,Transistor,Transistor/transistor_0191.jpg,2,True
+Transistor,Transistor/transistor_0180.jpg,Transistor,Transistor/transistor_0181.jpg,2,True
+Transistor,Transistor/transistor_0019.jpg,Transistor,Transistor/transistor_0179.jpg,2,True
+Transistor,Transistor/transistor_0135.jpg,Transistor,Transistor/transistor_0137.jpg,2,True
+Transistor,Transistor/transistor_0135.jpg,Transistor,Transistor/transistor_0136.jpg,2,True
+Transistor,Transistor/transistor_0129.jpg,Transistor,Transistor/transistor_0131.jpg,2,True
+Transistor,Transistor/transistor_0012.jpg,Transistor,Transistor/transistor_0131.jpg,2,True
+Transistor,Transistor/transistor_0013.jpg,Transistor,Transistor/transistor_0129.jpg,2,True
+Transistor,Transistor/transistor_0122.jpg,Transistor,Transistor/transistor_0123.jpg,2,True
+Transistor,Transistor/transistor_0010.jpg,Transistor,Transistor/transistor_0123.jpg,2,True
+Battery,Battery/battery_1384.jpg,Battery,Battery/battery_1400.jpg,2,True
+Battery,Battery/battery_1383.jpg,Battery,Battery/battery_1400.jpg,2,True
+Battery,Battery/battery_1382.jpg,Battery,Battery/battery_1400.jpg,2,True
+Transistor,Transistor/transistor_0152.jpg,Transistor,Transistor/transistor_0153.jpg,2,True
+Transistor,Transistor/transistor_0116.jpg,Transistor,Transistor/transistor_0151.jpg,2,True
+Transistor,Transistor/transistor_0146.jpg,Transistor,Transistor/transistor_0148.jpg,2,True
+Transistor,Transistor/transistor_0146.jpg,Transistor,Transistor/transistor_0147.jpg,2,True
+Transistor,Transistor/transistor_0015.jpg,Transistor,Transistor/transistor_0146.jpg,2,True
+Transistor,Transistor/transistor_0093.jpg,Transistor,Transistor/transistor_0163.jpg,2,True
+Resistor,Resistor/resistor_0683.jpg,Resistor,Resistor/resistor_0684.jpg,2,True
+Capacitor,Capacitor/capacitor_1185.jpg,Transistor,Transistor/transistor_0087.jpg,2,False
+Capacitor,Capacitor/capacitor_0181.jpg,Transistor,Transistor/transistor_0087.jpg,2,False
+Mobile,Mobile/mobile_0489.jpg,Transistor,Transistor/transistor_0077.jpg,2,False
+Battery,Battery/battery_1388.jpg,Battery,Battery/battery_1404.jpg,2,True
+Battery,Battery/battery_1387.jpg,Battery,Battery/battery_1401.jpg,2,True
+Transistor,Transistor/transistor_0121.jpg,Transistor,Transistor/transistor_0122.jpg,2,True
+Transistor,Transistor/transistor_0118.jpg,Transistor,Transistor/transistor_0120.jpg,2,True
+Transistor,Transistor/transistor_0111.jpg,Transistor,Transistor/transistor_0114.jpg,2,True
+Transistor,Transistor/transistor_0093.jpg,Transistor,Transistor/transistor_0114.jpg,2,True
+Transistor,Transistor/transistor_0009.jpg,Transistor,Transistor/transistor_0112.jpg,2,True
+Transistor,Transistor/transistor_0093.jpg,Transistor,Transistor/transistor_0111.jpg,2,True
+Transistor,Transistor/transistor_0109.jpg,Transistor,Transistor/transistor_0110.jpg,2,True
+Transistor,Transistor/transistor_0105.jpg,Transistor,Transistor/transistor_0107.jpg,2,True
+Transistor,Transistor/transistor_0030.jpg,Transistor,Transistor/transistor_0089.jpg,2,True
+Transistor,Transistor/transistor_0136.jpg,Transistor,Transistor/transistor_0137.jpg,2,True
+Resistor,Resistor/resistor_0018.jpg,Resistor,Resistor/resistor_0213.jpg,2,True
+Battery,Battery/battery_1384.jpg,Battery,Battery/battery_1407.jpg,2,True
+Battery,Battery/battery_1383.jpg,Battery,Battery/battery_1407.jpg,2,True
+Battery,Battery/battery_1382.jpg,Battery,Battery/battery_1407.jpg,2,True
+Battery,Battery/battery_1381.jpg,Battery,Battery/battery_1407.jpg,2,True
+Battery,Battery/battery_1380.jpg,Battery,Battery/battery_1407.jpg,2,True
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1407.jpg,2,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1407.jpg,2,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1407.jpg,2,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1407.jpg,2,True
+Battery,Battery/battery_1391.jpg,Battery,Battery/battery_1405.jpg,2,True
+Battery,Battery/battery_1389.jpg,Battery,Battery/battery_1405.jpg,2,True
+Battery,Battery/battery_1395.jpg,Battery,Battery/battery_1404.jpg,2,True
+Headphone,Headphone/headphone_0929.jpg,Transistor,Transistor/transistor_0029.jpg,2,False
+Battery,Battery/battery_1242.jpg,Transistor,Transistor/transistor_0029.jpg,2,False
+Transistor,Transistor/transistor_0012.jpg,Transistor,Transistor/transistor_0013.jpg,2,True
+PCB,PCB/pcb_1134.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+PCB,PCB/pcb_1133.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+PCB,PCB/pcb_1132.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+PCB,PCB/pcb_1131.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+PCB,PCB/pcb_1130.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+LED,LED/led_0001.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+Battery,Battery/battery_1388.jpg,Battery,Battery/battery_1408.jpg,2,True
+Battery,Battery/battery_1394.jpg,Battery,Battery/battery_1407.jpg,2,True
+Battery,Battery/battery_1392.jpg,Battery,Battery/battery_1407.jpg,2,True
+Battery,Battery/battery_1390.jpg,Battery,Battery/battery_1407.jpg,2,True
+Battery,Battery/battery_1385.jpg,Battery,Battery/battery_1407.jpg,2,True
+Resistor,Resistor/resistor_0665.jpg,Resistor,Resistor/resistor_0666.jpg,2,True
+Resistor,Resistor/resistor_0647.jpg,Resistor,Resistor/resistor_0658.jpg,2,True
+Resistor,Resistor/resistor_0389.jpg,Resistor,Resistor/resistor_0391.jpg,2,True
+Resistor,Resistor/resistor_0048.jpg,Resistor,Resistor/resistor_0377.jpg,2,True
+Transistor,Transistor/transistor_0175.jpg,Transistor,Transistor/transistor_0177.jpg,2,True
+Transistor,Transistor/transistor_0174.jpg,Transistor,Transistor/transistor_0177.jpg,2,True
+Transistor,Transistor/transistor_0173.jpg,Transistor,Transistor/transistor_0177.jpg,2,True
+Transistor,Transistor/transistor_0174.jpg,Transistor,Transistor/transistor_0175.jpg,2,True
+Transistor,Transistor/transistor_0173.jpg,Transistor,Transistor/transistor_0175.jpg,2,True
+Transistor,Transistor/transistor_0173.jpg,Transistor,Transistor/transistor_0174.jpg,2,True
+Battery,Battery/battery_1393.jpg,Battery,Battery/battery_1395.jpg,2,True
+Battery,Battery/battery_1392.jpg,Battery,Battery/battery_1394.jpg,2,True
+Battery,Battery/battery_1386.jpg,Battery,Battery/battery_1394.jpg,2,True
+Battery,Battery/battery_1385.jpg,Battery,Battery/battery_1394.jpg,2,True
+Battery,Battery/battery_1388.jpg,Battery,Battery/battery_1393.jpg,2,True
+Transistor,Transistor/transistor_0321.jpg,Transistor,Transistor/transistor_0322.jpg,2,True
+Transistor,Transistor/transistor_0235.jpg,Transistor,Transistor/transistor_0238.jpg,2,True
+Headphone,Headphone/headphone_0929.jpg,Transistor,Transistor/transistor_0219.jpg,2,False
+Transistor,Transistor/transistor_0190.jpg,Transistor,Transistor/transistor_0192.jpg,2,True
+Transistor,Transistor/transistor_0335.jpg,Transistor,Transistor/transistor_0336.jpg,2,True
+Battery,Battery/battery_1407.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+Battery,Battery/battery_1387.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+Battery,Battery/battery_1386.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+Battery,Battery/battery_1384.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+Battery,Battery/battery_1383.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+Battery,Battery/battery_1382.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+Battery,Battery/battery_1393.jpg,Battery,Battery/battery_1410.jpg,2,True
+Battery,Battery/battery_1388.jpg,Battery,Battery/battery_1409.jpg,2,True
+Resistor,Resistor/resistor_0108.jpg,Resistor,Resistor/resistor_0109.jpg,2,True
+Diode,Diode/diode_0057.jpg,Resistor,Resistor/resistor_0101.jpg,2,False
+PCB,PCB/pcb_1139.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+PCB,PCB/pcb_1135.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+Remote,Remote/remote_0479.jpg,Remote,Remote/remote_0559.jpg,2,True
+Remote,Remote/remote_0034.jpg,Remote,Remote/remote_0559.jpg,2,True
+Remote,Remote/remote_0523.jpg,Remote,Remote/remote_0524.jpg,2,True
+Battery,Battery/battery_1388.jpg,Battery,Battery/battery_1412.jpg,2,True
+Battery,Battery/battery_1410.jpg,Battery,Battery/battery_1411.jpg,2,True
+Battery,Battery/battery_1395.jpg,Battery,Battery/battery_1411.jpg,2,True
+Battery,Battery/battery_1388.jpg,Battery,Battery/battery_1411.jpg,2,True
+Battery,Battery/battery_1404.jpg,Battery,Battery/battery_1410.jpg,2,True
+Battery,Battery/battery_1381.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+Battery,Battery/battery_1379.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+Battery,Battery/battery_1377.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+Battery,Battery/battery_1376.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+Remote,Remote/remote_0568.jpg,Remote,Remote/remote_0569.jpg,2,True
+Cable,Cable/cable_0175.jpg,Resistor,Resistor/resistor_0001.jpg,2,False
+Remote,Remote/remote_0052.jpg,Remote,Remote/remote_0469.jpg,2,True
+Remote,Remote/remote_0052.jpg,Remote,Remote/remote_0468.jpg,2,True
+Remote,Remote/remote_0458.jpg,Remote,Remote/remote_0522.jpg,2,True
+Remote,Remote/remote_0508.jpg,Remote,Remote/remote_0509.jpg,2,True
+Remote,Remote/remote_0506.jpg,Remote,Remote/remote_0508.jpg,2,True
+Remote,Remote/remote_0506.jpg,Remote,Remote/remote_0507.jpg,2,True
+Remote,Remote/remote_0504.jpg,Remote,Remote/remote_0505.jpg,2,True
+Remote,Remote/remote_0060.jpg,Remote,Remote/remote_0504.jpg,2,True
+Remote,Remote/remote_0057.jpg,Remote,Remote/remote_0496.jpg,2,True
+Battery,Battery/battery_1409.jpg,Battery,Battery/battery_1412.jpg,2,True
+Battery,Battery/battery_1408.jpg,Battery,Battery/battery_1412.jpg,2,True
+Battery,Battery/battery_1404.jpg,Battery,Battery/battery_1412.jpg,2,True
+Remote,Remote/remote_0510.jpg,Remote,Remote/remote_0566.jpg,2,True
+Remote,Remote/remote_0056.jpg,Remote,Remote/remote_0563.jpg,2,True
+Remote,Remote/remote_0483.jpg,Remote,Remote/remote_0560.jpg,2,True
+Remote,Remote/remote_0480.jpg,Remote,Remote/remote_0559.jpg,2,True
+Remote,Remote/remote_0448.jpg,Remote,Remote/remote_0449.jpg,2,True
+Remote,Remote/remote_0034.jpg,Remote,Remote/remote_0449.jpg,2,True
+Remote,Remote/remote_0447.jpg,Remote,Remote/remote_0448.jpg,2,True
+Remote,Remote/remote_0446.jpg,Remote,Remote/remote_0447.jpg,2,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1415.jpg,2,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1415.jpg,2,True
+Battery,Battery/battery_1412.jpg,Battery,Battery/battery_1414.jpg,2,True
+Battery,Battery/battery_1409.jpg,Battery,Battery/battery_1414.jpg,2,True
+Battery,Battery/battery_1408.jpg,Battery,Battery/battery_1414.jpg,2,True
+Battery,Battery/battery_1404.jpg,Battery,Battery/battery_1414.jpg,2,True
+Battery,Battery/battery_1394.jpg,Battery,Battery/battery_1414.jpg,2,True
+Remote,Remote/remote_0487.jpg,Remote,Remote/remote_0488.jpg,2,True
+Remote,Remote/remote_0486.jpg,Remote,Remote/remote_0487.jpg,2,True
+Remote,Remote/remote_0484.jpg,Remote,Remote/remote_0486.jpg,2,True
+Remote,Remote/remote_0484.jpg,Remote,Remote/remote_0485.jpg,2,True
+Remote,Remote/remote_0479.jpg,Remote,Remote/remote_0480.jpg,2,True
+Remote,Remote/remote_0349.jpg,Remote,Remote/remote_0350.jpg,2,True
+Remote,Remote/remote_0337.jpg,Remote,Remote/remote_0338.jpg,2,True
+Remote,Remote/remote_0316.jpg,Remote,Remote/remote_0317.jpg,2,True
+Remote,Remote/remote_0309.jpg,Remote,Remote/remote_0310.jpg,2,True
+Remote,Remote/remote_0014.jpg,Remote,Remote/remote_0308.jpg,2,True
+Battery,Battery/battery_1407.jpg,Battery,Battery/battery_1415.jpg,2,True
+Battery,Battery/battery_1392.jpg,Battery,Battery/battery_1415.jpg,2,True
+Battery,Battery/battery_1386.jpg,Battery,Battery/battery_1415.jpg,2,True
+Battery,Battery/battery_1385.jpg,Battery,Battery/battery_1415.jpg,2,True
+Battery,Battery/battery_1381.jpg,Battery,Battery/battery_1415.jpg,2,True
+Remote,Remote/remote_0466.jpg,Remote,Remote/remote_0467.jpg,2,True
+Remote,Remote/remote_0105.jpg,Remote,Remote/remote_0456.jpg,2,True
+Remote,Remote/remote_0182.jpg,Remote,Remote/remote_0455.jpg,2,True
+Remote,Remote/remote_0171.jpg,Remote,Remote/remote_0453.jpg,2,True
+Remote,Remote/remote_0176.jpg,Remote,Remote/remote_0179.jpg,2,True
+Remote,Remote/remote_0032.jpg,Remote,Remote/remote_0267.jpg,2,True
+Remote,Remote/remote_0238.jpg,Remote,Remote/remote_0239.jpg,2,True
+Remote,Remote/remote_0205.jpg,Remote,Remote/remote_0207.jpg,2,True
+Remote,Remote/remote_0199.jpg,Remote,Remote/remote_0200.jpg,2,True
+Remote,Remote/remote_0042.jpg,Remote,Remote/remote_0200.jpg,2,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1417.jpg,2,True
+Battery,Battery/battery_1412.jpg,Battery,Battery/battery_1416.jpg,2,True
+Battery,Battery/battery_1404.jpg,Battery,Battery/battery_1416.jpg,2,True
+Battery,Battery/battery_1388.jpg,Battery,Battery/battery_1416.jpg,2,True
+Remote,Remote/remote_0054.jpg,Remote,Remote/remote_0446.jpg,2,True
+Remote,Remote/remote_0002.jpg,Remote,Remote/remote_0418.jpg,2,True
+Remote,Remote/remote_0395.jpg,Remote,Remote/remote_0396.jpg,2,True
+Remote,Remote/remote_0172.jpg,Remote,Remote/remote_0173.jpg,2,True
+Remote,Remote/remote_0054.jpg,Remote,Remote/remote_0055.jpg,2,True
+Battery,Battery/battery_1392.jpg,Battery,Battery/battery_1417.jpg,2,True
+Battery,Battery/battery_1386.jpg,Battery,Battery/battery_1417.jpg,2,True
+Battery,Battery/battery_1385.jpg,Battery,Battery/battery_1417.jpg,2,True
+Battery,Battery/battery_1381.jpg,Battery,Battery/battery_1417.jpg,2,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1417.jpg,2,True
+Remote,Remote/remote_0196.jpg,Remote,Remote/remote_0197.jpg,2,True
+Remote,Remote/remote_0195.jpg,Remote,Remote/remote_0197.jpg,2,True
+Remote,Remote/remote_0041.jpg,Remote,Remote/remote_0197.jpg,2,True
+Remote,Remote/remote_0195.jpg,Remote,Remote/remote_0196.jpg,2,True
+Remote,Remote/remote_0194.jpg,Remote,Remote/remote_0196.jpg,2,True
+Remote,Remote/remote_0041.jpg,Remote,Remote/remote_0195.jpg,2,True
+Remote,Remote/remote_0041.jpg,Remote,Remote/remote_0194.jpg,2,True
+PCB,PCB/pcb_1128.jpg,PCB,PCB/pcb_1143.jpg,2,True
+Mobile,Mobile/mobile_1090.jpg,PCB,PCB/pcb_1143.jpg,2,False
+Mobile,Mobile/mobile_1048.jpg,PCB,PCB/pcb_1143.jpg,2,False
+Battery,Battery/battery_1413.jpg,PCB,PCB/pcb_1143.jpg,2,False
+Battery,Battery/battery_1398.jpg,Battery,Battery/battery_1418.jpg,2,True
+Battery,Battery/battery_1394.jpg,Battery,Battery/battery_1418.jpg,2,True
+Battery,Battery/battery_1392.jpg,Battery,Battery/battery_1418.jpg,2,True
+Battery,Battery/battery_1390.jpg,Battery,Battery/battery_1418.jpg,2,True
+Battery,Battery/battery_1385.jpg,Battery,Battery/battery_1418.jpg,2,True
+Battery,Battery/battery_1407.jpg,Battery,Battery/battery_1417.jpg,2,True
+Remote,Remote/remote_0172.jpg,Remote,Remote/remote_0175.jpg,2,True
+Remote,Remote/remote_0172.jpg,Remote,Remote/remote_0174.jpg,2,True
+Battery,Battery/battery_1409.jpg,PCB,PCB/pcb_1143.jpg,2,False
+Battery,Battery/battery_1408.jpg,PCB,PCB/pcb_1143.jpg,2,False
+Battery,Battery/battery_1405.jpg,PCB,PCB/pcb_1143.jpg,2,False
+PCB,PCB/pcb_1140.jpg,PCB,PCB/pcb_1142.jpg,2,True
+PCB,PCB/pcb_1127.jpg,PCB,PCB/pcb_1142.jpg,2,True
+Battery,Battery/battery_1416.jpg,PCB,PCB/pcb_1142.jpg,2,False
+Battery,Battery/battery_1417.jpg,Battery,Battery/battery_1418.jpg,2,True
+Battery,Battery/battery_1415.jpg,Battery,Battery/battery_1418.jpg,2,True
+Battery,Battery/battery_1414.jpg,Battery,Battery/battery_1418.jpg,2,True
+Battery,Battery/battery_1412.jpg,Battery,Battery/battery_1418.jpg,2,True
+Battery,Battery/battery_1409.jpg,Battery,Battery/battery_1418.jpg,2,True
+Battery,Battery/battery_1408.jpg,Battery,Battery/battery_1418.jpg,2,True
+Remote,Remote/remote_0032.jpg,Remote,Remote/remote_0054.jpg,2,True
+Photovoltaic Panel,Photovoltaic Panel/photovoltaic_panel_0005.jpg,Photovoltaic Panel,Photovoltaic Panel/photovoltaic_panel_0141.jpg,2,True
+Photovoltaic Panel,Photovoltaic Panel/photovoltaic_panel_0023.jpg,Photovoltaic Panel,Photovoltaic Panel/photovoltaic_panel_0125.jpg,2,True
+Photovoltaic Panel,Photovoltaic Panel/photovoltaic_panel_0120.jpg,Photovoltaic Panel,Photovoltaic Panel/photovoltaic_panel_0122.jpg,2,True
+Battery,Battery/battery_1408.jpg,PCB,PCB/pcb_1141.jpg,2,False
+Battery,Battery/battery_1404.jpg,PCB,PCB/pcb_1141.jpg,2,False
+Battery,Battery/battery_1394.jpg,PCB,PCB/pcb_1141.jpg,2,False
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0100.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0101.jpg,2,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0094.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0095.jpg,2,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0012.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0089.jpg,2,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0011.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0078.jpg,2,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0010.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0075.jpg,2,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0068.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0069.jpg,2,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0008.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0069.jpg,2,True
+Battery,Battery/battery_1404.jpg,PCB,PCB/pcb_1142.jpg,2,False
+PCB,PCB/pcb_1140.jpg,PCB,PCB/pcb_1141.jpg,2,True
+PCB,PCB/pcb_1129.jpg,PCB,PCB/pcb_1141.jpg,2,True
+PCB,PCB/pcb_1127.jpg,PCB,PCB/pcb_1141.jpg,2,True
+Mobile,Mobile/mobile_1090.jpg,PCB,PCB/pcb_1141.jpg,2,False
+Battery,Battery/battery_1418.jpg,PCB,PCB/pcb_1141.jpg,2,False
+Transistor,Transistor/transistor_0112.jpg,Transistor,Transistor/transistor_0336.jpg,2,True
+Transistor,Transistor/transistor_0009.jpg,Transistor,Transistor/transistor_0336.jpg,2,True
+Transistor,Transistor/transistor_0114.jpg,Transistor,Transistor/transistor_0335.jpg,2,True
+Transistor,Transistor/transistor_0009.jpg,Transistor,Transistor/transistor_0335.jpg,2,True
+Transistor,Transistor/transistor_0098.jpg,Transistor,Transistor/transistor_0333.jpg,2,True
+Transistor,Transistor/transistor_0088.jpg,Transistor,Transistor/transistor_0331.jpg,2,True
+Battery,Battery/battery_1390.jpg,Battery,Battery/battery_1392.jpg,2,True
+Battery,Battery/battery_1386.jpg,Battery,Battery/battery_1392.jpg,2,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1392.jpg,2,True
+Transistor,Transistor/transistor_0163.jpg,Transistor,Transistor/transistor_0339.jpg,2,True
+Transistor,Transistor/transistor_0116.jpg,Transistor,Transistor/transistor_0339.jpg,2,True
+Transistor,Transistor/transistor_0093.jpg,Transistor,Transistor/transistor_0339.jpg,2,True
+Transistor,Transistor/transistor_0337.jpg,Transistor,Transistor/transistor_0338.jpg,2,True
+Transistor,Transistor/transistor_0114.jpg,Transistor,Transistor/transistor_0338.jpg,2,True
+Battery,Battery/battery_1395.jpg,PCB,PCB/pcb_1140.jpg,2,False
+Battery,Battery/battery_1388.jpg,PCB,PCB/pcb_1140.jpg,2,False
+PCB,PCB/pcb_1138.jpg,PCB,PCB/pcb_1139.jpg,2,True
+PCB,PCB/pcb_1136.jpg,PCB,PCB/pcb_1139.jpg,2,True
+Battery,Battery/battery_1416.jpg,PCB,PCB/pcb_1140.jpg,2,False
+Battery,Battery/battery_1414.jpg,PCB,PCB/pcb_1140.jpg,2,False
+Battery,Battery/battery_1412.jpg,PCB,PCB/pcb_1140.jpg,2,False
+Battery,Battery/battery_1410.jpg,PCB,PCB/pcb_1140.jpg,2,False
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0133.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0134.jpg,2,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0132.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0134.jpg,2,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0011.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0130.jpg,2,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0101.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0103.jpg,2,True
+Battery,Battery/battery_1412.jpg,PCB,PCB/pcb_1141.jpg,2,False
+Battery,Battery/battery_1409.jpg,PCB,PCB/pcb_1141.jpg,2,False
+Battery,Battery/battery_1381.jpg,PCB,PCB/pcb_1138.jpg,2,False
+Battery,Battery/battery_1379.jpg,PCB,PCB/pcb_1138.jpg,2,False
+Battery,Battery/battery_1377.jpg,PCB,PCB/pcb_1139.jpg,2,False
+PCB,PCB/pcb_1135.jpg,PCB,PCB/pcb_1138.jpg,2,True
+PCB,PCB/pcb_1134.jpg,PCB,PCB/pcb_1138.jpg,2,True
+PCB,PCB/pcb_1133.jpg,PCB,PCB/pcb_1138.jpg,2,True
+PCB,PCB/pcb_1132.jpg,PCB,PCB/pcb_1138.jpg,2,True
+PCB,PCB/pcb_1131.jpg,PCB,PCB/pcb_1138.jpg,2,True
+PCB,PCB/pcb_1130.jpg,PCB,PCB/pcb_1138.jpg,2,True
+LED,LED/led_0001.jpg,PCB,PCB/pcb_1138.jpg,2,False
+Cable,Cable/cable_0175.jpg,PCB,PCB/pcb_1138.jpg,2,False
+Battery,Battery/battery_1400.jpg,PCB,PCB/pcb_1139.jpg,2,False
+Battery,Battery/battery_1380.jpg,PCB,PCB/pcb_1139.jpg,2,False
+PCB,PCB/pcb_1135.jpg,PCB,PCB/pcb_1136.jpg,2,True
+PCB,PCB/pcb_1134.jpg,PCB,PCB/pcb_1136.jpg,2,True
+PCB,PCB/pcb_1133.jpg,PCB,PCB/pcb_1136.jpg,2,True
+PCB,PCB/pcb_1132.jpg,PCB,PCB/pcb_1136.jpg,2,True
+PCB,PCB/pcb_1131.jpg,PCB,PCB/pcb_1136.jpg,2,True
+PCB,PCB/pcb_1130.jpg,PCB,PCB/pcb_1136.jpg,2,True
+LED,LED/led_0001.jpg,PCB,PCB/pcb_1136.jpg,2,False
+Cable,Cable/cable_0175.jpg,PCB,PCB/pcb_1136.jpg,2,False
+Battery,Battery/battery_1377.jpg,PCB,PCB/pcb_1138.jpg,2,False
+Battery,Battery/battery_1376.jpg,PCB,PCB/pcb_1138.jpg,2,False
+Battery,Battery/battery_1407.jpg,PCB,PCB/pcb_1138.jpg,2,False
+Battery,Battery/battery_1387.jpg,PCB,PCB/pcb_1138.jpg,2,False
+Battery,Battery/battery_1386.jpg,PCB,PCB/pcb_1138.jpg,2,False
+Battery,Battery/battery_1384.jpg,PCB,PCB/pcb_1138.jpg,2,False
+Battery,Battery/battery_1383.jpg,PCB,PCB/pcb_1138.jpg,2,False
+Battery,Battery/battery_1382.jpg,PCB,PCB/pcb_1138.jpg,2,False
+Battery,Battery/battery_1380.jpg,Cable,Cable/cable_0175.jpg,2,False
+Battery,Battery/battery_1378.jpg,Cable,Cable/cable_0175.jpg,2,False
+Battery,Battery/battery_1377.jpg,Cable,Cable/cable_0175.jpg,2,False
+Battery,Battery/battery_1375.jpg,Cable,Cable/cable_0175.jpg,2,False
+Battery,Battery/battery_1407.jpg,PCB,PCB/pcb_1136.jpg,2,False
+Battery,Battery/battery_1387.jpg,PCB,PCB/pcb_1136.jpg,2,False
+Battery,Battery/battery_1386.jpg,PCB,PCB/pcb_1136.jpg,2,False
+Battery,Battery/battery_1384.jpg,PCB,PCB/pcb_1136.jpg,2,False
+Battery,Battery/battery_1383.jpg,PCB,PCB/pcb_1136.jpg,2,False
+Battery,Battery/battery_1382.jpg,PCB,PCB/pcb_1136.jpg,2,False
+Battery,Battery/battery_1381.jpg,PCB,PCB/pcb_1136.jpg,2,False
+Battery,Battery/battery_1379.jpg,PCB,PCB/pcb_1136.jpg,2,False
+Battery,Battery/battery_1390.jpg,PCB,PCB/pcb_1134.jpg,2,False
+Battery,Battery/battery_1380.jpg,PCB,PCB/pcb_1135.jpg,2,False
+PCB,PCB/pcb_1133.jpg,PCB,PCB/pcb_1134.jpg,2,True
+PCB,PCB/pcb_1132.jpg,PCB,PCB/pcb_1134.jpg,2,True
+PCB,PCB/pcb_1129.jpg,PCB,PCB/pcb_1134.jpg,2,True
+Battery,Battery/battery_1377.jpg,PCB,PCB/pcb_1136.jpg,2,False
+Battery,Battery/battery_1376.jpg,PCB,PCB/pcb_1136.jpg,2,False
+Battery,Battery/battery_1407.jpg,Cable,Cable/cable_0175.jpg,2,False
+Battery,Battery/battery_1400.jpg,Cable,Cable/cable_0175.jpg,2,False
+Battery,Battery/battery_1387.jpg,Cable,Cable/cable_0175.jpg,2,False
+Battery,Battery/battery_1386.jpg,Cable,Cable/cable_0175.jpg,2,False
+Battery,Battery/battery_1379.jpg,PCB,PCB/pcb_1134.jpg,2,False
+Battery,Battery/battery_1377.jpg,PCB,PCB/pcb_1134.jpg,2,False
+Battery,Battery/battery_1376.jpg,PCB,PCB/pcb_1134.jpg,2,False
+Battery,Battery/battery_1375.jpg,PCB,PCB/pcb_1134.jpg,2,False
+PCB,PCB/pcb_1130.jpg,PCB,PCB/pcb_1133.jpg,2,True
+Capacitor,Capacitor/capacitor_0197.jpg,Capacitor,Capacitor/capacitor_0198.jpg,2,True
+Capacitor,Capacitor/capacitor_0182.jpg,Capacitor,Capacitor/capacitor_0183.jpg,2,True
+Capacitor,Capacitor/capacitor_0174.jpg,Capacitor,Capacitor/capacitor_0175.jpg,2,True
+Capacitor,Capacitor/capacitor_0160.jpg,Capacitor,Capacitor/capacitor_0164.jpg,2,True
+Cable,Cable/cable_0175.jpg,PCB,PCB/pcb_1134.jpg,2,False
+Battery,Battery/battery_1417.jpg,PCB,PCB/pcb_1134.jpg,2,False
+Battery,Battery/battery_1415.jpg,PCB,PCB/pcb_1134.jpg,2,False
+Battery,Battery/battery_1394.jpg,PCB,PCB/pcb_1134.jpg,2,False
+Battery,Battery/battery_1392.jpg,PCB,PCB/pcb_1134.jpg,2,False
+Transistor,Transistor/transistor_0149.jpg,Transistor,Transistor/transistor_0346.jpg,2,True
+Transistor,Transistor/transistor_0344.jpg,Transistor,Transistor/transistor_0345.jpg,2,True
+Transistor,Transistor/transistor_0131.jpg,Transistor,Transistor/transistor_0341.jpg,2,True
+Transistor,Transistor/transistor_0129.jpg,Transistor,Transistor/transistor_0341.jpg,2,True
+Transistor,Transistor/transistor_0013.jpg,Transistor,Transistor/transistor_0341.jpg,2,True
+Transistor,Transistor/transistor_0012.jpg,Transistor,Transistor/transistor_0341.jpg,2,True
+Battery,Battery/battery_1386.jpg,Battery,Battery/battery_1390.jpg,2,True
+Battery,Battery/battery_1385.jpg,Battery,Battery/battery_1390.jpg,2,True
+Battery,Battery/battery_1381.jpg,Battery,Battery/battery_1390.jpg,2,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1390.jpg,2,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1390.jpg,2,True
+Battery,Battery/battery_1384.jpg,Battery,Battery/battery_1387.jpg,2,True
+Battery,Battery/battery_1383.jpg,Battery,Battery/battery_1387.jpg,2,True
+Battery,Battery/battery_1382.jpg,Battery,Battery/battery_1387.jpg,2,True
+Battery,Battery/battery_1381.jpg,Battery,Battery/battery_1387.jpg,2,True
+Battery,Battery/battery_1380.jpg,Battery,Battery/battery_1387.jpg,2,True
+Battery,Battery/battery_1390.jpg,PCB,PCB/pcb_1133.jpg,2,False
+Capacitor,Capacitor/capacitor_0450.jpg,Capacitor,Capacitor/capacitor_0451.jpg,2,True
+Capacitor,Capacitor/capacitor_0331.jpg,Capacitor,Capacitor/capacitor_0332.jpg,2,True
+Capacitor,Capacitor/capacitor_0051.jpg,Capacitor,Capacitor/capacitor_0225.jpg,2,True
+Capacitor,Capacitor/capacitor_0164.jpg,Capacitor,Capacitor/capacitor_0222.jpg,2,True
+Capacitor,Capacitor/capacitor_0215.jpg,Capacitor,Capacitor/capacitor_0220.jpg,2,True
+Capacitor,Capacitor/capacitor_0203.jpg,Capacitor,Capacitor/capacitor_0204.jpg,2,True
+Capacitor,Capacitor/capacitor_0200.jpg,Capacitor,Capacitor/capacitor_0201.jpg,2,True
+Capacitor,Capacitor/capacitor_0196.jpg,Capacitor,Capacitor/capacitor_0201.jpg,2,True
+Battery,Battery/battery_1385.jpg,PCB,PCB/pcb_1134.jpg,2,False
+Battery,Battery/battery_1384.jpg,PCB,PCB/pcb_1134.jpg,2,False
+Battery,Battery/battery_1383.jpg,PCB,PCB/pcb_1134.jpg,2,False
+Battery,Battery/battery_1382.jpg,PCB,PCB/pcb_1134.jpg,2,False
+Battery,Battery/battery_1381.jpg,PCB,PCB/pcb_1134.jpg,2,False
+Battery,Battery/battery_1380.jpg,PCB,PCB/pcb_1134.jpg,2,False
+Battery,Battery/battery_1387.jpg,PCB,PCB/pcb_1133.jpg,2,False
+Battery,Battery/battery_1386.jpg,PCB,PCB/pcb_1133.jpg,2,False
+Battery,Battery/battery_1380.jpg,PCB,PCB/pcb_1133.jpg,2,False
+Battery,Battery/battery_1375.jpg,PCB,PCB/pcb_1133.jpg,2,False
+PCB,PCB/pcb_1130.jpg,PCB,PCB/pcb_1132.jpg,2,True
+Capacitor,Capacitor/capacitor_0393.jpg,Capacitor,Capacitor/capacitor_1230.jpg,2,True
+Capacitor,Capacitor/capacitor_0340.jpg,Capacitor,Capacitor/capacitor_1210.jpg,2,True
+Capacitor,Capacitor/capacitor_0162.jpg,Capacitor,Capacitor/capacitor_1177.jpg,2,True
+Capacitor,Capacitor/capacitor_0156.jpg,Capacitor,Capacitor/capacitor_1176.jpg,2,True
+Capacitor,Capacitor/capacitor_1047.jpg,Capacitor,Capacitor/capacitor_1048.jpg,2,True
+Capacitor,Capacitor/capacitor_0957.jpg,Capacitor,Capacitor/capacitor_0958.jpg,2,True
+LED,LED/led_0001.jpg,PCB,PCB/pcb_1133.jpg,2,False
+Battery,Battery/battery_1417.jpg,PCB,PCB/pcb_1133.jpg,2,False
+Battery,Battery/battery_1415.jpg,PCB,PCB/pcb_1133.jpg,2,False
+Battery,Battery/battery_1407.jpg,PCB,PCB/pcb_1133.jpg,2,False
+Battery,Battery/battery_1380.jpg,PCB,PCB/pcb_1132.jpg,2,False
+Battery,Battery/battery_1375.jpg,PCB,PCB/pcb_1132.jpg,2,False
+LED,LED/led_0001.jpg,PCB,PCB/pcb_1131.jpg,2,False
+Cable,Cable/cable_0175.jpg,PCB,PCB/pcb_1131.jpg,2,False
+Capacitor,Capacitor/capacitor_1159.jpg,Capacitor,Capacitor/capacitor_1310.jpg,2,True
+Capacitor,Capacitor/capacitor_1158.jpg,Capacitor,Capacitor/capacitor_1310.jpg,2,True
+Capacitor,Capacitor/capacitor_0493.jpg,Capacitor,Capacitor/capacitor_1262.jpg,2,True
+LED,LED/led_0001.jpg,PCB,PCB/pcb_1132.jpg,2,False
+Battery,Battery/battery_1417.jpg,PCB,PCB/pcb_1132.jpg,2,False
+Battery,Battery/battery_1415.jpg,PCB,PCB/pcb_1132.jpg,2,False
+Battery,Battery/battery_1407.jpg,PCB,PCB/pcb_1132.jpg,2,False
+Battery,Battery/battery_1390.jpg,PCB,PCB/pcb_1132.jpg,2,False
+Battery,Battery/battery_1387.jpg,PCB,PCB/pcb_1132.jpg,2,False
+Battery,Battery/battery_1387.jpg,PCB,PCB/pcb_1131.jpg,2,False
+Battery,Battery/battery_1384.jpg,PCB,PCB/pcb_1131.jpg,2,False
+Battery,Battery/battery_1383.jpg,PCB,PCB/pcb_1131.jpg,2,False
+Battery,Battery/battery_1382.jpg,PCB,PCB/pcb_1131.jpg,2,False
+Battery,Battery/battery_1380.jpg,PCB,PCB/pcb_1131.jpg,2,False
+Battery,Battery/battery_1379.jpg,PCB,PCB/pcb_1131.jpg,2,False
+Battery,Battery/battery_1376.jpg,PCB,PCB/pcb_1131.jpg,2,False
+PCB,PCB/pcb_1129.jpg,PCB,PCB/pcb_1130.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0027.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0301.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0027.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0300.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0101.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0282.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0026.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0270.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0192.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0233.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0160.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0165.jpg,2,True
+Battery,Battery/battery_1386.jpg,PCB,PCB/pcb_1132.jpg,2,False
+Battery,Battery/battery_1375.jpg,PCB,PCB/pcb_1130.jpg,2,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0029.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0310.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0308.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0309.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0029.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0309.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0307.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0308.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0306.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0307.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0301.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0306.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0304.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0305.jpg,2,True
+Cable,Cable/cable_0175.jpg,PCB,PCB/pcb_1130.jpg,2,False
+Battery,Battery/battery_1417.jpg,PCB,PCB/pcb_1130.jpg,2,False
+Battery,Battery/battery_1415.jpg,PCB,PCB/pcb_1130.jpg,2,False
+Battery,Battery/battery_1394.jpg,PCB,PCB/pcb_1130.jpg,2,False
+Battery,Battery/battery_1392.jpg,PCB,PCB/pcb_1130.jpg,2,False
+Battery,Battery/battery_1390.jpg,PCB,PCB/pcb_1130.jpg,2,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0312.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0313.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0031.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0313.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0030.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0312.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0308.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0311.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0030.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0311.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0029.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0311.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0309.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0310.jpg,2,True
+Battery,Battery/battery_1385.jpg,PCB,PCB/pcb_1130.jpg,2,False
+Battery,Battery/battery_1384.jpg,PCB,PCB/pcb_1130.jpg,2,False
+Battery,Battery/battery_1383.jpg,PCB,PCB/pcb_1130.jpg,2,False
+Battery,Battery/battery_1382.jpg,PCB,PCB/pcb_1130.jpg,2,False
+Battery,Battery/battery_1381.jpg,PCB,PCB/pcb_1130.jpg,2,False
+Battery,Battery/battery_1380.jpg,PCB,PCB/pcb_1130.jpg,2,False
+Battery,Battery/battery_1379.jpg,PCB,PCB/pcb_1130.jpg,2,False
+Battery,Battery/battery_1377.jpg,PCB,PCB/pcb_1130.jpg,2,False
+Battery,Battery/battery_1376.jpg,PCB,PCB/pcb_1130.jpg,2,False
+PCB,PCB/pcb_1123.jpg,PCB,PCB/pcb_1124.jpg,2,True
+PCB,PCB/pcb_1122.jpg,PCB,PCB/pcb_1124.jpg,2,True
+Battery,Battery/battery_1409.jpg,PCB,PCB/pcb_1128.jpg,2,False
+Battery,Battery/battery_1408.jpg,PCB,PCB/pcb_1128.jpg,2,False
+Battery,Battery/battery_1405.jpg,PCB,PCB/pcb_1128.jpg,2,False
+Battery,Battery/battery_1385.jpg,PCB,PCB/pcb_1129.jpg,2,False
+Mobile,Mobile/mobile_1090.jpg,PCB,PCB/pcb_1128.jpg,2,False
+Battery,Battery/battery_1418.jpg,PCB,PCB/pcb_1128.jpg,2,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0313.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0314.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0031.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0314.jpg,2,True
+Battery,Battery/battery_1418.jpg,PCB,PCB/pcb_1129.jpg,2,False
+Battery,Battery/battery_1414.jpg,PCB,PCB/pcb_1129.jpg,2,False
+Battery,Battery/battery_1407.jpg,PCB,PCB/pcb_1129.jpg,2,False
+Battery,Battery/battery_1392.jpg,PCB,PCB/pcb_1129.jpg,2,False
+Battery,Battery/battery_1386.jpg,PCB,PCB/pcb_1129.jpg,2,False
+Battery,Battery/battery_1368.jpg,PCB,PCB/pcb_1123.jpg,2,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0008.jpg,PCB,PCB/pcb_1122.jpg,2,False
+Capacitor,Capacitor/capacitor_0002.jpg,PCB,PCB/pcb_1122.jpg,2,False
+Battery,Battery/battery_1370.jpg,PCB,PCB/pcb_1122.jpg,2,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0310.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0318.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0029.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0318.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0316.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0317.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0310.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0317.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0315.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0316.jpg,2,True
+Battery,Battery/battery_1416.jpg,PCB,PCB/pcb_1127.jpg,2,False
+Battery,Battery/battery_1414.jpg,PCB,PCB/pcb_1127.jpg,2,False
+Battery,Battery/battery_1412.jpg,PCB,PCB/pcb_1127.jpg,2,False
+Battery,Battery/battery_1410.jpg,PCB,PCB/pcb_1127.jpg,2,False
+Battery,Battery/battery_1395.jpg,PCB,PCB/pcb_1127.jpg,2,False
+Battery,Battery/battery_1388.jpg,PCB,PCB/pcb_1127.jpg,2,False
+Battery,Battery/battery_1418.jpg,Mobile,Mobile/mobile_1090.jpg,2,False
+Mobile,Mobile/mobile_1101.jpg,Mobile,Mobile/mobile_1112.jpg,2,True
+Battery,Battery/battery_1369.jpg,PCB,PCB/pcb_1122.jpg,2,False
+Battery,Battery/battery_1368.jpg,PCB,PCB/pcb_1122.jpg,2,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0034.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0340.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0034.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0339.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0033.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0335.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0333.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0334.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0330.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0332.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0318.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0319.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0317.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0318.jpg,2,True
+Capacitor,Capacitor/capacitor_0002.jpg,PCB,PCB/pcb_1123.jpg,2,False
+Battery,Battery/battery_1370.jpg,PCB,PCB/pcb_1123.jpg,2,False
+Battery,Battery/battery_1375.jpg,Mobile,Mobile/mobile_1081.jpg,2,False
+Battery,Battery/battery_1388.jpg,Mobile,Mobile/mobile_1090.jpg,2,False
+LED,LED/led_0001.jpg,Mobile,Mobile/mobile_1089.jpg,2,False
+Battery,Battery/battery_1387.jpg,Mobile,Mobile/mobile_1089.jpg,2,False
+Battery,Battery/battery_1414.jpg,Mobile,Mobile/mobile_1090.jpg,2,False
+Battery,Battery/battery_1412.jpg,Mobile,Mobile/mobile_1090.jpg,2,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0627.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0628.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0557.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0558.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0075.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0555.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0339.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0340.jpg,2,True
+Mobile,Mobile/mobile_1055.jpg,Mobile,Mobile/mobile_1100.jpg,2,True
+Mobile,Mobile/mobile_1053.jpg,Mobile,Mobile/mobile_1100.jpg,2,True
+Mobile,Mobile/mobile_1084.jpg,Mobile,Mobile/mobile_1092.jpg,2,True
+Mobile,Mobile/mobile_1048.jpg,Mobile,Mobile/mobile_1090.jpg,2,True
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1387.jpg,2,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1387.jpg,2,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1387.jpg,2,True
+Battery,Battery/battery_1385.jpg,Battery,Battery/battery_1386.jpg,2,True
+Battery,Battery/battery_1384.jpg,Battery,Battery/battery_1386.jpg,2,True
+Battery,Battery/battery_1383.jpg,Battery,Battery/battery_1386.jpg,2,True
+Battery,Battery/battery_1382.jpg,Battery,Battery/battery_1386.jpg,2,True
+Battery,Battery/battery_1381.jpg,Battery,Battery/battery_1386.jpg,2,True
+Battery,Battery/battery_1380.jpg,Battery,Battery/battery_1386.jpg,2,True
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1386.jpg,2,True
+Transistor,Transistor/transistor_0165.jpg,Transistor,Transistor/transistor_0350.jpg,2,True
+Transistor,Transistor/transistor_0159.jpg,Transistor,Transistor/transistor_0349.jpg,2,True
+Transistor,Transistor/transistor_0016.jpg,Transistor,Transistor/transistor_0349.jpg,2,True
+Transistor,Transistor/transistor_0159.jpg,Transistor,Transistor/transistor_0347.jpg,2,True
+Transistor,Transistor/transistor_0154.jpg,Transistor,Transistor/transistor_0347.jpg,2,True
+Battery,Battery/battery_1376.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+Light Bulb,Light Bulb/light_bulb_0138.jpg,Light Bulb,Light Bulb/light_bulb_0199.jpg,2,True
+Battery,Battery/battery_1409.jpg,Mobile,Mobile/mobile_1048.jpg,2,False
+Battery,Battery/battery_1408.jpg,Mobile,Mobile/mobile_1048.jpg,2,False
+Mobile,Mobile/mobile_1060.jpg,Mobile,Mobile/mobile_1062.jpg,2,True
+Mobile,Mobile/mobile_1049.jpg,Mobile,Mobile/mobile_1050.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0164.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0873.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0214.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0871.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0745.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0746.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0694.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0695.jpg,2,True
+Mobile,Mobile/mobile_1060.jpg,Mobile,Mobile/mobile_1063.jpg,2,True
+Battery,Battery/battery_1375.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+Transistor,Transistor/transistor_0188.jpg,Transistor,Transistor/transistor_0357.jpg,2,True
+Transistor,Transistor/transistor_0184.jpg,Transistor,Transistor/transistor_0356.jpg,2,True
+Transistor,Transistor/transistor_0181.jpg,Transistor,Transistor/transistor_0353.jpg,2,True
+Transistor,Transistor/transistor_0181.jpg,Transistor,Transistor/transistor_0352.jpg,2,True
+Transistor,Transistor/transistor_0180.jpg,Transistor,Transistor/transistor_0352.jpg,2,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1386.jpg,2,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1386.jpg,2,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1386.jpg,2,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1385.jpg,2,True
+Battery,Battery/battery_1380.jpg,Battery,Battery/battery_1384.jpg,2,True
+Battery,Battery/battery_1378.jpg,Battery,Battery/battery_1384.jpg,2,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1384.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0332.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0892.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0331.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0892.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0303.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0890.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0888.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0889.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0300.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0889.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0305.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0888.jpg,2,True
+Mobile,Mobile/mobile_0253.jpg,Mobile,Mobile/mobile_0315.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0025.jpg,Light Bulb,Light Bulb/light_bulb_0133.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0126.jpg,Light Bulb,Light Bulb/light_bulb_0127.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0120.jpg,Light Bulb,Light Bulb/light_bulb_0121.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0123.jpg,Light Bulb,Light Bulb/light_bulb_0198.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0116.jpg,Light Bulb,Light Bulb/light_bulb_0197.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0015.jpg,Light Bulb,Light Bulb/light_bulb_0193.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0038.jpg,Light Bulb,Light Bulb/light_bulb_0182.jpg,2,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0069.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0169.jpg,2,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0068.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0168.jpg,2,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0067.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0168.jpg,2,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0066.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0167.jpg,2,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0010.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0078.jpg,2,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0062.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0063.jpg,2,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0051.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0052.jpg,2,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0033.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0034.jpg,2,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0336.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0893.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0009.jpg,Light Bulb,Light Bulb/light_bulb_0036.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0024.jpg,Light Bulb,Light Bulb/light_bulb_0121.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0104.jpg,Light Bulb,Light Bulb/light_bulb_0105.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0097.jpg,Light Bulb,Light Bulb/light_bulb_0098.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0088.jpg,Light Bulb,Light Bulb/light_bulb_0091.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0016.jpg,Light Bulb,Light Bulb/light_bulb_0091.jpg,2,True
+Diode,Diode/diode_0095.jpg,Diode,Diode/diode_0096.jpg,2,True
+Diode,Diode/diode_0083.jpg,Diode,Diode/diode_0084.jpg,2,True
+Diode,Diode/diode_0081.jpg,Diode,Diode/diode_0084.jpg,2,True
+Diode,Diode/diode_0081.jpg,Diode,Diode/diode_0083.jpg,2,True
+Diode,Diode/diode_0059.jpg,Diode,Diode/diode_0060.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0165.jpg,Light Bulb,Light Bulb/light_bulb_0166.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0156.jpg,Light Bulb,Light Bulb/light_bulb_0157.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0028.jpg,Light Bulb,Light Bulb/light_bulb_0139.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0136.jpg,Light Bulb,Light Bulb/light_bulb_0137.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0026.jpg,Light Bulb,Light Bulb/light_bulb_0135.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0011.jpg,Light Bulb,Light Bulb/light_bulb_0012.jpg,2,True
+LED,LED/led_0590.jpg,LED,LED/led_0990.jpg,2,True
+LED,LED/led_0578.jpg,LED,LED/led_0987.jpg,2,True
+Flashdrive,Flashdrive/flashdrive_0078.jpg,Flashdrive,Flashdrive/flashdrive_0079.jpg,2,True
+Flashdrive,Flashdrive/flashdrive_0075.jpg,Flashdrive,Flashdrive/flashdrive_0076.jpg,2,True
+Flashdrive,Flashdrive/flashdrive_0068.jpg,Flashdrive,Flashdrive/flashdrive_0069.jpg,2,True
+Diode,Diode/diode_0299.jpg,Diode,Diode/diode_0403.jpg,2,True
+Diode,Diode/diode_0254.jpg,Diode,Diode/diode_0389.jpg,2,True
+Diode,Diode/diode_0079.jpg,Diode,Diode/diode_0352.jpg,2,True
+Diode,Diode/diode_0213.jpg,Diode,Diode/diode_0214.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0087.jpg,Light Bulb,Light Bulb/light_bulb_0090.jpg,2,True
+Light Bulb,Light Bulb/light_bulb_0016.jpg,Light Bulb,Light Bulb/light_bulb_0088.jpg,2,True
+LED,LED/led_0566.jpg,LED,LED/led_0575.jpg,2,True
+LED,LED/led_0568.jpg,LED,LED/led_0570.jpg,2,True
+LED,LED/led_0057.jpg,LED,LED/led_0567.jpg,2,True
+Headphone,Headphone/headphone_0177.jpg,Headphone,Headphone/headphone_0179.jpg,2,True
+Headphone,Headphone/headphone_0011.jpg,Headphone,Headphone/headphone_0175.jpg,2,True
+Headphone,Headphone/headphone_0109.jpg,Headphone,Headphone/headphone_0110.jpg,2,True
+Headphone,Headphone/headphone_0101.jpg,Headphone,Headphone/headphone_0102.jpg,2,True
+Headphone,Headphone/headphone_0099.jpg,Headphone,Headphone/headphone_0100.jpg,2,True
+LED,LED/led_0576.jpg,LED,LED/led_0987.jpg,2,True
+LED,LED/led_0573.jpg,LED,LED/led_0986.jpg,2,True
+LED,LED/led_0572.jpg,LED,LED/led_0986.jpg,2,True
+LED,LED/led_0570.jpg,LED,LED/led_0985.jpg,2,True
+LED,LED/led_0568.jpg,LED,LED/led_0985.jpg,2,True
+LED,LED/led_0057.jpg,LED,LED/led_0985.jpg,2,True
+LED,LED/led_0105.jpg,LED,LED/led_0865.jpg,2,True
+LED,LED/led_0654.jpg,LED,LED/led_0656.jpg,2,True
+LED,LED/led_0056.jpg,LED,LED/led_0563.jpg,2,True
+LED,LED/led_0561.jpg,LED,LED/led_0562.jpg,2,True
+LED,LED/led_0056.jpg,LED,LED/led_0562.jpg,2,True
+LED,LED/led_0557.jpg,LED,LED/led_0558.jpg,2,True
+LED,LED/led_0426.jpg,LED,LED/led_0427.jpg,2,True
+LED,LED/led_0035.jpg,LED,LED/led_0379.jpg,2,True
+LED,LED/led_0028.jpg,LED,LED/led_0316.jpg,2,True
+Headphone,Headphone/headphone_0012.jpg,Headphone,Headphone/headphone_0185.jpg,2,True
+Headphone,Headphone/headphone_0183.jpg,Headphone,Headphone/headphone_0184.jpg,2,True
+Headphone,Headphone/headphone_0181.jpg,Headphone,Headphone/headphone_0182.jpg,2,True
+Headphone,Headphone/headphone_0012.jpg,Headphone,Headphone/headphone_0181.jpg,2,True
+Headphone,Headphone/headphone_0179.jpg,Headphone,Headphone/headphone_0180.jpg,2,True
+Headphone,Headphone/headphone_0012.jpg,Headphone,Headphone/headphone_0180.jpg,2,True
+LED,LED/led_0606.jpg,LED,LED/led_0607.jpg,2,True
+LED,LED/led_0579.jpg,LED,LED/led_0580.jpg,2,True
+LED,LED/led_0578.jpg,LED,LED/led_0580.jpg,2,True
+IC,IC/ic_0083.jpg,IC,IC/ic_0108.jpg,2,True
+Headphone,Headphone/headphone_0185.jpg,Headphone,Headphone/headphone_0189.jpg,2,True
+Headphone,Headphone/headphone_0184.jpg,Headphone,Headphone/headphone_0189.jpg,2,True
+Headphone,Headphone/headphone_0183.jpg,Headphone,Headphone/headphone_0189.jpg,2,True
+Headphone,Headphone/headphone_0182.jpg,Headphone,Headphone/headphone_0189.jpg,2,True
+Headphone,Headphone/headphone_0181.jpg,Headphone,Headphone/headphone_0189.jpg,2,True
+Headphone,Headphone/headphone_0187.jpg,Headphone,Headphone/headphone_0188.jpg,2,True
+Headphone,Headphone/headphone_0186.jpg,Headphone,Headphone/headphone_0187.jpg,2,True
+LED,LED/led_0130.jpg,LED,LED/led_0131.jpg,2,True
+LED,LED/led_0002.jpg,LED,LED/led_0060.jpg,2,True
+Cable,Cable/cable_0175.jpg,LED,LED/led_0001.jpg,2,False
+Battery,Battery/battery_1401.jpg,LED,LED/led_0001.jpg,2,False
+IC,IC/ic_0072.jpg,IC,IC/ic_0105.jpg,2,True
+Headphone,Headphone/headphone_0015.jpg,Headphone,Headphone/headphone_0209.jpg,2,True
+Headphone,Headphone/headphone_0203.jpg,Headphone,Headphone/headphone_0204.jpg,2,True
+Headphone,Headphone/headphone_0198.jpg,Headphone,Headphone/headphone_0199.jpg,2,True
+Headphone,Headphone/headphone_0014.jpg,Headphone,Headphone/headphone_0199.jpg,2,True
+Headphone,Headphone/headphone_0195.jpg,Headphone,Headphone/headphone_0196.jpg,2,True
+Headphone,Headphone/headphone_0191.jpg,Headphone,Headphone/headphone_0192.jpg,2,True
+Headphone,Headphone/headphone_0190.jpg,Headphone,Headphone/headphone_0191.jpg,2,True
+Battery,Battery/battery_1384.jpg,LED,LED/led_0001.jpg,2,False
+Battery,Battery/battery_1383.jpg,LED,LED/led_0001.jpg,2,False
+Battery,Battery/battery_1382.jpg,LED,LED/led_0001.jpg,2,False
+Battery,Battery/battery_1381.jpg,LED,LED/led_0001.jpg,2,False
+Battery,Battery/battery_1380.jpg,LED,LED/led_0001.jpg,2,False
+Battery,Battery/battery_1379.jpg,LED,LED/led_0001.jpg,2,False
+Battery,Battery/battery_1376.jpg,LED,LED/led_0001.jpg,2,False
+Battery,Battery/battery_1375.jpg,LED,LED/led_0001.jpg,2,False
+Capacitor,Capacitor/capacitor_1310.jpg,IC,IC/ic_0099.jpg,2,False
+Capacitor,Capacitor/capacitor_1160.jpg,IC,IC/ic_0099.jpg,2,False
+Capacitor,Capacitor/capacitor_1159.jpg,IC,IC/ic_0099.jpg,2,False
+Capacitor,Capacitor/capacitor_1310.jpg,IC,IC/ic_0098.jpg,2,False
+Capacitor,Capacitor/capacitor_1159.jpg,IC,IC/ic_0098.jpg,2,False
+IC,IC/ic_0072.jpg,IC,IC/ic_0083.jpg,2,True
+Headphone,Headphone/headphone_0115.jpg,Headphone,Headphone/headphone_0806.jpg,2,True
+Headphone,Headphone/headphone_0414.jpg,Headphone,Headphone/headphone_0415.jpg,2,True
+Headphone,Headphone/headphone_0356.jpg,Headphone,Headphone/headphone_0357.jpg,2,True
+Headphone,Headphone/headphone_0213.jpg,Headphone,Headphone/headphone_0214.jpg,2,True
+Headphone,Headphone/headphone_0212.jpg,Headphone,Headphone/headphone_0213.jpg,2,True
+Headphone,Headphone/headphone_0017.jpg,Headphone,Headphone/headphone_0212.jpg,2,True
+Headphone,Headphone/headphone_0210.jpg,Headphone,Headphone/headphone_0211.jpg,2,True
+IC,IC/ic_0007.jpg,IC,IC/ic_0107.jpg,2,True
+IC,IC/ic_0072.jpg,IC,IC/ic_0106.jpg,2,True
+IC,IC/ic_0082.jpg,IC,IC/ic_0105.jpg,2,True
+Headphone,Headphone/headphone_0199.jpg,Headphone,Headphone/headphone_0937.jpg,2,True
+IC,IC/ic_0072.jpg,IC,IC/ic_0082.jpg,2,True
+IC,IC/ic_0060.jpg,IC,IC/ic_0065.jpg,2,True
+IC,IC/ic_0050.jpg,IC,IC/ic_0051.jpg,2,True
+IC,IC/ic_0006.jpg,IC,IC/ic_0051.jpg,2,True
+IC,IC/ic_0006.jpg,IC,IC/ic_0050.jpg,2,True
+IC,IC/ic_0039.jpg,IC,IC/ic_0040.jpg,2,True
+Headphone,Headphone/headphone_0819.jpg,Headphone,Headphone/headphone_0820.jpg,2,True
+Headphone,Headphone/headphone_0817.jpg,Headphone,Headphone/headphone_0818.jpg,2,True
+Headphone,Headphone/headphone_0815.jpg,Headphone,Headphone/headphone_0816.jpg,2,True
+Headphone,Headphone/headphone_0814.jpg,Headphone,Headphone/headphone_0815.jpg,2,True
+Headphone,Headphone/headphone_0096.jpg,Headphone,Headphone/headphone_0813.jpg,2,True
+Headphone,Headphone/headphone_0811.jpg,Headphone,Headphone/headphone_0812.jpg,2,True
+Headphone,Headphone/headphone_0810.jpg,Headphone,Headphone/headphone_0811.jpg,2,True
+IC,IC/ic_0006.jpg,IC,IC/ic_0105.jpg,2,True
+IC,IC/ic_0098.jpg,IC,IC/ic_0099.jpg,2,True
+Headphone,Headphone/headphone_0184.jpg,Headphone,Headphone/headphone_0933.jpg,2,True
+Headphone,Headphone/headphone_0098.jpg,Headphone,Headphone/headphone_0834.jpg,2,True
+Headphone,Headphone/headphone_0830.jpg,Headphone,Headphone/headphone_0831.jpg,2,True
+Headphone,Headphone/headphone_0829.jpg,Headphone,Headphone/headphone_0831.jpg,2,True
+Headphone,Headphone/headphone_0828.jpg,Headphone,Headphone/headphone_0829.jpg,2,True
+Headphone,Headphone/headphone_0827.jpg,Headphone,Headphone/headphone_0828.jpg,2,True
+Headphone,Headphone/headphone_0825.jpg,Headphone,Headphone/headphone_0826.jpg,2,True
+Headphone,Headphone/headphone_0097.jpg,Headphone,Headphone/headphone_0823.jpg,2,True
+Headphone,Headphone/headphone_0813.jpg,Headphone,Headphone/headphone_0822.jpg,2,True
+Headphone,Headphone/headphone_0096.jpg,Headphone,Headphone/headphone_0822.jpg,2,True
+Headphone,Headphone/headphone_0820.jpg,Headphone,Headphone/headphone_0821.jpg,2,True
+Headphone,Headphone/headphone_0207.jpg,Headphone,Headphone/headphone_0941.jpg,2,True
+Headphone,Headphone/headphone_0201.jpg,Headphone,Headphone/headphone_0939.jpg,2,True
+Headphone,Headphone/headphone_0201.jpg,Headphone,Headphone/headphone_0938.jpg,2,True
+Headphone,Headphone/headphone_0200.jpg,Headphone,Headphone/headphone_0938.jpg,2,True
+Headphone,Headphone/headphone_0200.jpg,Headphone,Headphone/headphone_0937.jpg,2,True
+Headphone,Headphone/headphone_0178.jpg,Headphone,Headphone/headphone_0932.jpg,2,True
+Headphone,Headphone/headphone_0179.jpg,Headphone,Headphone/headphone_0931.jpg,2,True
+Headphone,Headphone/headphone_0177.jpg,Headphone,Headphone/headphone_0931.jpg,2,True
+Headphone,Headphone/headphone_0100.jpg,Headphone,Headphone/headphone_0840.jpg,2,True
+Headphone,Headphone/headphone_0100.jpg,Headphone,Headphone/headphone_0839.jpg,2,True
+Headphone,Headphone/headphone_0832.jpg,Headphone,Headphone/headphone_0838.jpg,2,True
+Headphone,Headphone/headphone_0836.jpg,Headphone,Headphone/headphone_0837.jpg,2,True
+Headphone,Headphone/headphone_0834.jpg,Headphone,Headphone/headphone_0835.jpg,2,True
+Headphone,Headphone/headphone_0099.jpg,Headphone,Headphone/headphone_0835.jpg,2,True
+Headphone,Headphone/headphone_0098.jpg,Headphone,Headphone/headphone_0835.jpg,2,True
+Headphone,Headphone/headphone_0193.jpg,Headphone,Headphone/headphone_0935.jpg,2,True
+Headphone,Headphone/headphone_0188.jpg,Headphone,Headphone/headphone_0934.jpg,2,True
+Headphone,Headphone/headphone_0187.jpg,Headphone,Headphone/headphone_0934.jpg,2,True
+Headphone,Headphone/headphone_0185.jpg,Headphone,Headphone/headphone_0934.jpg,2,True
+Headphone,Headphone/headphone_0189.jpg,Headphone,Headphone/headphone_0933.jpg,2,True
+Headphone,Headphone/headphone_0185.jpg,Headphone,Headphone/headphone_0933.jpg,2,True
+Headphone,Headphone/headphone_0164.jpg,Headphone,Headphone/headphone_0927.jpg,2,True
+Headphone,Headphone/headphone_0163.jpg,Headphone,Headphone/headphone_0927.jpg,2,True
+Headphone,Headphone/headphone_0009.jpg,Headphone,Headphone/headphone_0927.jpg,2,True
+Headphone,Headphone/headphone_0114.jpg,Headphone,Headphone/headphone_0919.jpg,2,True
+Headphone,Headphone/headphone_0911.jpg,Headphone,Headphone/headphone_0912.jpg,2,True
+Headphone,Headphone/headphone_0910.jpg,Headphone,Headphone/headphone_0912.jpg,2,True
+Headphone,Headphone/headphone_0910.jpg,Headphone,Headphone/headphone_0911.jpg,2,True
+Headphone,Headphone/headphone_0907.jpg,Headphone,Headphone/headphone_0908.jpg,2,True
+Headphone,Headphone/headphone_0843.jpg,Headphone,Headphone/headphone_0844.jpg,2,True
+Headphone,Headphone/headphone_0842.jpg,Headphone,Headphone/headphone_0843.jpg,2,True
+Headphone,Headphone/headphone_0841.jpg,Headphone,Headphone/headphone_0843.jpg,2,True
+Headphone,Headphone/headphone_0841.jpg,Headphone,Headphone/headphone_0842.jpg,2,True
+Headphone,Headphone/headphone_0836.jpg,Headphone,Headphone/headphone_0841.jpg,2,True
+Headphone,Headphone/headphone_0013.jpg,Headphone,Headphone/headphone_0933.jpg,2,True
+Headphone,Headphone/headphone_0931.jpg,Headphone,Headphone/headphone_0932.jpg,2,True
+Headphone,Headphone/headphone_0179.jpg,Headphone,Headphone/headphone_0932.jpg,2,True
+Headphone,Headphone/headphone_0884.jpg,Headphone,Headphone/headphone_0885.jpg,2,True
+Headphone,Headphone/headphone_0881.jpg,Headphone,Headphone/headphone_0882.jpg,2,True
+Headphone,Headphone/headphone_0111.jpg,Headphone,Headphone/headphone_0881.jpg,2,True
+Headphone,Headphone/headphone_0877.jpg,Headphone,Headphone/headphone_0878.jpg,2,True
+Headphone,Headphone/headphone_0110.jpg,Headphone,Headphone/headphone_0877.jpg,2,True
+Headphone,Headphone/headphone_0102.jpg,Headphone,Headphone/headphone_0854.jpg,2,True
+Headphone,Headphone/headphone_0102.jpg,Headphone,Headphone/headphone_0853.jpg,2,True
+Headphone,Headphone/headphone_0101.jpg,Headphone,Headphone/headphone_0853.jpg,2,True
+Headphone,Headphone/headphone_0103.jpg,Headphone,Headphone/headphone_0852.jpg,2,True
+Headphone,Headphone/headphone_0848.jpg,Headphone,Headphone/headphone_0849.jpg,2,True
+Headphone,Headphone/headphone_0906.jpg,Headphone,Headphone/headphone_0907.jpg,2,True
+Headphone,Headphone/headphone_0905.jpg,Headphone,Headphone/headphone_0906.jpg,2,True
+Headphone,Headphone/headphone_0113.jpg,Headphone,Headphone/headphone_0904.jpg,2,True
+Headphone,Headphone/headphone_0895.jpg,Headphone,Headphone/headphone_0896.jpg,2,True
+Headphone,Headphone/headphone_0894.jpg,Headphone,Headphone/headphone_0895.jpg,2,True
+Battery,Battery/battery_1242.jpg,Headphone,Headphone/headphone_0929.jpg,2,False
+Headphone,Headphone/headphone_0866.jpg,Headphone,Headphone/headphone_0867.jpg,2,True
+Headphone,Headphone/headphone_0859.jpg,Headphone,Headphone/headphone_0863.jpg,2,True
+Headphone,Headphone/headphone_0852.jpg,Headphone,Headphone/headphone_0861.jpg,2,True
+Headphone,Headphone/headphone_0103.jpg,Headphone,Headphone/headphone_0861.jpg,2,True
+Headphone,Headphone/headphone_0859.jpg,Headphone,Headphone/headphone_0860.jpg,2,True
+Headphone,Headphone/headphone_0857.jpg,Headphone,Headphone/headphone_0858.jpg,2,True
+Headphone,Headphone/headphone_0853.jpg,Headphone,Headphone/headphone_0854.jpg,2,True
+Headphone,Headphone/headphone_0108.jpg,Headphone,Headphone/headphone_0876.jpg,2,True
+Headphone,Headphone/headphone_0107.jpg,Headphone,Headphone/headphone_0875.jpg,2,True
+Headphone,Headphone/headphone_0872.jpg,Headphone,Headphone/headphone_0874.jpg,2,True
+Headphone,Headphone/headphone_0871.jpg,Headphone,Headphone/headphone_0874.jpg,2,True
+Headphone,Headphone/headphone_0870.jpg,Headphone,Headphone/headphone_0874.jpg,2,True
+Headphone,Headphone/headphone_0107.jpg,Headphone,Headphone/headphone_0874.jpg,2,True
+Headphone,Headphone/headphone_0872.jpg,Headphone,Headphone/headphone_0873.jpg,2,True
+Headphone,Headphone/headphone_0869.jpg,Headphone,Headphone/headphone_0873.jpg,2,True
+Headphone,Headphone/headphone_0885.jpg,Headphone,Headphone/headphone_0886.jpg,2,True
+Battery,Battery/battery_1371.jpg,Battery,Battery/battery_1372.jpg,2,True
+Headphone,Headphone/headphone_0864.jpg,Headphone,Headphone/headphone_0865.jpg,2,True
+Headphone,Headphone/headphone_0859.jpg,Headphone,Headphone/headphone_0865.jpg,2,True
+Headphone,Headphone/headphone_0863.jpg,Headphone,Headphone/headphone_0864.jpg,2,True
+Headphone,Headphone/headphone_0859.jpg,Headphone,Headphone/headphone_0864.jpg,2,True
+Headphone,Headphone/headphone_0862.jpg,Headphone,Headphone/headphone_0863.jpg,2,True
+Headphone,Headphone/headphone_0871.jpg,Headphone,Headphone/headphone_0872.jpg,2,True
+Headphone,Headphone/headphone_0870.jpg,Headphone,Headphone/headphone_0872.jpg,2,True
+Headphone,Headphone/headphone_0870.jpg,Headphone,Headphone/headphone_0871.jpg,2,True
+Headphone,Headphone/headphone_0107.jpg,Headphone,Headphone/headphone_0871.jpg,2,True
+Headphone,Headphone/headphone_0869.jpg,Headphone,Headphone/headphone_0870.jpg,2,True
+Headphone,Headphone/headphone_0106.jpg,Headphone,Headphone/headphone_0869.jpg,2,True
+Headphone,Headphone/headphone_0867.jpg,Headphone,Headphone/headphone_0868.jpg,2,True
+Headphone,Headphone/headphone_0866.jpg,Headphone,Headphone/headphone_0868.jpg,2,True
+Headphone,Headphone/headphone_0105.jpg,Headphone,Headphone/headphone_0868.jpg,2,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1384.jpg,2,True
+Battery,Battery/battery_1380.jpg,Battery,Battery/battery_1383.jpg,2,True
+Battery,Battery/battery_1378.jpg,Battery,Battery/battery_1383.jpg,2,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1383.jpg,2,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1383.jpg,2,True
+Battery,Battery/battery_1380.jpg,Battery,Battery/battery_1382.jpg,2,True
+Battery,Battery/battery_1401.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+Battery,Battery/battery_1384.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+Battery,Battery/battery_1383.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+Battery,Battery/battery_1382.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,2,False
+Variable Resistor,Variable Resistor/variable_resistor_0121.jpg,Variable Resistor,Variable Resistor/variable_resistor_0122.jpg,4,True
+PCB,PCB/pcb_1139.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,4,False
+PCB,PCB/pcb_1135.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,4,False
+PCB,PCB/pcb_1134.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,4,False
+PCB,PCB/pcb_1130.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,4,False
+Mobile,Mobile/mobile_1081.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,4,False
+Cable,Cable/cable_0172.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,4,False
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1378.jpg,4,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1378.jpg,4,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1377.jpg,4,True
+Battery,Battery/battery_1373.jpg,Battery,Battery/battery_1374.jpg,4,True
+Battery,Battery/battery_1372.jpg,Battery,Battery/battery_1374.jpg,4,True
+Battery,Battery/battery_1372.jpg,Battery,Battery/battery_1373.jpg,4,True
+Battery,Battery/battery_1369.jpg,Battery,Battery/battery_1370.jpg,4,True
+Headphone,Headphone/headphone_0105.jpg,Headphone,Headphone/headphone_0866.jpg,4,True
+Headphone,Headphone/headphone_0863.jpg,Headphone,Headphone/headphone_0865.jpg,4,True
+Headphone,Headphone/headphone_0860.jpg,Headphone,Headphone/headphone_0865.jpg,4,True
+Headphone,Headphone/headphone_0857.jpg,Headphone,Headphone/headphone_0865.jpg,4,True
+Headphone,Headphone/headphone_0104.jpg,Headphone,Headphone/headphone_0865.jpg,4,True
+Headphone,Headphone/headphone_0862.jpg,Headphone,Headphone/headphone_0864.jpg,4,True
+Headphone,Headphone/headphone_0860.jpg,Headphone,Headphone/headphone_0864.jpg,4,True
+Headphone,Headphone/headphone_0858.jpg,Headphone,Headphone/headphone_0864.jpg,4,True
+Headphone,Headphone/headphone_0857.jpg,Headphone,Headphone/headphone_0864.jpg,4,True
+Headphone,Headphone/headphone_0104.jpg,Headphone,Headphone/headphone_0864.jpg,4,True
+Headphone,Headphone/headphone_0860.jpg,Headphone,Headphone/headphone_0863.jpg,4,True
+Headphone,Headphone/headphone_0869.jpg,Headphone,Headphone/headphone_0872.jpg,4,True
+Headphone,Headphone/headphone_0107.jpg,Headphone,Headphone/headphone_0872.jpg,4,True
+Headphone,Headphone/headphone_0869.jpg,Headphone,Headphone/headphone_0871.jpg,4,True
+Headphone,Headphone/headphone_0107.jpg,Headphone,Headphone/headphone_0870.jpg,4,True
+Headphone,Headphone/headphone_0106.jpg,Headphone,Headphone/headphone_0870.jpg,4,True
+Headphone,Headphone/headphone_0105.jpg,Headphone,Headphone/headphone_0867.jpg,4,True
+Headphone,Headphone/headphone_0860.jpg,Headphone,Headphone/headphone_0862.jpg,4,True
+Headphone,Headphone/headphone_0859.jpg,Headphone,Headphone/headphone_0862.jpg,4,True
+Headphone,Headphone/headphone_0838.jpg,Headphone,Headphone/headphone_0861.jpg,4,True
+Headphone,Headphone/headphone_0104.jpg,Headphone,Headphone/headphone_0860.jpg,4,True
+Headphone,Headphone/headphone_0104.jpg,Headphone,Headphone/headphone_0859.jpg,4,True
+Headphone,Headphone/headphone_0104.jpg,Headphone,Headphone/headphone_0858.jpg,4,True
+Headphone,Headphone/headphone_0104.jpg,Headphone,Headphone/headphone_0857.jpg,4,True
+Headphone,Headphone/headphone_0855.jpg,Headphone,Headphone/headphone_0856.jpg,4,True
+Headphone,Headphone/headphone_0854.jpg,Headphone,Headphone/headphone_0855.jpg,4,True
+Headphone,Headphone/headphone_0851.jpg,Headphone,Headphone/headphone_0854.jpg,4,True
+Headphone,Headphone/headphone_0874.jpg,Headphone,Headphone/headphone_0875.jpg,4,True
+Headphone,Headphone/headphone_0871.jpg,Headphone,Headphone/headphone_0875.jpg,4,True
+Headphone,Headphone/headphone_0870.jpg,Headphone,Headphone/headphone_0875.jpg,4,True
+Headphone,Headphone/headphone_0873.jpg,Headphone,Headphone/headphone_0874.jpg,4,True
+Headphone,Headphone/headphone_0869.jpg,Headphone,Headphone/headphone_0874.jpg,4,True
+Headphone,Headphone/headphone_0871.jpg,Headphone,Headphone/headphone_0873.jpg,4,True
+Headphone,Headphone/headphone_0870.jpg,Headphone,Headphone/headphone_0873.jpg,4,True
+Headphone,Headphone/headphone_0106.jpg,Headphone,Headphone/headphone_0873.jpg,4,True
+Headphone,Headphone/headphone_0889.jpg,Headphone,Headphone/headphone_0890.jpg,4,True
+Headphone,Headphone/headphone_0888.jpg,Headphone,Headphone/headphone_0889.jpg,4,True
+Headphone,Headphone/headphone_0884.jpg,Headphone,Headphone/headphone_0886.jpg,4,True
+Headphone,Headphone/headphone_0883.jpg,Headphone,Headphone/headphone_0884.jpg,4,True
+Headphone,Headphone/headphone_0882.jpg,Headphone,Headphone/headphone_0883.jpg,4,True
+Headphone,Headphone/headphone_0111.jpg,Headphone,Headphone/headphone_0882.jpg,4,True
+Headphone,Headphone/headphone_0879.jpg,Headphone,Headphone/headphone_0880.jpg,4,True
+Headphone,Headphone/headphone_0878.jpg,Headphone,Headphone/headphone_0879.jpg,4,True
+Headphone,Headphone/headphone_0110.jpg,Headphone,Headphone/headphone_0878.jpg,4,True
+Headphone,Headphone/headphone_0109.jpg,Headphone,Headphone/headphone_0877.jpg,4,True
+Headphone,Headphone/headphone_0101.jpg,Headphone,Headphone/headphone_0854.jpg,4,True
+Headphone,Headphone/headphone_0838.jpg,Headphone,Headphone/headphone_0852.jpg,4,True
+Headphone,Headphone/headphone_0850.jpg,Headphone,Headphone/headphone_0851.jpg,4,True
+Headphone,Headphone/headphone_0849.jpg,Headphone,Headphone/headphone_0851.jpg,4,True
+Headphone,Headphone/headphone_0848.jpg,Headphone,Headphone/headphone_0851.jpg,4,True
+Headphone,Headphone/headphone_0847.jpg,Headphone,Headphone/headphone_0851.jpg,4,True
+Headphone,Headphone/headphone_0102.jpg,Headphone,Headphone/headphone_0851.jpg,4,True
+Headphone,Headphone/headphone_0101.jpg,Headphone,Headphone/headphone_0851.jpg,4,True
+Headphone,Headphone/headphone_0849.jpg,Headphone,Headphone/headphone_0850.jpg,4,True
+Headphone,Headphone/headphone_0847.jpg,Headphone,Headphone/headphone_0848.jpg,4,True
+Headphone,Headphone/headphone_0846.jpg,Headphone,Headphone/headphone_0847.jpg,4,True
+Headphone,Headphone/headphone_0905.jpg,Headphone,Headphone/headphone_0908.jpg,4,True
+Headphone,Headphone/headphone_0905.jpg,Headphone,Headphone/headphone_0907.jpg,4,True
+Headphone,Headphone/headphone_0904.jpg,Headphone,Headphone/headphone_0905.jpg,4,True
+Headphone,Headphone/headphone_0113.jpg,Headphone,Headphone/headphone_0905.jpg,4,True
+Headphone,Headphone/headphone_0901.jpg,Headphone,Headphone/headphone_0902.jpg,4,True
+Headphone,Headphone/headphone_0897.jpg,Headphone,Headphone/headphone_0898.jpg,4,True
+Headphone,Headphone/headphone_0894.jpg,Headphone,Headphone/headphone_0896.jpg,4,True
+Headphone,Headphone/headphone_0893.jpg,Headphone,Headphone/headphone_0896.jpg,4,True
+Headphone,Headphone/headphone_0893.jpg,Headphone,Headphone/headphone_0894.jpg,4,True
+Headphone,Headphone/headphone_0892.jpg,Headphone,Headphone/headphone_0893.jpg,4,True
+Headphone,Headphone/headphone_0890.jpg,Headphone,Headphone/headphone_0891.jpg,4,True
+Headphone,Headphone/headphone_0115.jpg,Headphone,Headphone/headphone_0919.jpg,4,True
+Headphone,Headphone/headphone_0917.jpg,Headphone,Headphone/headphone_0918.jpg,4,True
+Headphone,Headphone/headphone_0915.jpg,Headphone,Headphone/headphone_0916.jpg,4,True
+Headphone,Headphone/headphone_0914.jpg,Headphone,Headphone/headphone_0915.jpg,4,True
+Headphone,Headphone/headphone_0913.jpg,Headphone,Headphone/headphone_0914.jpg,4,True
+Headphone,Headphone/headphone_0912.jpg,Headphone,Headphone/headphone_0913.jpg,4,True
+Headphone,Headphone/headphone_0906.jpg,Headphone,Headphone/headphone_0908.jpg,4,True
+Headphone,Headphone/headphone_0102.jpg,Headphone,Headphone/headphone_0847.jpg,4,True
+Headphone,Headphone/headphone_0843.jpg,Headphone,Headphone/headphone_0845.jpg,4,True
+Headphone,Headphone/headphone_0842.jpg,Headphone,Headphone/headphone_0844.jpg,4,True
+Headphone,Headphone/headphone_0841.jpg,Headphone,Headphone/headphone_0844.jpg,4,True
+Headphone,Headphone/headphone_0840.jpg,Headphone,Headphone/headphone_0843.jpg,4,True
+Headphone,Headphone/headphone_0836.jpg,Headphone,Headphone/headphone_0843.jpg,4,True
+Headphone,Headphone/headphone_0840.jpg,Headphone,Headphone/headphone_0842.jpg,4,True
+Headphone,Headphone/headphone_0837.jpg,Headphone,Headphone/headphone_0842.jpg,4,True
+Headphone,Headphone/headphone_0836.jpg,Headphone,Headphone/headphone_0842.jpg,4,True
+Headphone,Headphone/headphone_0840.jpg,Headphone,Headphone/headphone_0841.jpg,4,True
+Headphone,Headphone/headphone_0837.jpg,Headphone,Headphone/headphone_0841.jpg,4,True
+Headphone,Headphone/headphone_0182.jpg,Headphone,Headphone/headphone_0933.jpg,4,True
+Headphone,Headphone/headphone_0181.jpg,Headphone,Headphone/headphone_0933.jpg,4,True
+Headphone,Headphone/headphone_0012.jpg,Headphone,Headphone/headphone_0933.jpg,4,True
+Headphone,Headphone/headphone_0930.jpg,Headphone,Headphone/headphone_0932.jpg,4,True
+Headphone,Headphone/headphone_0180.jpg,Headphone,Headphone/headphone_0932.jpg,4,True
+Headphone,Headphone/headphone_0177.jpg,Headphone,Headphone/headphone_0932.jpg,4,True
+Headphone,Headphone/headphone_0930.jpg,Headphone,Headphone/headphone_0931.jpg,4,True
+Headphone,Headphone/headphone_0180.jpg,Headphone,Headphone/headphone_0931.jpg,4,True
+Headphone,Headphone/headphone_0178.jpg,Headphone,Headphone/headphone_0931.jpg,4,True
+Capacitor,Capacitor/capacitor_1186.jpg,Headphone,Headphone/headphone_0929.jpg,4,False
+Headphone,Headphone/headphone_0839.jpg,Headphone,Headphone/headphone_0840.jpg,4,True
+Headphone,Headphone/headphone_0099.jpg,Headphone,Headphone/headphone_0840.jpg,4,True
+Headphone,Headphone/headphone_0835.jpg,Headphone,Headphone/headphone_0839.jpg,4,True
+Headphone,Headphone/headphone_0099.jpg,Headphone,Headphone/headphone_0839.jpg,4,True
+Headphone,Headphone/headphone_0835.jpg,Headphone,Headphone/headphone_0837.jpg,4,True
+Headphone,Headphone/headphone_0099.jpg,Headphone,Headphone/headphone_0837.jpg,4,True
+Headphone,Headphone/headphone_0099.jpg,Headphone,Headphone/headphone_0836.jpg,4,True
+Headphone,Headphone/headphone_0100.jpg,Headphone,Headphone/headphone_0835.jpg,4,True
+Headphone,Headphone/headphone_0099.jpg,Headphone,Headphone/headphone_0834.jpg,4,True
+Headphone,Headphone/headphone_0933.jpg,Headphone,Headphone/headphone_0934.jpg,4,True
+Headphone,Headphone/headphone_0191.jpg,Headphone,Headphone/headphone_0934.jpg,4,True
+Headphone,Headphone/headphone_0190.jpg,Headphone,Headphone/headphone_0934.jpg,4,True
+Headphone,Headphone/headphone_0189.jpg,Headphone,Headphone/headphone_0934.jpg,4,True
+Headphone,Headphone/headphone_0186.jpg,Headphone,Headphone/headphone_0934.jpg,4,True
+Headphone,Headphone/headphone_0180.jpg,Headphone,Headphone/headphone_0934.jpg,4,True
+Headphone,Headphone/headphone_0013.jpg,Headphone,Headphone/headphone_0934.jpg,4,True
+Headphone,Headphone/headphone_0012.jpg,Headphone,Headphone/headphone_0934.jpg,4,True
+Headphone,Headphone/headphone_0183.jpg,Headphone,Headphone/headphone_0933.jpg,4,True
+Headphone,Headphone/headphone_0822.jpg,Headphone,Headphone/headphone_0832.jpg,4,True
+Headphone,Headphone/headphone_0828.jpg,Headphone,Headphone/headphone_0831.jpg,4,True
+Headphone,Headphone/headphone_0829.jpg,Headphone,Headphone/headphone_0830.jpg,4,True
+Headphone,Headphone/headphone_0827.jpg,Headphone,Headphone/headphone_0829.jpg,4,True
+Headphone,Headphone/headphone_0826.jpg,Headphone,Headphone/headphone_0827.jpg,4,True
+Headphone,Headphone/headphone_0821.jpg,Headphone,Headphone/headphone_0823.jpg,4,True
+Headphone,Headphone/headphone_0790.jpg,Headphone,Headphone/headphone_1097.jpg,4,True
+Headphone,Headphone/headphone_0573.jpg,Headphone,Headphone/headphone_1051.jpg,4,True
+Headphone,Headphone/headphone_0561.jpg,Headphone,Headphone/headphone_1046.jpg,4,True
+Headphone,Headphone/headphone_0205.jpg,Headphone,Headphone/headphone_0940.jpg,4,True
+Headphone,Headphone/headphone_0938.jpg,Headphone,Headphone/headphone_0939.jpg,4,True
+Headphone,Headphone/headphone_0202.jpg,Headphone,Headphone/headphone_0939.jpg,4,True
+Headphone,Headphone/headphone_0937.jpg,Headphone,Headphone/headphone_0938.jpg,4,True
+Headphone,Headphone/headphone_0198.jpg,Headphone,Headphone/headphone_0937.jpg,4,True
+Headphone,Headphone/headphone_0014.jpg,Headphone,Headphone/headphone_0937.jpg,4,True
+Headphone,Headphone/headphone_0198.jpg,Headphone,Headphone/headphone_0936.jpg,4,True
+IC,IC/ic_0051.jpg,IC,IC/ic_0082.jpg,4,True
+IC,IC/ic_0006.jpg,IC,IC/ic_0082.jpg,4,True
+IC,IC/ic_0009.jpg,IC,IC/ic_0081.jpg,4,True
+IC,IC/ic_0050.jpg,IC,IC/ic_0072.jpg,4,True
+IC,IC/ic_0006.jpg,IC,IC/ic_0072.jpg,4,True
+IC,IC/ic_0061.jpg,IC,IC/ic_0062.jpg,4,True
+IC,IC/ic_0060.jpg,IC,IC/ic_0062.jpg,4,True
+IC,IC/ic_0007.jpg,IC,IC/ic_0051.jpg,4,True
+IC,IC/ic_0006.jpg,IC,IC/ic_0007.jpg,4,True
+Headphone,Headphone/headphone_0800.jpg,Headphone,Headphone/headphone_1097.jpg,4,True
+Headphone,Headphone/headphone_0819.jpg,Headphone,Headphone/headphone_0821.jpg,4,True
+Headphone,Headphone/headphone_0097.jpg,Headphone,Headphone/headphone_0821.jpg,4,True
+Headphone,Headphone/headphone_0818.jpg,Headphone,Headphone/headphone_0819.jpg,4,True
+Headphone,Headphone/headphone_0814.jpg,Headphone,Headphone/headphone_0816.jpg,4,True
+Headphone,Headphone/headphone_0810.jpg,Headphone,Headphone/headphone_0812.jpg,4,True
+Headphone,Headphone/headphone_0808.jpg,Headphone,Headphone/headphone_0809.jpg,4,True
+Headphone,Headphone/headphone_0807.jpg,Headphone,Headphone/headphone_0808.jpg,4,True
+Headphone,Headphone/headphone_0806.jpg,Headphone,Headphone/headphone_0807.jpg,4,True
+Headphone,Headphone/headphone_0115.jpg,Headphone,Headphone/headphone_0807.jpg,4,True
+Capacitor,Capacitor/capacitor_1158.jpg,IC,IC/ic_0099.jpg,4,False
+Capacitor,Capacitor/capacitor_1160.jpg,IC,IC/ic_0098.jpg,4,False
+Capacitor,Capacitor/capacitor_1158.jpg,IC,IC/ic_0098.jpg,4,False
+IC,IC/ic_0082.jpg,IC,IC/ic_0087.jpg,4,True
+IC,IC/ic_0048.jpg,IC,IC/ic_0087.jpg,4,True
+IC,IC/ic_0082.jpg,IC,IC/ic_0083.jpg,4,True
+IC,IC/ic_0050.jpg,IC,IC/ic_0083.jpg,4,True
+IC,IC/ic_0006.jpg,IC,IC/ic_0083.jpg,4,True
+Headphone,Headphone/headphone_0790.jpg,Headphone,Headphone/headphone_0800.jpg,4,True
+Headphone,Headphone/headphone_0754.jpg,Headphone,Headphone/headphone_0755.jpg,4,True
+Headphone,Headphone/headphone_0717.jpg,Headphone,Headphone/headphone_0718.jpg,4,True
+Headphone,Headphone/headphone_0692.jpg,Headphone,Headphone/headphone_0694.jpg,4,True
+Headphone,Headphone/headphone_0623.jpg,Headphone,Headphone/headphone_0625.jpg,4,True
+Headphone,Headphone/headphone_0069.jpg,Headphone,Headphone/headphone_0563.jpg,4,True
+Capacitor,Capacitor/capacitor_0180.jpg,Headphone,Headphone/headphone_0254.jpg,4,False
+Headphone,Headphone/headphone_0212.jpg,Headphone,Headphone/headphone_0214.jpg,4,True
+Headphone,Headphone/headphone_0017.jpg,Headphone,Headphone/headphone_0213.jpg,4,True
+IC,IC/ic_0072.jpg,IC,IC/ic_0108.jpg,4,True
+IC,IC/ic_0050.jpg,IC,IC/ic_0108.jpg,4,True
+IC,IC/ic_0051.jpg,IC,IC/ic_0107.jpg,4,True
+IC,IC/ic_0006.jpg,IC,IC/ic_0107.jpg,4,True
+IC,IC/ic_0105.jpg,IC,IC/ic_0106.jpg,4,True
+IC,IC/ic_0087.jpg,IC,IC/ic_0106.jpg,4,True
+IC,IC/ic_0083.jpg,IC,IC/ic_0106.jpg,4,True
+IC,IC/ic_0082.jpg,IC,IC/ic_0106.jpg,4,True
+IC,IC/ic_0087.jpg,IC,IC/ic_0105.jpg,4,True
+IC,IC/ic_0083.jpg,IC,IC/ic_0105.jpg,4,True
+IC,IC/ic_0051.jpg,IC,IC/ic_0105.jpg,4,True
+IC,IC/ic_0050.jpg,IC,IC/ic_0105.jpg,4,True
+Headphone,Headphone/headphone_0015.jpg,Headphone,Headphone/headphone_0210.jpg,4,True
+Headphone,Headphone/headphone_0202.jpg,Headphone,Headphone/headphone_0203.jpg,4,True
+Headphone,Headphone/headphone_0201.jpg,Headphone,Headphone/headphone_0202.jpg,4,True
+Headphone,Headphone/headphone_0200.jpg,Headphone,Headphone/headphone_0201.jpg,4,True
+Headphone,Headphone/headphone_0199.jpg,Headphone,Headphone/headphone_0200.jpg,4,True
+Headphone,Headphone/headphone_0014.jpg,Headphone,Headphone/headphone_0198.jpg,4,True
+Headphone,Headphone/headphone_0195.jpg,Headphone,Headphone/headphone_0197.jpg,4,True
+Headphone,Headphone/headphone_0190.jpg,Headphone,Headphone/headphone_0192.jpg,4,True
+Headphone,Headphone/headphone_0185.jpg,Headphone,Headphone/headphone_0190.jpg,4,True
+Battery,Battery/battery_1386.jpg,LED,LED/led_0001.jpg,4,False
+Battery,Battery/battery_1378.jpg,LED,LED/led_0001.jpg,4,False
+Battery,Battery/battery_1377.jpg,LED,LED/led_0001.jpg,4,False
+Keyboard,Keyboard/keyboard_0002.jpg,Keyboard,Keyboard/keyboard_0033.jpg,4,True
+Headphone,Headphone/headphone_0013.jpg,Headphone,Headphone/headphone_0189.jpg,4,True
+Headphone,Headphone/headphone_0012.jpg,Headphone,Headphone/headphone_0189.jpg,4,True
+Headphone,Headphone/headphone_0186.jpg,Headphone,Headphone/headphone_0188.jpg,4,True
+Headphone,Headphone/headphone_0185.jpg,Headphone,Headphone/headphone_0188.jpg,4,True
+Headphone,Headphone/headphone_0185.jpg,Headphone,Headphone/headphone_0187.jpg,4,True
+Headphone,Headphone/headphone_0184.jpg,Headphone,Headphone/headphone_0185.jpg,4,True
+Headphone,Headphone/headphone_0183.jpg,Headphone,Headphone/headphone_0185.jpg,4,True
+Headphone,Headphone/headphone_0182.jpg,Headphone,Headphone/headphone_0185.jpg,4,True
+Headphone,Headphone/headphone_0181.jpg,Headphone,Headphone/headphone_0185.jpg,4,True
+LED,LED/led_0175.jpg,LED,LED/led_0176.jpg,4,True
+Diode,Diode/diode_0117.jpg,LED,LED/led_0077.jpg,4,False
+Diode,Diode/diode_0112.jpg,LED,LED/led_0077.jpg,4,False
+Cable,Cable/cable_0172.jpg,LED,LED/led_0001.jpg,4,False
+Battery,Battery/battery_1417.jpg,LED,LED/led_0001.jpg,4,False
+Battery,Battery/battery_1415.jpg,LED,LED/led_0001.jpg,4,False
+Battery,Battery/battery_1407.jpg,LED,LED/led_0001.jpg,4,False
+Battery,Battery/battery_1402.jpg,LED,LED/led_0001.jpg,4,False
+Battery,Battery/battery_1400.jpg,LED,LED/led_0001.jpg,4,False
+Battery,Battery/battery_1396.jpg,LED,LED/led_0001.jpg,4,False
+Battery,Battery/battery_1390.jpg,LED,LED/led_0001.jpg,4,False
+LED,LED/led_0056.jpg,LED,LED/led_0561.jpg,4,True
+LED,LED/led_0558.jpg,LED,LED/led_0559.jpg,4,True
+LED,LED/led_0055.jpg,LED,LED/led_0556.jpg,4,True
+LED,LED/led_0550.jpg,LED,LED/led_0551.jpg,4,True
+Diode,Diode/diode_0338.jpg,LED,LED/led_0550.jpg,4,False
+Capacitor,Capacitor/capacitor_0646.jpg,LED,LED/led_0515.jpg,4,False
+LED,LED/led_0373.jpg,LED,LED/led_0375.jpg,4,True
+LED,LED/led_0032.jpg,LED,LED/led_0351.jpg,4,True
+LED,LED/led_0203.jpg,LED,LED/led_0205.jpg,4,True
+Headphone,Headphone/headphone_0180.jpg,Headphone,Headphone/headphone_0185.jpg,4,True
+Headphone,Headphone/headphone_0013.jpg,Headphone,Headphone/headphone_0185.jpg,4,True
+Headphone,Headphone/headphone_0182.jpg,Headphone,Headphone/headphone_0184.jpg,4,True
+Headphone,Headphone/headphone_0181.jpg,Headphone,Headphone/headphone_0184.jpg,4,True
+Headphone,Headphone/headphone_0013.jpg,Headphone,Headphone/headphone_0184.jpg,4,True
+Headphone,Headphone/headphone_0182.jpg,Headphone,Headphone/headphone_0183.jpg,4,True
+Headphone,Headphone/headphone_0181.jpg,Headphone,Headphone/headphone_0183.jpg,4,True
+Headphone,Headphone/headphone_0012.jpg,Headphone,Headphone/headphone_0182.jpg,4,True
+Headphone,Headphone/headphone_0180.jpg,Headphone,Headphone/headphone_0181.jpg,4,True
+Headphone,Headphone/headphone_0177.jpg,Headphone,Headphone/headphone_0180.jpg,4,True
+LED,LED/led_0650.jpg,LED,LED/led_0651.jpg,4,True
+Capacitor,Capacitor/capacitor_1186.jpg,LED,LED/led_0592.jpg,4,False
+LED,LED/led_0589.jpg,LED,LED/led_0590.jpg,4,True
+LED,LED/led_0058.jpg,LED,LED/led_0585.jpg,4,True
+LED,LED/led_0578.jpg,LED,LED/led_0579.jpg,4,True
+LED,LED/led_0576.jpg,LED,LED/led_0578.jpg,4,True
+LED,LED/led_0572.jpg,LED,LED/led_0573.jpg,4,True
+LED,LED/led_0057.jpg,LED,LED/led_0570.jpg,4,True
+LED,LED/led_0057.jpg,LED,LED/led_0568.jpg,4,True
+LED,LED/led_0562.jpg,LED,LED/led_0563.jpg,4,True
+Headphone,Headphone/headphone_0178.jpg,Headphone,Headphone/headphone_0179.jpg,4,True
+Headphone,Headphone/headphone_0012.jpg,Headphone,Headphone/headphone_0179.jpg,4,True
+Headphone,Headphone/headphone_0176.jpg,Headphone,Headphone/headphone_0177.jpg,4,True
+Headphone,Headphone/headphone_0171.jpg,Headphone,Headphone/headphone_0172.jpg,4,True
+Headphone,Headphone/headphone_0010.jpg,Headphone,Headphone/headphone_0170.jpg,4,True
+Headphone,Headphone/headphone_0164.jpg,Headphone,Headphone/headphone_0165.jpg,4,True
+Headphone,Headphone/headphone_0163.jpg,Headphone,Headphone/headphone_0164.jpg,4,True
+Headphone,Headphone/headphone_0009.jpg,Headphone,Headphone/headphone_0164.jpg,4,True
+Headphone,Headphone/headphone_0009.jpg,Headphone,Headphone/headphone_0163.jpg,4,True
+Battery,Battery/battery_1325.jpg,Headphone,Headphone/headphone_0144.jpg,4,False
+Headphone,Headphone/headphone_0098.jpg,Headphone,Headphone/headphone_0099.jpg,4,True
+LED,LED/led_0567.jpg,LED,LED/led_0985.jpg,4,True
+LED,LED/led_0565.jpg,LED,LED/led_0984.jpg,4,True
+LED,LED/led_0500.jpg,LED,LED/led_0975.jpg,4,True
+LED,LED/led_0448.jpg,LED,LED/led_0961.jpg,4,True
+LED,LED/led_0283.jpg,LED,LED/led_0907.jpg,4,True
+LED,LED/led_0262.jpg,LED,LED/led_0901.jpg,4,True
+LED,LED/led_0217.jpg,LED,LED/led_0890.jpg,4,True
+LED,LED/led_0734.jpg,LED,LED/led_0735.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0008.jpg,Light Bulb,Light Bulb/light_bulb_0035.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0028.jpg,Light Bulb,Light Bulb/light_bulb_0029.jpg,4,True
+Battery,Battery/battery_0004.jpg,Light Bulb,Light Bulb/light_bulb_0008.jpg,4,False
+Laptop,Laptop/laptop_0515.jpg,Laptop,Laptop/laptop_0516.jpg,4,True
+Laptop,Laptop/laptop_0506.jpg,Laptop,Laptop/laptop_0515.jpg,4,True
+LED,LED/led_0606.jpg,LED,LED/led_0993.jpg,4,True
+LED,LED/led_0589.jpg,LED,LED/led_0990.jpg,4,True
+LED,LED/led_0580.jpg,LED,LED/led_0987.jpg,4,True
+LED,LED/led_0579.jpg,LED,LED/led_0987.jpg,4,True
+Flashdrive,Flashdrive/flashdrive_0064.jpg,Flashdrive,Flashdrive/flashdrive_0170.jpg,4,True
+Flashdrive,Flashdrive/flashdrive_0070.jpg,Flashdrive,Flashdrive/flashdrive_0071.jpg,4,True
+Flashdrive,Flashdrive/flashdrive_0059.jpg,Flashdrive,Flashdrive/flashdrive_0060.jpg,4,True
+Diode,Diode/diode_0275.jpg,Diode,Diode/diode_0397.jpg,4,True
+Diode,Diode/diode_0191.jpg,Diode,Diode/diode_0365.jpg,4,True
+Diode,Diode/diode_0078.jpg,Diode,Diode/diode_0352.jpg,4,True
+Diode,Diode/diode_0028.jpg,Diode,Diode/diode_0296.jpg,4,True
+Diode,Diode/diode_0289.jpg,Diode,Diode/diode_0290.jpg,4,True
+Diode,Diode/diode_0210.jpg,Diode,Diode/diode_0212.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0088.jpg,Light Bulb,Light Bulb/light_bulb_0089.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0085.jpg,Light Bulb,Light Bulb/light_bulb_0089.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0016.jpg,Light Bulb,Light Bulb/light_bulb_0089.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0086.jpg,Light Bulb,Light Bulb/light_bulb_0088.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0015.jpg,Light Bulb,Light Bulb/light_bulb_0088.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0085.jpg,Light Bulb,Light Bulb/light_bulb_0087.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0016.jpg,Light Bulb,Light Bulb/light_bulb_0087.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0015.jpg,Light Bulb,Light Bulb/light_bulb_0086.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0016.jpg,Light Bulb,Light Bulb/light_bulb_0085.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0015.jpg,Light Bulb,Light Bulb/light_bulb_0085.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0037.jpg,Light Bulb,Light Bulb/light_bulb_0039.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0037.jpg,Light Bulb,Light Bulb/light_bulb_0038.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0010.jpg,Light Bulb,Light Bulb/light_bulb_0037.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0024.jpg,Light Bulb,Light Bulb/light_bulb_0120.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0105.jpg,Light Bulb,Light Bulb/light_bulb_0106.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0104.jpg,Light Bulb,Light Bulb/light_bulb_0106.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0103.jpg,Light Bulb,Light Bulb/light_bulb_0106.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0103.jpg,Light Bulb,Light Bulb/light_bulb_0104.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0096.jpg,Light Bulb,Light Bulb/light_bulb_0097.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0095.jpg,Light Bulb,Light Bulb/light_bulb_0097.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0095.jpg,Light Bulb,Light Bulb/light_bulb_0096.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0093.jpg,Light Bulb,Light Bulb/light_bulb_0094.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0086.jpg,Light Bulb,Light Bulb/light_bulb_0091.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0015.jpg,Light Bulb,Light Bulb/light_bulb_0091.jpg,4,True
+Diode,Diode/diode_0112.jpg,Diode,Diode/diode_0117.jpg,4,True
+Diode,Diode/diode_0084.jpg,Diode,Diode/diode_0085.jpg,4,True
+Diode,Diode/diode_0081.jpg,Diode,Diode/diode_0082.jpg,4,True
+Diode,Diode/diode_0078.jpg,Diode,Diode/diode_0079.jpg,4,True
+Diode,Diode/diode_0076.jpg,Diode,Diode/diode_0077.jpg,4,True
+Diode,Diode/diode_0003.jpg,Diode,Diode/diode_0077.jpg,4,True
+Diode,Diode/diode_0002.jpg,Diode,Diode/diode_0077.jpg,4,True
+Diode,Diode/diode_0003.jpg,Diode,Diode/diode_0076.jpg,4,True
+Battery,Battery/battery_1282.jpg,Diode,Diode/diode_0044.jpg,4,False
+Diode,Diode/diode_0002.jpg,Diode,Diode/diode_0003.jpg,4,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0176.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0177.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0161.jpg,Light Bulb,Light Bulb/light_bulb_0162.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0153.jpg,Light Bulb,Light Bulb/light_bulb_0154.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0148.jpg,Light Bulb,Light Bulb/light_bulb_0149.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0027.jpg,Light Bulb,Light Bulb/light_bulb_0146.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0029.jpg,Light Bulb,Light Bulb/light_bulb_0139.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0125.jpg,Light Bulb,Light Bulb/light_bulb_0126.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0115.jpg,Light Bulb,Light Bulb/light_bulb_0126.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0115.jpg,Light Bulb,Light Bulb/light_bulb_0125.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0124.jpg,Light Bulb,Light Bulb/light_bulb_0198.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0194.jpg,Light Bulb,Light Bulb/light_bulb_0195.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0097.jpg,Light Bulb,Light Bulb/light_bulb_0194.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0095.jpg,Light Bulb,Light Bulb/light_bulb_0194.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0088.jpg,Light Bulb,Light Bulb/light_bulb_0193.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0085.jpg,Light Bulb,Light Bulb/light_bulb_0193.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0041.jpg,Light Bulb,Light Bulb/light_bulb_0183.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0009.jpg,Light Bulb,Light Bulb/light_bulb_0181.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0170.jpg,Light Bulb,Light Bulb/light_bulb_0171.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0033.jpg,Light Bulb,Light Bulb/light_bulb_0169.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0166.jpg,Light Bulb,Light Bulb/light_bulb_0168.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0165.jpg,Light Bulb,Light Bulb/light_bulb_0168.jpg,4,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0011.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0174.jpg,4,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0053.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0165.jpg,4,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0126.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0127.jpg,4,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0014.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0116.jpg,4,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0106.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0107.jpg,4,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0079.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0080.jpg,4,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0067.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0068.jpg,4,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0045.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0046.jpg,4,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0041.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0042.jpg,4,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0040.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0042.jpg,4,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0036.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0037.jpg,4,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0030.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0031.jpg,4,True
+Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0004.jpg,Digital Oscilloscope,Digital Oscilloscope/digital_oscilloscope_0026.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0330.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0892.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0304.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0890.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0305.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0889.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0027.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0889.jpg,4,True
+Battery,Battery/battery_1414.jpg,Mobile,Mobile/mobile_1048.jpg,4,False
+Battery,Battery/battery_1413.jpg,Mobile,Mobile/mobile_1048.jpg,4,False
+Battery,Battery/battery_1412.jpg,Mobile,Mobile/mobile_1048.jpg,4,False
+Battery,Battery/battery_1405.jpg,Mobile,Mobile/mobile_1048.jpg,4,False
+Battery,Battery/battery_1399.jpg,Mobile,Mobile/mobile_1048.jpg,4,False
+Battery,Battery/battery_1388.jpg,Mobile,Mobile/mobile_1048.jpg,4,False
+Mobile,Mobile/mobile_1043.jpg,Mobile,Mobile/mobile_1047.jpg,4,True
+Battery,Battery/battery_1396.jpg,Mobile,Mobile/mobile_1046.jpg,4,False
+Battery,Battery/battery_1378.jpg,Mobile,Mobile/mobile_1045.jpg,4,False
+Mobile,Mobile/mobile_1034.jpg,Mobile,Mobile/mobile_1042.jpg,4,True
+Mobile,Mobile/mobile_1034.jpg,Mobile,Mobile/mobile_1039.jpg,4,True
+Mobile,Mobile/mobile_1031.jpg,Mobile,Mobile/mobile_1033.jpg,4,True
+Mobile,Mobile/mobile_1025.jpg,Mobile,Mobile/mobile_1027.jpg,4,True
+Mobile,Mobile/mobile_1021.jpg,Mobile,Mobile/mobile_1024.jpg,4,True
+Battery,Battery/battery_1402.jpg,Mobile,Mobile/mobile_1063.jpg,4,False
+Battery,Battery/battery_1401.jpg,Mobile,Mobile/mobile_1063.jpg,4,False
+Battery,Battery/battery_1378.jpg,Mobile,Mobile/mobile_1063.jpg,4,False
+Mobile,Mobile/mobile_1045.jpg,Mobile,Mobile/mobile_1062.jpg,4,True
+Battery,Battery/battery_1378.jpg,Mobile,Mobile/mobile_1062.jpg,4,False
+Mobile,Mobile/mobile_1051.jpg,Mobile,Mobile/mobile_1060.jpg,4,True
+Mobile,Mobile/mobile_1045.jpg,Mobile,Mobile/mobile_1060.jpg,4,True
+Battery,Battery/battery_1402.jpg,Mobile,Mobile/mobile_1060.jpg,4,False
+Battery,Battery/battery_1378.jpg,Mobile,Mobile/mobile_1060.jpg,4,False
+Mobile,Mobile/mobile_1043.jpg,Mobile,Mobile/mobile_1056.jpg,4,True
+Battery,Battery/battery_1402.jpg,Mobile,Mobile/mobile_1056.jpg,4,False
+Mobile,Mobile/mobile_1053.jpg,Mobile,Mobile/mobile_1055.jpg,4,True
+Mobile,Mobile/mobile_1045.jpg,Mobile,Mobile/mobile_1051.jpg,4,True
+Battery,Battery/battery_1418.jpg,Mobile,Mobile/mobile_1048.jpg,4,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0304.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0888.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0300.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0888.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0152.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0887.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0155.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0882.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0090.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0878.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0283.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0873.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0734.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0735.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0732.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0733.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0701.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0702.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0698.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0699.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0696.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0697.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0675.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0676.jpg,4,True
+Battery,Battery/battery_1379.jpg,Mobile,Mobile/mobile_1080.jpg,4,False
+Battery,Battery/battery_1378.jpg,Mobile,Mobile/mobile_1080.jpg,4,False
+Battery,Battery/battery_1377.jpg,Mobile,Mobile/mobile_1080.jpg,4,False
+Battery,Battery/battery_1376.jpg,Mobile,Mobile/mobile_1080.jpg,4,False
+Battery,Battery/battery_1411.jpg,Mobile,Mobile/mobile_1078.jpg,4,False
+Battery,Battery/battery_1393.jpg,Mobile,Mobile/mobile_1078.jpg,4,False
+Battery,Battery/battery_1388.jpg,Mobile,Mobile/mobile_1078.jpg,4,False
+Battery,Battery/battery_1405.jpg,Mobile,Mobile/mobile_1074.jpg,4,False
+Battery,Battery/battery_1399.jpg,Mobile,Mobile/mobile_1074.jpg,4,False
+Battery,Battery/battery_1388.jpg,Mobile,Mobile/mobile_1074.jpg,4,False
+Mobile,Mobile/mobile_1056.jpg,Mobile,Mobile/mobile_1073.jpg,4,True
+Battery,Battery/battery_1402.jpg,Mobile,Mobile/mobile_1073.jpg,4,False
+Mobile,Mobile/mobile_1062.jpg,Mobile,Mobile/mobile_1063.jpg,4,True
+Mobile,Mobile/mobile_1045.jpg,Mobile,Mobile/mobile_1063.jpg,4,True
+Battery,Battery/battery_1390.jpg,Mobile,Mobile/mobile_1081.jpg,4,False
+Battery,Battery/battery_1387.jpg,Mobile,Mobile/mobile_1081.jpg,4,False
+Battery,Battery/battery_1386.jpg,Mobile,Mobile/mobile_1081.jpg,4,False
+Battery,Battery/battery_1384.jpg,Mobile,Mobile/mobile_1081.jpg,4,False
+Battery,Battery/battery_1383.jpg,Mobile,Mobile/mobile_1081.jpg,4,False
+Battery,Battery/battery_1382.jpg,Mobile,Mobile/mobile_1081.jpg,4,False
+Battery,Battery/battery_1381.jpg,Mobile,Mobile/mobile_1081.jpg,4,False
+Battery,Battery/battery_1379.jpg,Mobile,Mobile/mobile_1081.jpg,4,False
+Battery,Battery/battery_1376.jpg,Mobile,Mobile/mobile_1081.jpg,4,False
+Cable,Cable/cable_0175.jpg,Mobile,Mobile/mobile_1080.jpg,4,False
+Battery,Battery/battery_1402.jpg,Mobile,Mobile/mobile_1080.jpg,4,False
+Battery,Battery/battery_1400.jpg,Mobile,Mobile/mobile_1080.jpg,4,False
+Battery,Battery/battery_1384.jpg,Mobile,Mobile/mobile_1080.jpg,4,False
+Battery,Battery/battery_1383.jpg,Mobile,Mobile/mobile_1080.jpg,4,False
+Battery,Battery/battery_1382.jpg,Mobile,Mobile/mobile_1080.jpg,4,False
+Battery,Battery/battery_1379.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Battery,Battery/battery_1378.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Battery,Battery/battery_1376.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Battery,Battery/battery_1375.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Mobile,Mobile/mobile_1071.jpg,Mobile,Mobile/mobile_1087.jpg,4,True
+Mobile,Mobile/mobile_1067.jpg,Mobile,Mobile/mobile_1087.jpg,4,True
+Mobile,Mobile/mobile_1080.jpg,Mobile,Mobile/mobile_1086.jpg,4,True
+Battery,Battery/battery_1402.jpg,Mobile,Mobile/mobile_1086.jpg,4,False
+Mobile,Mobile/mobile_1074.jpg,Mobile,Mobile/mobile_1083.jpg,4,True
+Battery,Battery/battery_1405.jpg,Mobile,Mobile/mobile_1083.jpg,4,False
+LED,LED/led_0001.jpg,Mobile,Mobile/mobile_1081.jpg,4,False
+Cable,Cable/cable_0175.jpg,Mobile,Mobile/mobile_1081.jpg,4,False
+Cable,Cable/cable_0168.jpg,Mobile,Mobile/mobile_1081.jpg,4,False
+Battery,Battery/battery_1417.jpg,Mobile,Mobile/mobile_1081.jpg,4,False
+Battery,Battery/battery_1415.jpg,Mobile,Mobile/mobile_1081.jpg,4,False
+Battery,Battery/battery_1407.jpg,Mobile,Mobile/mobile_1081.jpg,4,False
+Battery,Battery/battery_1385.jpg,Mobile,Mobile/mobile_1090.jpg,4,False
+Cable,Cable/cable_0175.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Cable,Cable/cable_0172.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Cable,Cable/cable_0169.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Battery,Battery/battery_1402.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Battery,Battery/battery_1401.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Battery,Battery/battery_1400.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Battery,Battery/battery_1396.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Battery,Battery/battery_1384.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Battery,Battery/battery_1383.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Battery,Battery/battery_1382.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Battery,Battery/battery_1381.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Battery,Battery/battery_1380.jpg,Mobile,Mobile/mobile_1089.jpg,4,False
+Battery,Battery/battery_1416.jpg,Mobile,Mobile/mobile_1090.jpg,4,False
+Battery,Battery/battery_1415.jpg,Mobile,Mobile/mobile_1090.jpg,4,False
+Battery,Battery/battery_1413.jpg,Mobile,Mobile/mobile_1090.jpg,4,False
+Battery,Battery/battery_1411.jpg,Mobile,Mobile/mobile_1090.jpg,4,False
+Battery,Battery/battery_1405.jpg,Mobile,Mobile/mobile_1090.jpg,4,False
+Battery,Battery/battery_1404.jpg,Mobile,Mobile/mobile_1090.jpg,4,False
+Battery,Battery/battery_1399.jpg,Mobile,Mobile/mobile_1090.jpg,4,False
+Battery,Battery/battery_1398.jpg,Mobile,Mobile/mobile_1090.jpg,4,False
+Battery,Battery/battery_1394.jpg,Mobile,Mobile/mobile_1090.jpg,4,False
+Battery,Battery/battery_1393.jpg,Mobile,Mobile/mobile_1090.jpg,4,False
+Battery,Battery/battery_1392.jpg,Mobile,Mobile/mobile_1090.jpg,4,False
+Battery,Battery/battery_1390.jpg,Mobile,Mobile/mobile_1090.jpg,4,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0630.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0631.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0626.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0627.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0588.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0589.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0566.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0567.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0563.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0564.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0562.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0563.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0555.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0556.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0489.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0490.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0408.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0410.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0401.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0403.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0389.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0403.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0386.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0403.jpg,4,True
+Mobile,Mobile/mobile_1063.jpg,Mobile,Mobile/mobile_1107.jpg,4,True
+Mobile,Mobile/mobile_1060.jpg,Mobile,Mobile/mobile_1107.jpg,4,True
+Battery,Battery/battery_1402.jpg,Mobile,Mobile/mobile_1107.jpg,4,False
+Mobile,Mobile/mobile_1057.jpg,Mobile,Mobile/mobile_1105.jpg,4,True
+Mobile,Mobile/mobile_1098.jpg,Mobile,Mobile/mobile_1102.jpg,4,True
+Mobile,Mobile/mobile_1096.jpg,Mobile,Mobile/mobile_1101.jpg,4,True
+Cable,Cable/cable_0180.jpg,Mobile,Mobile/mobile_1099.jpg,4,False
+Cable,Cable/cable_0169.jpg,Mobile,Mobile/mobile_1099.jpg,4,False
+Mobile,Mobile/mobile_1079.jpg,Mobile,Mobile/mobile_1095.jpg,4,True
+Battery,Battery/battery_1423.jpg,Mobile,Mobile/mobile_1091.jpg,4,False
+Battery,Battery/battery_1417.jpg,Mobile,Mobile/mobile_1090.jpg,4,False
+Mobile,Mobile/mobile_1094.jpg,Mouse,Mouse/mouse_1078.jpg,4,False
+Mobile,Mobile/mobile_1084.jpg,Mouse,Mouse/mouse_1078.jpg,4,False
+Mobile,Mobile/mobile_1073.jpg,Mouse,Mouse/mouse_1078.jpg,4,False
+Mobile,Mobile/mobile_1047.jpg,Mouse,Mouse/mouse_1073.jpg,4,False
+Mobile,Mobile/mobile_1043.jpg,Mouse,Mouse/mouse_1073.jpg,4,False
+Mouse,Mouse/mouse_1068.jpg,Mouse,Mouse/mouse_1069.jpg,4,True
+Diode,Diode/diode_0042.jpg,Mouse,Mouse/mouse_0718.jpg,4,False
+Capacitor,Capacitor/capacitor_0012.jpg,Mouse,Mouse/mouse_0684.jpg,4,False
+Mobile,Mobile/mobile_1096.jpg,Mobile,Mobile/mobile_1112.jpg,4,True
+Mobile,Mobile/mobile_1051.jpg,Mobile,Mobile/mobile_1112.jpg,4,True
+Cable,Cable/cable_0168.jpg,Mobile,Mobile/mobile_1109.jpg,4,False
+Battery,Battery/battery_1419.jpg,Mobile,Mobile/mobile_1109.jpg,4,False
+Battery,Battery/battery_1401.jpg,Mobile,Mobile/mobile_1109.jpg,4,False
+Battery,Battery/battery_1398.jpg,Mobile,Mobile/mobile_1109.jpg,4,False
+Battery,Battery/battery_1397.jpg,Mobile,Mobile/mobile_1109.jpg,4,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0008.jpg,PCB,PCB/pcb_1120.jpg,4,False
+PCB,PCB/pcb_0692.jpg,PCB,PCB/pcb_0702.jpg,4,True
+Mobile,Mobile/mobile_1073.jpg,Mouse,Mouse/mouse_1092.jpg,4,False
+Battery,Battery/battery_1377.jpg,Mouse,Mouse/mouse_1092.jpg,4,False
+Mobile,Mobile/mobile_1055.jpg,Mouse,Mouse/mouse_1091.jpg,4,False
+Cable,Cable/cable_0175.jpg,Mouse,Mouse/mouse_1090.jpg,4,False
+Battery,Battery/battery_1407.jpg,Mouse,Mouse/mouse_1090.jpg,4,False
+Battery,Battery/battery_1386.jpg,Mouse,Mouse/mouse_1090.jpg,4,False
+Battery,Battery/battery_1384.jpg,Mouse,Mouse/mouse_1090.jpg,4,False
+Battery,Battery/battery_1383.jpg,Mouse,Mouse/mouse_1090.jpg,4,False
+Battery,Battery/battery_1382.jpg,Mouse,Mouse/mouse_1090.jpg,4,False
+Battery,Battery/battery_1379.jpg,Mouse,Mouse/mouse_1090.jpg,4,False
+Battery,Battery/battery_1376.jpg,Mouse,Mouse/mouse_1090.jpg,4,False
+Battery,Battery/battery_1375.jpg,Mouse,Mouse/mouse_1090.jpg,4,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0034.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0338.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0033.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0334.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0332.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0333.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0331.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0332.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0032.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0332.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0319.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0320.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0317.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0319.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0310.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0319.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0029.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0319.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0008.jpg,PCB,PCB/pcb_1124.jpg,4,False
+Capacitor,Capacitor/capacitor_0001.jpg,PCB,PCB/pcb_1124.jpg,4,False
+Cable,Cable/cable_0147.jpg,PCB,PCB/pcb_1124.jpg,4,False
+Battery,Battery/battery_1369.jpg,PCB,PCB/pcb_1124.jpg,4,False
+PCB,PCB/pcb_1122.jpg,PCB,PCB/pcb_1123.jpg,4,True
+PCB,PCB/pcb_1120.jpg,PCB,PCB/pcb_1122.jpg,4,True
+Capacitor,Capacitor/capacitor_0001.jpg,PCB,PCB/pcb_1122.jpg,4,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0316.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0318.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0311.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0318.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0309.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0318.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0315.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0317.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0311.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0317.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0309.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0317.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0308.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0317.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0307.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0317.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0029.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0317.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0313.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0316.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0312.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0316.jpg,4,True
+Battery,Battery/battery_1418.jpg,PCB,PCB/pcb_1127.jpg,4,False
+Battery,Battery/battery_1411.jpg,PCB,PCB/pcb_1127.jpg,4,False
+Battery,Battery/battery_1409.jpg,PCB,PCB/pcb_1127.jpg,4,False
+Battery,Battery/battery_1408.jpg,PCB,PCB/pcb_1127.jpg,4,False
+Battery,Battery/battery_1394.jpg,PCB,PCB/pcb_1127.jpg,4,False
+Battery,Battery/battery_1393.jpg,PCB,PCB/pcb_1127.jpg,4,False
+PCB,PCB/pcb_1122.jpg,PCB,PCB/pcb_1126.jpg,4,True
+Battery,Battery/battery_1413.jpg,PCB,PCB/pcb_1128.jpg,4,False
+Battery,Battery/battery_1412.jpg,PCB,PCB/pcb_1128.jpg,4,False
+Battery,Battery/battery_1398.jpg,PCB,PCB/pcb_1128.jpg,4,False
+Battery,Battery/battery_1394.jpg,PCB,PCB/pcb_1128.jpg,4,False
+Battery,Battery/battery_1392.jpg,PCB,PCB/pcb_1128.jpg,4,False
+Battery,Battery/battery_1391.jpg,PCB,PCB/pcb_1128.jpg,4,False
+Battery,Battery/battery_1390.jpg,PCB,PCB/pcb_1128.jpg,4,False
+Battery,Battery/battery_1389.jpg,PCB,PCB/pcb_1128.jpg,4,False
+Battery,Battery/battery_1388.jpg,PCB,PCB/pcb_1128.jpg,4,False
+Battery,Battery/battery_1385.jpg,PCB,PCB/pcb_1128.jpg,4,False
+Mobile,Mobile/mobile_1090.jpg,PCB,PCB/pcb_1127.jpg,4,False
+Cable,Cable/cable_0168.jpg,PCB,PCB/pcb_1127.jpg,4,False
+Battery,Battery/battery_1419.jpg,PCB,PCB/pcb_1127.jpg,4,False
+Battery,Battery/battery_1384.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1383.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1382.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1381.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1380.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1379.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1377.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1376.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1375.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Mobile,Mobile/mobile_1048.jpg,PCB,PCB/pcb_1128.jpg,4,False
+Battery,Battery/battery_1417.jpg,PCB,PCB/pcb_1128.jpg,4,False
+Battery,Battery/battery_1415.jpg,PCB,PCB/pcb_1128.jpg,4,False
+Battery,Battery/battery_1414.jpg,PCB,PCB/pcb_1128.jpg,4,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0311.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0316.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0310.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0316.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0309.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0316.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0308.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0316.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0307.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0316.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0030.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0316.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0029.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0316.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0313.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0315.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0312.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0315.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0311.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0315.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0308.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0315.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0307.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0315.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0030.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0315.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0312.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0314.jpg,4,True
+Battery,Battery/battery_1417.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1415.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1412.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1410.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1409.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1408.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1404.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1398.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1395.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Battery,Battery/battery_1390.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0311.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0313.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0308.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0313.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0030.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0313.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0311.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0312.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0308.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0312.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0031.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0312.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0310.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0311.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0309.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0311.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0307.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0311.jpg,4,True
+Battery,Battery/battery_1378.jpg,PCB,PCB/pcb_1130.jpg,4,False
+PCB,PCB/pcb_1128.jpg,PCB,PCB/pcb_1129.jpg,4,True
+PCB,PCB/pcb_1127.jpg,PCB,PCB/pcb_1129.jpg,4,True
+Mobile,Mobile/mobile_1090.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Cable,Cable/cable_0175.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Cable,Cable/cable_0168.jpg,PCB,PCB/pcb_1129.jpg,4,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0308.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0310.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0307.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0309.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0306.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0308.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0030.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0308.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0029.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0308.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0301.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0307.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0027.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0306.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0302.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0303.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0028.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0302.jpg,4,True
+Mobile,Mobile/mobile_1081.jpg,PCB,PCB/pcb_1130.jpg,4,False
+LED,LED/led_0001.jpg,PCB,PCB/pcb_1130.jpg,4,False
+Cable,Cable/cable_0172.jpg,PCB,PCB/pcb_1130.jpg,4,False
+Cable,Cable/cable_0168.jpg,PCB,PCB/pcb_1130.jpg,4,False
+Battery,Battery/battery_1418.jpg,PCB,PCB/pcb_1130.jpg,4,False
+Battery,Battery/battery_1414.jpg,PCB,PCB/pcb_1130.jpg,4,False
+Battery,Battery/battery_1400.jpg,PCB,PCB/pcb_1130.jpg,4,False
+Battery,Battery/battery_1387.jpg,PCB,PCB/pcb_1130.jpg,4,False
+Battery,Battery/battery_1401.jpg,PCB,PCB/pcb_1131.jpg,4,False
+Battery,Battery/battery_1400.jpg,PCB,PCB/pcb_1131.jpg,4,False
+Battery,Battery/battery_1386.jpg,PCB,PCB/pcb_1131.jpg,4,False
+Battery,Battery/battery_1381.jpg,PCB,PCB/pcb_1131.jpg,4,False
+Battery,Battery/battery_1378.jpg,PCB,PCB/pcb_1131.jpg,4,False
+Battery,Battery/battery_1377.jpg,PCB,PCB/pcb_1131.jpg,4,False
+Battery,Battery/battery_1375.jpg,PCB,PCB/pcb_1131.jpg,4,False
+Mouse,Mouse/mouse_1090.jpg,PCB,PCB/pcb_1130.jpg,4,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0300.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0301.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0220.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0287.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0126.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0286.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0260.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0268.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0092.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0233.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0181.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0227.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0121.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0219.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0135.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0149.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0025.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0148.jpg,4,True
+Charger Adaptor,Charger Adaptor/charger_adaptor_0109.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0132.jpg,4,True
+Battery,Battery/battery_1385.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Battery,Battery/battery_1384.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Battery,Battery/battery_1383.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Battery,Battery/battery_1382.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Battery,Battery/battery_1379.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Battery,Battery/battery_1377.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Battery,Battery/battery_1376.jpg,PCB,PCB/pcb_1132.jpg,4,False
+PCB,PCB/pcb_1130.jpg,PCB,PCB/pcb_1131.jpg,4,True
+Mobile,Mobile/mobile_1089.jpg,PCB,PCB/pcb_1131.jpg,4,False
+Battery,Battery/battery_1407.jpg,PCB,PCB/pcb_1131.jpg,4,False
+Charger Adaptor,Charger Adaptor/charger_adaptor_0029.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0030.jpg,4,True
+Capacitor,Capacitor/capacitor_0002.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0008.jpg,4,False
+Capacitor,Capacitor/capacitor_0001.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0008.jpg,4,False
+Battery,Battery/battery_1370.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0008.jpg,4,False
+Battery,Battery/battery_1369.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0008.jpg,4,False
+Battery,Battery/battery_1368.jpg,Charger Adaptor,Charger Adaptor/charger_adaptor_0008.jpg,4,False
+Capacitor,Capacitor/capacitor_1160.jpg,Capacitor,Capacitor/capacitor_1310.jpg,4,True
+Capacitor,Capacitor/capacitor_1258.jpg,Capacitor,Capacitor/capacitor_1259.jpg,4,True
+Capacitor,Capacitor/capacitor_0404.jpg,Capacitor,Capacitor/capacitor_1232.jpg,4,True
+Capacitor,Capacitor/capacitor_0393.jpg,Capacitor,Capacitor/capacitor_1231.jpg,4,True
+Mobile,Mobile/mobile_1081.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Cable,Cable/cable_0175.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Cable,Cable/cable_0172.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Cable,Cable/cable_0168.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Battery,Battery/battery_1418.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Battery,Battery/battery_1414.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Battery,Battery/battery_1401.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Battery,Battery/battery_1396.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Battery,Battery/battery_1394.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Battery,Battery/battery_1392.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Battery,Battery/battery_1385.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Battery,Battery/battery_1384.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Battery,Battery/battery_1383.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Battery,Battery/battery_1382.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Battery,Battery/battery_1379.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Battery,Battery/battery_1377.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Battery,Battery/battery_1376.jpg,PCB,PCB/pcb_1133.jpg,4,False
+PCB,PCB/pcb_1131.jpg,PCB,PCB/pcb_1132.jpg,4,True
+PCB,PCB/pcb_1129.jpg,PCB,PCB/pcb_1132.jpg,4,True
+Mobile,Mobile/mobile_1089.jpg,PCB,PCB/pcb_1132.jpg,4,False
+Capacitor,Capacitor/capacitor_0040.jpg,Capacitor,Capacitor/capacitor_1219.jpg,4,True
+Battery,Battery/battery_1242.jpg,Capacitor,Capacitor/capacitor_1186.jpg,4,False
+Capacitor,Capacitor/capacitor_0181.jpg,Capacitor,Capacitor/capacitor_1185.jpg,4,True
+Capacitor,Capacitor/capacitor_0180.jpg,Capacitor,Capacitor/capacitor_1185.jpg,4,True
+Capacitor,Capacitor/capacitor_1159.jpg,Capacitor,Capacitor/capacitor_1160.jpg,4,True
+Capacitor,Capacitor/capacitor_1158.jpg,Capacitor,Capacitor/capacitor_1159.jpg,4,True
+Capacitor,Capacitor/capacitor_1004.jpg,Capacitor,Capacitor/capacitor_1016.jpg,4,True
+Capacitor,Capacitor/capacitor_0707.jpg,Capacitor,Capacitor/capacitor_0708.jpg,4,True
+Capacitor,Capacitor/capacitor_0679.jpg,Capacitor,Capacitor/capacitor_0683.jpg,4,True
+Capacitor,Capacitor/capacitor_0678.jpg,Capacitor,Capacitor/capacitor_0679.jpg,4,True
+Mobile,Mobile/mobile_1089.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Mobile,Mobile/mobile_1081.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Cable,Cable/cable_0175.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Cable,Cable/cable_0172.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Cable,Cable/cable_0168.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Battery,Battery/battery_1418.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Battery,Battery/battery_1414.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Battery,Battery/battery_1401.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Battery,Battery/battery_1396.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Battery,Battery/battery_1394.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Battery,Battery/battery_1392.jpg,PCB,PCB/pcb_1133.jpg,4,False
+Capacitor,Capacitor/capacitor_0079.jpg,Capacitor,Capacitor/capacitor_0679.jpg,4,True
+Capacitor,Capacitor/capacitor_0649.jpg,Capacitor,Capacitor/capacitor_0660.jpg,4,True
+Capacitor,Capacitor/capacitor_0304.jpg,Capacitor,Capacitor/capacitor_0310.jpg,4,True
+Capacitor,Capacitor/capacitor_0243.jpg,Capacitor,Capacitor/capacitor_0244.jpg,4,True
+Capacitor,Capacitor/capacitor_0160.jpg,Capacitor,Capacitor/capacitor_0222.jpg,4,True
+Capacitor,Capacitor/capacitor_0209.jpg,Capacitor,Capacitor/capacitor_0210.jpg,4,True
+Capacitor,Capacitor/capacitor_0202.jpg,Capacitor,Capacitor/capacitor_0204.jpg,4,True
+Capacitor,Capacitor/capacitor_0199.jpg,Capacitor,Capacitor/capacitor_0201.jpg,4,True
+Battery,Battery/battery_1378.jpg,PCB,PCB/pcb_1134.jpg,4,False
+PCB,PCB/pcb_1131.jpg,PCB,PCB/pcb_1133.jpg,4,True
+PCB,PCB/pcb_1129.jpg,PCB,PCB/pcb_1133.jpg,4,True
+Capacitor,Capacitor/capacitor_0199.jpg,Capacitor,Capacitor/capacitor_0200.jpg,4,True
+Capacitor,Capacitor/capacitor_0196.jpg,Capacitor,Capacitor/capacitor_0200.jpg,4,True
+Capacitor,Capacitor/capacitor_0198.jpg,Capacitor,Capacitor/capacitor_0199.jpg,4,True
+Capacitor,Capacitor/capacitor_0197.jpg,Capacitor,Capacitor/capacitor_0199.jpg,4,True
+Capacitor,Capacitor/capacitor_0008.jpg,Capacitor,Capacitor/capacitor_0198.jpg,4,True
+Capacitor,Capacitor/capacitor_0008.jpg,Capacitor,Capacitor/capacitor_0197.jpg,4,True
+Capacitor,Capacitor/capacitor_0186.jpg,Capacitor,Capacitor/capacitor_0187.jpg,4,True
+Capacitor,Capacitor/capacitor_0161.jpg,Capacitor,Capacitor/capacitor_0187.jpg,4,True
+Capacitor,Capacitor/capacitor_0161.jpg,Capacitor,Capacitor/capacitor_0183.jpg,4,True
+Capacitor,Capacitor/capacitor_0161.jpg,Capacitor,Capacitor/capacitor_0182.jpg,4,True
+Capacitor,Capacitor/capacitor_0180.jpg,Capacitor,Capacitor/capacitor_0181.jpg,4,True
+Capacitor,Capacitor/capacitor_0169.jpg,Capacitor,Capacitor/capacitor_0180.jpg,4,True
+Mouse,Mouse/mouse_1090.jpg,PCB,PCB/pcb_1134.jpg,4,False
+Mobile,Mobile/mobile_1081.jpg,PCB,PCB/pcb_1134.jpg,4,False
+LED,LED/led_0001.jpg,PCB,PCB/pcb_1134.jpg,4,False
+Cable,Cable/cable_0172.jpg,PCB,PCB/pcb_1134.jpg,4,False
+Cable,Cable/cable_0168.jpg,PCB,PCB/pcb_1134.jpg,4,False
+Battery,Battery/battery_1418.jpg,PCB,PCB/pcb_1134.jpg,4,False
+Battery,Battery/battery_1414.jpg,PCB,PCB/pcb_1134.jpg,4,False
+Battery,Battery/battery_1400.jpg,PCB,PCB/pcb_1134.jpg,4,False
+Battery,Battery/battery_1387.jpg,PCB,PCB/pcb_1134.jpg,4,False
+Battery,Battery/battery_1387.jpg,PCB,PCB/pcb_1135.jpg,4,False
+Battery,Battery/battery_1386.jpg,PCB,PCB/pcb_1135.jpg,4,False
+Battery,Battery/battery_1385.jpg,PCB,PCB/pcb_1135.jpg,4,False
+Battery,Battery/battery_1384.jpg,PCB,PCB/pcb_1135.jpg,4,False
+Battery,Battery/battery_1383.jpg,PCB,PCB/pcb_1135.jpg,4,False
+Battery,Battery/battery_1382.jpg,PCB,PCB/pcb_1135.jpg,4,False
+Battery,Battery/battery_1381.jpg,PCB,PCB/pcb_1135.jpg,4,False
+Battery,Battery/battery_1379.jpg,PCB,PCB/pcb_1135.jpg,4,False
+Battery,Battery/battery_1377.jpg,PCB,PCB/pcb_1135.jpg,4,False
+Battery,Battery/battery_1376.jpg,PCB,PCB/pcb_1135.jpg,4,False
+PCB,PCB/pcb_1131.jpg,PCB,PCB/pcb_1134.jpg,4,True
+Battery,Battery/battery_1375.jpg,PCB,PCB/pcb_1136.jpg,4,False
+PCB,PCB/pcb_1134.jpg,PCB,PCB/pcb_1135.jpg,4,True
+PCB,PCB/pcb_1133.jpg,PCB,PCB/pcb_1135.jpg,4,True
+PCB,PCB/pcb_1132.jpg,PCB,PCB/pcb_1135.jpg,4,True
+PCB,PCB/pcb_1131.jpg,PCB,PCB/pcb_1135.jpg,4,True
+PCB,PCB/pcb_1130.jpg,PCB,PCB/pcb_1135.jpg,4,True
+PCB,PCB/pcb_1129.jpg,PCB,PCB/pcb_1135.jpg,4,True
+LED,LED/led_0001.jpg,PCB,PCB/pcb_1135.jpg,4,False
+Cable,Cable/cable_0175.jpg,PCB,PCB/pcb_1135.jpg,4,False
+Cable,Cable/cable_0172.jpg,PCB,PCB/pcb_1135.jpg,4,False
+Cable,Cable/cable_0169.jpg,PCB,PCB/pcb_1135.jpg,4,False
+Battery,Battery/battery_1407.jpg,PCB,PCB/pcb_1135.jpg,4,False
+Battery,Battery/battery_1394.jpg,PCB,PCB/pcb_1135.jpg,4,False
+Battery,Battery/battery_1392.jpg,PCB,PCB/pcb_1135.jpg,4,False
+Capacitor,Capacitor/capacitor_0095.jpg,Capacitor,Capacitor/capacitor_0161.jpg,4,True
+Capacitor,Capacitor/capacitor_0001.jpg,Capacitor,Capacitor/capacitor_0002.jpg,4,True
+Cable,Cable/cable_0147.jpg,Capacitor,Capacitor/capacitor_0002.jpg,4,False
+Battery,Battery/battery_1369.jpg,Capacitor,Capacitor/capacitor_0002.jpg,4,False
+Battery,Battery/battery_1370.jpg,Capacitor,Capacitor/capacitor_0001.jpg,4,False
+Battery,Battery/battery_1368.jpg,Capacitor,Capacitor/capacitor_0001.jpg,4,False
+Battery,Battery/battery_1397.jpg,Cable,Cable/cable_0178.jpg,4,False
+Cable,Cable/cable_0172.jpg,Cable,Cable/cable_0175.jpg,4,True
+Battery,Battery/battery_1417.jpg,Cable,Cable/cable_0175.jpg,4,False
+Battery,Battery/battery_1415.jpg,Cable,Cable/cable_0175.jpg,4,False
+Battery,Battery/battery_1402.jpg,Cable,Cable/cable_0175.jpg,4,False
+Battery,Battery/battery_1401.jpg,Cable,Cable/cable_0175.jpg,4,False
+Battery,Battery/battery_1394.jpg,Cable,Cable/cable_0175.jpg,4,False
+Battery,Battery/battery_1392.jpg,Cable,Cable/cable_0175.jpg,4,False
+Battery,Battery/battery_1390.jpg,Cable,Cable/cable_0175.jpg,4,False
+Battery,Battery/battery_1385.jpg,Cable,Cable/cable_0175.jpg,4,False
+Battery,Battery/battery_1381.jpg,Cable,Cable/cable_0175.jpg,4,False
+Battery,Battery/battery_1401.jpg,PCB,PCB/pcb_1136.jpg,4,False
+Battery,Battery/battery_1400.jpg,PCB,PCB/pcb_1136.jpg,4,False
+Battery,Battery/battery_1394.jpg,PCB,PCB/pcb_1136.jpg,4,False
+Battery,Battery/battery_1392.jpg,PCB,PCB/pcb_1136.jpg,4,False
+Battery,Battery/battery_1390.jpg,PCB,PCB/pcb_1136.jpg,4,False
+Battery,Battery/battery_1385.jpg,PCB,PCB/pcb_1136.jpg,4,False
+Battery,Battery/battery_1378.jpg,PCB,PCB/pcb_1136.jpg,4,False
+Battery,Battery/battery_1379.jpg,PCB,PCB/pcb_1137.jpg,4,False
+Battery,Battery/battery_1377.jpg,PCB,PCB/pcb_1137.jpg,4,False
+Battery,Battery/battery_1376.jpg,PCB,PCB/pcb_1137.jpg,4,False
+PCB,PCB/pcb_1129.jpg,PCB,PCB/pcb_1136.jpg,4,True
+Mobile,Mobile/mobile_1089.jpg,PCB,PCB/pcb_1136.jpg,4,False
+Cable,Cable/cable_0172.jpg,PCB,PCB/pcb_1136.jpg,4,False
+Battery,Battery/battery_1417.jpg,PCB,PCB/pcb_1136.jpg,4,False
+Battery,Battery/battery_1415.jpg,PCB,PCB/pcb_1136.jpg,4,False
+Battery,Battery/battery_1378.jpg,PCB,PCB/pcb_1138.jpg,4,False
+Battery,Battery/battery_1375.jpg,PCB,PCB/pcb_1138.jpg,4,False
+PCB,PCB/pcb_1136.jpg,PCB,PCB/pcb_1137.jpg,4,True
+PCB,PCB/pcb_1135.jpg,PCB,PCB/pcb_1137.jpg,4,True
+PCB,PCB/pcb_1134.jpg,PCB,PCB/pcb_1137.jpg,4,True
+PCB,PCB/pcb_1130.jpg,PCB,PCB/pcb_1137.jpg,4,True
+Cable,Cable/cable_0175.jpg,PCB,PCB/pcb_1137.jpg,4,False
+Cable,Cable/cable_0172.jpg,PCB,PCB/pcb_1137.jpg,4,False
+Battery,Battery/battery_1407.jpg,PCB,PCB/pcb_1137.jpg,4,False
+Battery,Battery/battery_1386.jpg,PCB,PCB/pcb_1137.jpg,4,False
+Battery,Battery/battery_1384.jpg,PCB,PCB/pcb_1137.jpg,4,False
+Battery,Battery/battery_1383.jpg,PCB,PCB/pcb_1137.jpg,4,False
+Battery,Battery/battery_1382.jpg,PCB,PCB/pcb_1137.jpg,4,False
+Battery,Battery/battery_1380.jpg,PCB,PCB/pcb_1137.jpg,4,False
+Cable,Cable/cable_0169.jpg,Cable,Cable/cable_0172.jpg,4,True
+Battery,Battery/battery_1417.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1415.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1407.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1402.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1390.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1387.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1386.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1384.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1383.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1382.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1381.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1380.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1379.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1378.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1377.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1415.jpg,PCB,PCB/pcb_1138.jpg,4,False
+Battery,Battery/battery_1401.jpg,PCB,PCB/pcb_1138.jpg,4,False
+Battery,Battery/battery_1400.jpg,PCB,PCB/pcb_1138.jpg,4,False
+Battery,Battery/battery_1394.jpg,PCB,PCB/pcb_1138.jpg,4,False
+Battery,Battery/battery_1392.jpg,PCB,PCB/pcb_1138.jpg,4,False
+Battery,Battery/battery_1390.jpg,PCB,PCB/pcb_1138.jpg,4,False
+Battery,Battery/battery_1385.jpg,PCB,PCB/pcb_1138.jpg,4,False
+Battery,Battery/battery_1376.jpg,PCB,PCB/pcb_1139.jpg,4,False
+PCB,PCB/pcb_1137.jpg,PCB,PCB/pcb_1138.jpg,4,True
+PCB,PCB/pcb_1129.jpg,PCB,PCB/pcb_1138.jpg,4,True
+Mobile,Mobile/mobile_1089.jpg,PCB,PCB/pcb_1138.jpg,4,False
+Cable,Cable/cable_0172.jpg,PCB,PCB/pcb_1138.jpg,4,False
+Battery,Battery/battery_1417.jpg,PCB,PCB/pcb_1138.jpg,4,False
+Battery,Battery/battery_1376.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1375.jpg,Cable,Cable/cable_0172.jpg,4,False
+Battery,Battery/battery_1418.jpg,Cable,Cable/cable_0168.jpg,4,False
+Battery,Battery/battery_1417.jpg,Cable,Cable/cable_0168.jpg,4,False
+Battery,Battery/battery_1415.jpg,Cable,Cable/cable_0168.jpg,4,False
+Battery,Battery/battery_1414.jpg,Cable,Cable/cable_0168.jpg,4,False
+Battery,Battery/battery_1407.jpg,Cable,Cable/cable_0168.jpg,4,False
+Battery,Battery/battery_1404.jpg,Cable,Cable/cable_0168.jpg,4,False
+Battery,Battery/battery_1394.jpg,Cable,Cable/cable_0168.jpg,4,False
+Battery,Battery/battery_1390.jpg,Cable,Cable/cable_0168.jpg,4,False
+Battery,Battery/battery_1386.jpg,Cable,Cable/cable_0168.jpg,4,False
+Battery,Battery/battery_1381.jpg,Cable,Cable/cable_0168.jpg,4,False
+Battery,Battery/battery_1375.jpg,Cable,Cable/cable_0168.jpg,4,False
+Cable,Cable/cable_0155.jpg,Cable,Cable/cable_0164.jpg,4,True
+Battery,Battery/battery_1370.jpg,Cable,Cable/cable_0147.jpg,4,False
+Battery,Battery/battery_1369.jpg,Cable,Cable/cable_0147.jpg,4,False
+Cable,Cable/cable_0175.jpg,PCB,PCB/pcb_1139.jpg,4,False
+Battery,Battery/battery_1417.jpg,PCB,PCB/pcb_1139.jpg,4,False
+Battery,Battery/battery_1415.jpg,PCB,PCB/pcb_1139.jpg,4,False
+Battery,Battery/battery_1407.jpg,PCB,PCB/pcb_1139.jpg,4,False
+Battery,Battery/battery_1392.jpg,PCB,PCB/pcb_1139.jpg,4,False
+Battery,Battery/battery_1390.jpg,PCB,PCB/pcb_1139.jpg,4,False
+Battery,Battery/battery_1387.jpg,PCB,PCB/pcb_1139.jpg,4,False
+Battery,Battery/battery_1386.jpg,PCB,PCB/pcb_1139.jpg,4,False
+Battery,Battery/battery_1385.jpg,PCB,PCB/pcb_1139.jpg,4,False
+Battery,Battery/battery_1384.jpg,PCB,PCB/pcb_1139.jpg,4,False
+Battery,Battery/battery_1383.jpg,PCB,PCB/pcb_1139.jpg,4,False
+Battery,Battery/battery_1382.jpg,PCB,PCB/pcb_1139.jpg,4,False
+Battery,Battery/battery_1381.jpg,PCB,PCB/pcb_1139.jpg,4,False
+Battery,Battery/battery_1379.jpg,PCB,PCB/pcb_1139.jpg,4,False
+Battery,Battery/battery_1408.jpg,PCB,PCB/pcb_1140.jpg,4,False
+Battery,Battery/battery_1394.jpg,PCB,PCB/pcb_1140.jpg,4,False
+Battery,Battery/battery_1393.jpg,PCB,PCB/pcb_1140.jpg,4,False
+PCB,PCB/pcb_1135.jpg,PCB,PCB/pcb_1139.jpg,4,True
+PCB,PCB/pcb_1134.jpg,PCB,PCB/pcb_1139.jpg,4,True
+PCB,PCB/pcb_1133.jpg,PCB,PCB/pcb_1139.jpg,4,True
+PCB,PCB/pcb_1132.jpg,PCB,PCB/pcb_1139.jpg,4,True
+PCB,PCB/pcb_1131.jpg,PCB,PCB/pcb_1139.jpg,4,True
+PCB,PCB/pcb_1130.jpg,PCB,PCB/pcb_1139.jpg,4,True
+Mobile,Mobile/mobile_1089.jpg,PCB,PCB/pcb_1139.jpg,4,False
+LED,LED/led_0001.jpg,PCB,PCB/pcb_1139.jpg,4,False
+Battery,Battery/battery_1386.jpg,PCB,PCB/pcb_1141.jpg,4,False
+Battery,Battery/battery_1385.jpg,PCB,PCB/pcb_1141.jpg,4,False
+Battery,Battery/battery_1381.jpg,PCB,PCB/pcb_1141.jpg,4,False
+Battery,Battery/battery_1375.jpg,PCB,PCB/pcb_1141.jpg,4,False
+PCB,PCB/pcb_1129.jpg,PCB,PCB/pcb_1140.jpg,4,True
+Mobile,Mobile/mobile_1090.jpg,PCB,PCB/pcb_1140.jpg,4,False
+Cable,Cable/cable_0168.jpg,PCB,PCB/pcb_1140.jpg,4,False
+Battery,Battery/battery_1419.jpg,PCB,PCB/pcb_1140.jpg,4,False
+Battery,Battery/battery_1418.jpg,PCB,PCB/pcb_1140.jpg,4,False
+Battery,Battery/battery_1411.jpg,PCB,PCB/pcb_1140.jpg,4,False
+Battery,Battery/battery_1409.jpg,PCB,PCB/pcb_1140.jpg,4,False
+Battery,Battery/battery_1368.jpg,Cable,Cable/cable_0147.jpg,4,False
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0102.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0139.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0135.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0136.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0132.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0133.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0080.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0131.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0078.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0130.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0077.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0130.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0074.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0129.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0114.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0115.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0104.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0105.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0100.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0103.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0015.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0102.jpg,4,True
+Battery,Battery/battery_1417.jpg,PCB,PCB/pcb_1141.jpg,4,False
+Battery,Battery/battery_1416.jpg,PCB,PCB/pcb_1141.jpg,4,False
+Battery,Battery/battery_1415.jpg,PCB,PCB/pcb_1141.jpg,4,False
+Battery,Battery/battery_1410.jpg,PCB,PCB/pcb_1141.jpg,4,False
+Battery,Battery/battery_1407.jpg,PCB,PCB/pcb_1141.jpg,4,False
+Battery,Battery/battery_1398.jpg,PCB,PCB/pcb_1141.jpg,4,False
+Battery,Battery/battery_1395.jpg,PCB,PCB/pcb_1141.jpg,4,False
+Battery,Battery/battery_1392.jpg,PCB,PCB/pcb_1141.jpg,4,False
+Battery,Battery/battery_1390.jpg,PCB,PCB/pcb_1141.jpg,4,False
+Battery,Battery/battery_1388.jpg,PCB,PCB/pcb_1141.jpg,4,False
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0098.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0099.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0013.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0091.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0088.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0089.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0012.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0088.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0008.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0068.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0006.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0066.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0006.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0065.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0057.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0058.jpg,4,True
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0056.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0058.jpg,4,True
+Battery,Battery/battery_1403.jpg,PCB,PCB/pcb_1142.jpg,4,False
+Battery,Battery/battery_1395.jpg,PCB,PCB/pcb_1142.jpg,4,False
+Battery,Battery/battery_1388.jpg,PCB,PCB/pcb_1142.jpg,4,False
+PCB,PCB/pcb_1134.jpg,PCB,PCB/pcb_1141.jpg,4,True
+PCB,PCB/pcb_1133.jpg,PCB,PCB/pcb_1141.jpg,4,True
+PCB,PCB/pcb_1132.jpg,PCB,PCB/pcb_1141.jpg,4,True
+PCB,PCB/pcb_1130.jpg,PCB,PCB/pcb_1141.jpg,4,True
+PCB,PCB/pcb_1128.jpg,PCB,PCB/pcb_1141.jpg,4,True
+Mobile,Mobile/mobile_1048.jpg,PCB,PCB/pcb_1141.jpg,4,False
+Cable,Cable/cable_0168.jpg,PCB,PCB/pcb_1141.jpg,4,False
+Battery,Battery/battery_1399.jpg,PCB,PCB/pcb_1143.jpg,4,False
+Battery,Battery/battery_1391.jpg,PCB,PCB/pcb_1143.jpg,4,False
+Battery,Battery/battery_1389.jpg,PCB,PCB/pcb_1143.jpg,4,False
+Battery,Battery/battery_1388.jpg,PCB,PCB/pcb_1143.jpg,4,False
+PCB,PCB/pcb_1141.jpg,PCB,PCB/pcb_1142.jpg,4,True
+Mobile,Mobile/mobile_1069.jpg,PCB,PCB/pcb_1142.jpg,4,False
+Battery,Battery/battery_1419.jpg,PCB,PCB/pcb_1142.jpg,4,False
+Battery,Battery/battery_1414.jpg,PCB,PCB/pcb_1142.jpg,4,False
+Battery,Battery/battery_1412.jpg,PCB,PCB/pcb_1142.jpg,4,False
+Battery,Battery/battery_1410.jpg,PCB,PCB/pcb_1142.jpg,4,False
+Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0002.jpg,Blood Pressure Monitor,Blood Pressure Monitor/blood_pressure_monitor_0050.jpg,4,True
+Battery,Battery/battery_1422.jpg,Battery,Battery/battery_1423.jpg,4,True
+Battery,Battery/battery_1416.jpg,Battery,Battery/battery_1419.jpg,4,True
+Battery,Battery/battery_1410.jpg,Battery,Battery/battery_1419.jpg,4,True
+Battery,Battery/battery_1404.jpg,Battery,Battery/battery_1419.jpg,4,True
+Battery,Battery/battery_1395.jpg,Battery,Battery/battery_1419.jpg,4,True
+Battery,Battery/battery_1416.jpg,Battery,Battery/battery_1418.jpg,4,True
+Battery,Battery/battery_1407.jpg,Battery,Battery/battery_1418.jpg,4,True
+Battery,Battery/battery_1405.jpg,Battery,Battery/battery_1418.jpg,4,True
+Battery,Battery/battery_1404.jpg,Battery,Battery/battery_1418.jpg,4,True
+Remote,Remote/remote_0032.jpg,Remote,Remote/remote_0055.jpg,4,True
+Photovoltaic Panel,Photovoltaic Panel/photovoltaic_panel_0012.jpg,Photovoltaic Panel,Photovoltaic Panel/photovoltaic_panel_0118.jpg,4,True
+PCB,PCB/pcb_1141.jpg,PCB,PCB/pcb_1143.jpg,4,True
+Mobile,Mobile/mobile_1083.jpg,PCB,PCB/pcb_1143.jpg,4,False
+Mobile,Mobile/mobile_1074.jpg,PCB,PCB/pcb_1143.jpg,4,False
+Battery,Battery/battery_1418.jpg,PCB,PCB/pcb_1143.jpg,4,False
+Battery,Battery/battery_1414.jpg,PCB,PCB/pcb_1143.jpg,4,False
+Battery,Battery/battery_1412.jpg,PCB,PCB/pcb_1143.jpg,4,False
+Battery,Battery/battery_1388.jpg,Battery,Battery/battery_1418.jpg,4,True
+Battery,Battery/battery_1386.jpg,Battery,Battery/battery_1418.jpg,4,True
+Battery,Battery/battery_1381.jpg,Battery,Battery/battery_1418.jpg,4,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1418.jpg,4,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1418.jpg,4,True
+Battery,Battery/battery_1414.jpg,Battery,Battery/battery_1417.jpg,4,True
+Battery,Battery/battery_1412.jpg,Battery,Battery/battery_1417.jpg,4,True
+Battery,Battery/battery_1409.jpg,Battery,Battery/battery_1417.jpg,4,True
+Battery,Battery/battery_1408.jpg,Battery,Battery/battery_1417.jpg,4,True
+Remote,Remote/remote_0175.jpg,Remote,Remote/remote_0179.jpg,4,True
+Remote,Remote/remote_0174.jpg,Remote,Remote/remote_0179.jpg,4,True
+Remote,Remote/remote_0173.jpg,Remote,Remote/remote_0179.jpg,4,True
+Remote,Remote/remote_0176.jpg,Remote,Remote/remote_0177.jpg,4,True
+Remote,Remote/remote_0175.jpg,Remote,Remote/remote_0176.jpg,4,True
+Remote,Remote/remote_0174.jpg,Remote,Remote/remote_0176.jpg,4,True
+Remote,Remote/remote_0173.jpg,Remote,Remote/remote_0176.jpg,4,True
+Remote,Remote/remote_0171.jpg,Remote,Remote/remote_0172.jpg,4,True
+Remote,Remote/remote_0078.jpg,Remote,Remote/remote_0079.jpg,4,True
+Battery,Battery/battery_1402.jpg,Battery,Battery/battery_1417.jpg,4,True
+Battery,Battery/battery_1400.jpg,Battery,Battery/battery_1417.jpg,4,True
+Battery,Battery/battery_1398.jpg,Battery,Battery/battery_1417.jpg,4,True
+Battery,Battery/battery_1394.jpg,Battery,Battery/battery_1417.jpg,4,True
+Battery,Battery/battery_1387.jpg,Battery,Battery/battery_1417.jpg,4,True
+Battery,Battery/battery_1384.jpg,Battery,Battery/battery_1417.jpg,4,True
+Battery,Battery/battery_1383.jpg,Battery,Battery/battery_1417.jpg,4,True
+Battery,Battery/battery_1382.jpg,Battery,Battery/battery_1417.jpg,4,True
+Battery,Battery/battery_1380.jpg,Battery,Battery/battery_1417.jpg,4,True
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1417.jpg,4,True
+Remote,Remote/remote_0042.jpg,Remote,Remote/remote_0198.jpg,4,True
+Remote,Remote/remote_0194.jpg,Remote,Remote/remote_0197.jpg,4,True
+Remote,Remote/remote_0194.jpg,Remote,Remote/remote_0195.jpg,4,True
+Remote,Remote/remote_0193.jpg,Remote,Remote/remote_0194.jpg,4,True
+Remote,Remote/remote_0179.jpg,Remote,Remote/remote_0181.jpg,4,True
+Remote,Remote/remote_0007.jpg,Remote,Remote/remote_0275.jpg,4,True
+Remote,Remote/remote_0055.jpg,Remote,Remote/remote_0267.jpg,4,True
+Remote,Remote/remote_0054.jpg,Remote,Remote/remote_0267.jpg,4,True
+Remote,Remote/remote_0005.jpg,Remote,Remote/remote_0261.jpg,4,True
+Remote,Remote/remote_0210.jpg,Remote,Remote/remote_0231.jpg,4,True
+Remote,Remote/remote_0210.jpg,Remote,Remote/remote_0211.jpg,4,True
+Remote,Remote/remote_0203.jpg,Remote,Remote/remote_0207.jpg,4,True
+Remote,Remote/remote_0203.jpg,Remote,Remote/remote_0205.jpg,4,True
+Remote,Remote/remote_0200.jpg,Remote,Remote/remote_0201.jpg,4,True
+Remote,Remote/remote_0198.jpg,Remote,Remote/remote_0199.jpg,4,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1417.jpg,4,True
+Battery,Battery/battery_1414.jpg,Battery,Battery/battery_1416.jpg,4,True
+Battery,Battery/battery_1411.jpg,Battery,Battery/battery_1416.jpg,4,True
+Battery,Battery/battery_1410.jpg,Battery,Battery/battery_1416.jpg,4,True
+Battery,Battery/battery_1409.jpg,Battery,Battery/battery_1416.jpg,4,True
+Battery,Battery/battery_1408.jpg,Battery,Battery/battery_1416.jpg,4,True
+Battery,Battery/battery_1398.jpg,Battery,Battery/battery_1416.jpg,4,True
+Battery,Battery/battery_1395.jpg,Battery,Battery/battery_1416.jpg,4,True
+Battery,Battery/battery_1393.jpg,Battery,Battery/battery_1416.jpg,4,True
+Battery,Battery/battery_1414.jpg,Battery,Battery/battery_1415.jpg,4,True
+Battery,Battery/battery_1412.jpg,Battery,Battery/battery_1415.jpg,4,True
+Battery,Battery/battery_1409.jpg,Battery,Battery/battery_1415.jpg,4,True
+Remote,Remote/remote_0055.jpg,Remote,Remote/remote_0446.jpg,4,True
+Remote,Remote/remote_0032.jpg,Remote,Remote/remote_0446.jpg,4,True
+Remote,Remote/remote_0319.jpg,Remote,Remote/remote_0345.jpg,4,True
+Remote,Remote/remote_0313.jpg,Remote,Remote/remote_0314.jpg,4,True
+Remote,Remote/remote_0012.jpg,Remote,Remote/remote_0313.jpg,4,True
+Remote,Remote/remote_0015.jpg,Remote,Remote/remote_0311.jpg,4,True
+Remote,Remote/remote_0015.jpg,Remote,Remote/remote_0310.jpg,4,True
+Remote,Remote/remote_0282.jpg,Remote,Remote/remote_0283.jpg,4,True
+Battery,Battery/battery_1408.jpg,Battery,Battery/battery_1415.jpg,4,True
+Battery,Battery/battery_1402.jpg,Battery,Battery/battery_1415.jpg,4,True
+Battery,Battery/battery_1400.jpg,Battery,Battery/battery_1415.jpg,4,True
+Battery,Battery/battery_1398.jpg,Battery,Battery/battery_1415.jpg,4,True
+Battery,Battery/battery_1394.jpg,Battery,Battery/battery_1415.jpg,4,True
+Battery,Battery/battery_1387.jpg,Battery,Battery/battery_1415.jpg,4,True
+Battery,Battery/battery_1384.jpg,Battery,Battery/battery_1415.jpg,4,True
+Battery,Battery/battery_1383.jpg,Battery,Battery/battery_1415.jpg,4,True
+Battery,Battery/battery_1382.jpg,Battery,Battery/battery_1415.jpg,4,True
+Battery,Battery/battery_1380.jpg,Battery,Battery/battery_1415.jpg,4,True
+Remote,Remote/remote_0461.jpg,Remote,Remote/remote_0462.jpg,4,True
+Remote,Remote/remote_0050.jpg,Remote,Remote/remote_0459.jpg,4,True
+Remote,Remote/remote_0172.jpg,Remote,Remote/remote_0453.jpg,4,True
+Remote,Remote/remote_0447.jpg,Remote,Remote/remote_0449.jpg,4,True
+Remote,Remote/remote_0446.jpg,Remote,Remote/remote_0448.jpg,4,True
+Remote,Remote/remote_0034.jpg,Remote,Remote/remote_0448.jpg,4,True
+Remote,Remote/remote_0054.jpg,Remote,Remote/remote_0447.jpg,4,True
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1415.jpg,4,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1415.jpg,4,True
+Battery,Battery/battery_1410.jpg,Battery,Battery/battery_1414.jpg,4,True
+Battery,Battery/battery_1407.jpg,Battery,Battery/battery_1414.jpg,4,True
+Battery,Battery/battery_1398.jpg,Battery,Battery/battery_1414.jpg,4,True
+Battery,Battery/battery_1395.jpg,Battery,Battery/battery_1414.jpg,4,True
+Battery,Battery/battery_1392.jpg,Battery,Battery/battery_1414.jpg,4,True
+Battery,Battery/battery_1390.jpg,Battery,Battery/battery_1414.jpg,4,True
+Battery,Battery/battery_1388.jpg,Battery,Battery/battery_1414.jpg,4,True
+Remote,Remote/remote_0488.jpg,Remote,Remote/remote_0489.jpg,4,True
+Remote,Remote/remote_0486.jpg,Remote,Remote/remote_0488.jpg,4,True
+Remote,Remote/remote_0484.jpg,Remote,Remote/remote_0487.jpg,4,True
+Remote,Remote/remote_0485.jpg,Remote,Remote/remote_0486.jpg,4,True
+Remote,Remote/remote_0481.jpg,Remote,Remote/remote_0482.jpg,4,True
+Remote,Remote/remote_0034.jpg,Remote,Remote/remote_0480.jpg,4,True
+Remote,Remote/remote_0034.jpg,Remote,Remote/remote_0479.jpg,4,True
+Remote,Remote/remote_0474.jpg,Remote,Remote/remote_0475.jpg,4,True
+Remote,Remote/remote_0468.jpg,Remote,Remote/remote_0469.jpg,4,True
+Remote,Remote/remote_0061.jpg,Remote,Remote/remote_0511.jpg,4,True
+Remote,Remote/remote_0506.jpg,Remote,Remote/remote_0509.jpg,4,True
+Remote,Remote/remote_0503.jpg,Remote,Remote/remote_0509.jpg,4,True
+Remote,Remote/remote_0507.jpg,Remote,Remote/remote_0508.jpg,4,True
+Remote,Remote/remote_0060.jpg,Remote,Remote/remote_0505.jpg,4,True
+Remote,Remote/remote_0499.jpg,Remote,Remote/remote_0502.jpg,4,True
+Remote,Remote/remote_0056.jpg,Remote,Remote/remote_0495.jpg,4,True
+Remote,Remote/remote_0493.jpg,Remote,Remote/remote_0494.jpg,4,True
+Remote,Remote/remote_0489.jpg,Remote,Remote/remote_0490.jpg,4,True
+Battery,Battery/battery_1386.jpg,Battery,Battery/battery_1414.jpg,4,True
+Battery,Battery/battery_1385.jpg,Battery,Battery/battery_1414.jpg,4,True
+Battery,Battery/battery_1381.jpg,Battery,Battery/battery_1414.jpg,4,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1414.jpg,4,True
+Battery,Battery/battery_1411.jpg,Battery,Battery/battery_1413.jpg,4,True
+Battery,Battery/battery_1409.jpg,Battery,Battery/battery_1413.jpg,4,True
+Battery,Battery/battery_1408.jpg,Battery,Battery/battery_1413.jpg,4,True
+Battery,Battery/battery_1405.jpg,Battery,Battery/battery_1413.jpg,4,True
+Battery,Battery/battery_1393.jpg,Battery,Battery/battery_1413.jpg,4,True
+Battery,Battery/battery_1391.jpg,Battery,Battery/battery_1413.jpg,4,True
+Battery,Battery/battery_1389.jpg,Battery,Battery/battery_1413.jpg,4,True
+Battery,Battery/battery_1411.jpg,Battery,Battery/battery_1412.jpg,4,True
+Battery,Battery/battery_1410.jpg,Battery,Battery/battery_1412.jpg,4,True
+Remote,Remote/remote_0502.jpg,Remote,Remote/remote_0565.jpg,4,True
+Remote,Remote/remote_0563.jpg,Remote,Remote/remote_0564.jpg,4,True
+Remote,Remote/remote_0056.jpg,Remote,Remote/remote_0564.jpg,4,True
+Remote,Remote/remote_0495.jpg,Remote,Remote/remote_0563.jpg,4,True
+Remote,Remote/remote_0449.jpg,Remote,Remote/remote_0559.jpg,4,True
+Remote,Remote/remote_0380.jpg,Remote,Remote/remote_0544.jpg,4,True
+Remote,Remote/remote_0330.jpg,Remote,Remote/remote_0541.jpg,4,True
+Remote,Remote/remote_0280.jpg,Remote,Remote/remote_0535.jpg,4,True
+Remote,Remote/remote_0272.jpg,Remote,Remote/remote_0534.jpg,4,True
+Battery,Battery/battery_1398.jpg,Battery,Battery/battery_1412.jpg,4,True
+Battery,Battery/battery_1395.jpg,Battery,Battery/battery_1412.jpg,4,True
+Battery,Battery/battery_1394.jpg,Battery,Battery/battery_1412.jpg,4,True
+Battery,Battery/battery_1393.jpg,Battery,Battery/battery_1412.jpg,4,True
+Battery,Battery/battery_1392.jpg,Battery,Battery/battery_1412.jpg,4,True
+Battery,Battery/battery_1390.jpg,Battery,Battery/battery_1412.jpg,4,True
+Battery,Battery/battery_1385.jpg,Battery,Battery/battery_1412.jpg,4,True
+Battery,Battery/battery_1409.jpg,Battery,Battery/battery_1411.jpg,4,True
+Battery,Battery/battery_1408.jpg,Battery,Battery/battery_1411.jpg,4,True
+Battery,Battery/battery_1404.jpg,Battery,Battery/battery_1411.jpg,4,True
+Battery,Battery/battery_1378.jpg,Resistor,Resistor/resistor_0001.jpg,4,False
+Battery,Battery/battery_1375.jpg,Resistor,Resistor/resistor_0001.jpg,4,False
+Remote,Remote/remote_0062.jpg,Remote,Remote/remote_0569.jpg,4,True
+Remote,Remote/remote_0061.jpg,Remote,Remote/remote_0569.jpg,4,True
+Remote,Remote/remote_0511.jpg,Remote,Remote/remote_0568.jpg,4,True
+Remote,Remote/remote_0061.jpg,Remote,Remote/remote_0568.jpg,4,True
+Remote,Remote/remote_0566.jpg,Remote,Remote/remote_0567.jpg,4,True
+Remote,Remote/remote_0510.jpg,Remote,Remote/remote_0567.jpg,4,True
+Remote,Remote/remote_0505.jpg,Remote,Remote/remote_0567.jpg,4,True
+Remote,Remote/remote_0060.jpg,Remote,Remote/remote_0567.jpg,4,True
+Cable,Cable/cable_0172.jpg,Resistor,Resistor/resistor_0001.jpg,4,False
+Battery,Battery/battery_1417.jpg,Resistor,Resistor/resistor_0001.jpg,4,False
+Battery,Battery/battery_1415.jpg,Resistor,Resistor/resistor_0001.jpg,4,False
+Battery,Battery/battery_1401.jpg,Resistor,Resistor/resistor_0001.jpg,4,False
+Battery,Battery/battery_1400.jpg,Resistor,Resistor/resistor_0001.jpg,4,False
+Battery,Battery/battery_1394.jpg,Resistor,Resistor/resistor_0001.jpg,4,False
+Battery,Battery/battery_1392.jpg,Resistor,Resistor/resistor_0001.jpg,4,False
+Battery,Battery/battery_1390.jpg,Resistor,Resistor/resistor_0001.jpg,4,False
+Battery,Battery/battery_1385.jpg,Resistor,Resistor/resistor_0001.jpg,4,False
+Battery,Battery/battery_1394.jpg,Battery,Battery/battery_1410.jpg,4,True
+Battery,Battery/battery_1388.jpg,Battery,Battery/battery_1410.jpg,4,True
+Battery,Battery/battery_1405.jpg,Battery,Battery/battery_1409.jpg,4,True
+Battery,Battery/battery_1404.jpg,Battery,Battery/battery_1409.jpg,4,True
+Battery,Battery/battery_1399.jpg,Battery,Battery/battery_1409.jpg,4,True
+Battery,Battery/battery_1398.jpg,Battery,Battery/battery_1409.jpg,4,True
+Battery,Battery/battery_1394.jpg,Battery,Battery/battery_1409.jpg,4,True
+Battery,Battery/battery_1393.jpg,Battery,Battery/battery_1409.jpg,4,True
+Battery,Battery/battery_1392.jpg,Battery,Battery/battery_1409.jpg,4,True
+Battery,Battery/battery_1390.jpg,Battery,Battery/battery_1409.jpg,4,True
+Battery,Battery/battery_1385.jpg,Battery,Battery/battery_1409.jpg,4,True
+Battery,Battery/battery_1405.jpg,Battery,Battery/battery_1408.jpg,4,True
+Resistor,Resistor/resistor_0122.jpg,Resistor,Resistor/resistor_0123.jpg,4,True
+PCB,PCB/pcb_1137.jpg,Resistor,Resistor/resistor_0001.jpg,4,False
+PCB,PCB/pcb_1129.jpg,Resistor,Resistor/resistor_0001.jpg,4,False
+Mobile,Mobile/mobile_1089.jpg,Resistor,Resistor/resistor_0001.jpg,4,False
+Battery,Battery/battery_1404.jpg,Battery,Battery/battery_1408.jpg,4,True
+Battery,Battery/battery_1399.jpg,Battery,Battery/battery_1408.jpg,4,True
+Battery,Battery/battery_1398.jpg,Battery,Battery/battery_1408.jpg,4,True
+Battery,Battery/battery_1394.jpg,Battery,Battery/battery_1408.jpg,4,True
+Battery,Battery/battery_1393.jpg,Battery,Battery/battery_1408.jpg,4,True
+Battery,Battery/battery_1392.jpg,Battery,Battery/battery_1408.jpg,4,True
+Battery,Battery/battery_1390.jpg,Battery,Battery/battery_1408.jpg,4,True
+Battery,Battery/battery_1385.jpg,Battery,Battery/battery_1408.jpg,4,True
+Battery,Battery/battery_1400.jpg,Battery,Battery/battery_1407.jpg,4,True
+Battery,Battery/battery_1387.jpg,Battery,Battery/battery_1407.jpg,4,True
+Resistor,Resistor/resistor_0596.jpg,Resistor,Resistor/resistor_0597.jpg,4,True
+Resistor,Resistor/resistor_0403.jpg,Resistor,Resistor/resistor_0405.jpg,4,True
+Resistor,Resistor/resistor_0398.jpg,Resistor,Resistor/resistor_0399.jpg,4,True
+Resistor,Resistor/resistor_0394.jpg,Resistor,Resistor/resistor_0396.jpg,4,True
+Resistor,Resistor/resistor_0312.jpg,Resistor,Resistor/resistor_0326.jpg,4,True
+Resistor,Resistor/resistor_0307.jpg,Resistor,Resistor/resistor_0312.jpg,4,True
+Resistor,Resistor/resistor_0254.jpg,Resistor,Resistor/resistor_0256.jpg,4,True
+Resistor,Resistor/resistor_0015.jpg,Resistor,Resistor/resistor_0215.jpg,4,True
+Resistor,Resistor/resistor_0170.jpg,Resistor,Resistor/resistor_0171.jpg,4,True
+Resistor,Resistor/resistor_0161.jpg,Resistor,Resistor/resistor_0165.jpg,4,True
+Resistor,Resistor/resistor_0123.jpg,Resistor,Resistor/resistor_0125.jpg,4,True
+Battery,Battery/battery_1378.jpg,Battery,Battery/battery_1407.jpg,4,True
+Battery,Battery/battery_1399.jpg,Battery,Battery/battery_1405.jpg,4,True
+Battery,Battery/battery_1394.jpg,Battery,Battery/battery_1404.jpg,4,True
+Battery,Battery/battery_1393.jpg,Battery,Battery/battery_1404.jpg,4,True
+Capacitor,Capacitor/capacitor_1186.jpg,Transistor,Transistor/transistor_0029.jpg,4,False
+Headphone,Headphone/headphone_0929.jpg,Transistor,Transistor/transistor_0027.jpg,4,False
+Capacitor,Capacitor/capacitor_1186.jpg,Transistor,Transistor/transistor_0027.jpg,4,False
+Battery,Battery/battery_1242.jpg,Transistor,Transistor/transistor_0027.jpg,4,False
+Resistor,Resistor/resistor_0465.jpg,Resistor,Resistor/resistor_0806.jpg,4,True
+Resistor,Resistor/resistor_0788.jpg,Resistor,Resistor/resistor_0789.jpg,4,True
+Resistor,Resistor/resistor_0787.jpg,Resistor,Resistor/resistor_0789.jpg,4,True
+Resistor,Resistor/resistor_0787.jpg,Resistor,Resistor/resistor_0788.jpg,4,True
+Resistor,Resistor/resistor_0758.jpg,Resistor,Resistor/resistor_0759.jpg,4,True
+Resistor,Resistor/resistor_0269.jpg,Resistor,Resistor/resistor_0751.jpg,4,True
+Resistor,Resistor/resistor_0193.jpg,Resistor,Resistor/resistor_0733.jpg,4,True
+Resistor,Resistor/resistor_0100.jpg,Resistor,Resistor/resistor_0715.jpg,4,True
+Capacitor,Capacitor/capacitor_0180.jpg,Transistor,Transistor/transistor_0087.jpg,4,False
+Battery,Battery/battery_1242.jpg,Transistor,Transistor/transistor_0085.jpg,4,False
+Transistor,Transistor/transistor_0072.jpg,Transistor,Transistor/transistor_0083.jpg,4,True
+Capacitor,Capacitor/capacitor_0222.jpg,Transistor,Transistor/transistor_0083.jpg,4,False
+Capacitor,Capacitor/capacitor_0164.jpg,Transistor,Transistor/transistor_0083.jpg,4,False
+Transistor,Transistor/transistor_0032.jpg,Transistor,Transistor/transistor_0081.jpg,4,True
+Transistor,Transistor/transistor_0069.jpg,Transistor,Transistor/transistor_0079.jpg,4,True
+Capacitor,Capacitor/capacitor_1162.jpg,Transistor,Transistor/transistor_0079.jpg,4,False
+Capacitor,Capacitor/capacitor_0222.jpg,Transistor,Transistor/transistor_0072.jpg,4,False
+Capacitor,Capacitor/capacitor_0164.jpg,Transistor,Transistor/transistor_0072.jpg,4,False
+Capacitor,Capacitor/capacitor_0160.jpg,Transistor,Transistor/transistor_0072.jpg,4,False
+Capacitor,Capacitor/capacitor_0180.jpg,Transistor,Transistor/transistor_0070.jpg,4,False
+Transistor,Transistor/transistor_0027.jpg,Transistor,Transistor/transistor_0029.jpg,4,True
+Battery,Battery/battery_1401.jpg,Battery,Battery/battery_1402.jpg,4,True
+Battery,Battery/battery_1400.jpg,Battery,Battery/battery_1402.jpg,4,True
+Battery,Battery/battery_1390.jpg,Battery,Battery/battery_1402.jpg,4,True
+Battery,Battery/battery_1387.jpg,Battery,Battery/battery_1402.jpg,4,True
+Battery,Battery/battery_1384.jpg,Battery,Battery/battery_1402.jpg,4,True
+Battery,Battery/battery_1383.jpg,Battery,Battery/battery_1402.jpg,4,True
+Battery,Battery/battery_1382.jpg,Battery,Battery/battery_1402.jpg,4,True
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1402.jpg,4,True
+Battery,Battery/battery_1378.jpg,Battery,Battery/battery_1402.jpg,4,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1402.jpg,4,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1402.jpg,4,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1402.jpg,4,True
+Battery,Battery/battery_1396.jpg,Battery,Battery/battery_1401.jpg,4,True
+Battery,Battery/battery_1384.jpg,Battery,Battery/battery_1401.jpg,4,True
+Transistor,Transistor/transistor_0010.jpg,Transistor,Transistor/transistor_0122.jpg,4,True
+Transistor,Transistor/transistor_0093.jpg,Transistor,Transistor/transistor_0116.jpg,4,True
+Transistor,Transistor/transistor_0114.jpg,Transistor,Transistor/transistor_0115.jpg,4,True
+Transistor,Transistor/transistor_0111.jpg,Transistor,Transistor/transistor_0115.jpg,4,True
+Transistor,Transistor/transistor_0009.jpg,Transistor,Transistor/transistor_0114.jpg,4,True
+Transistor,Transistor/transistor_0112.jpg,Transistor,Transistor/transistor_0113.jpg,4,True
+Transistor,Transistor/transistor_0095.jpg,Transistor,Transistor/transistor_0096.jpg,4,True
+Transistor,Transistor/transistor_0140.jpg,Transistor,Transistor/transistor_0141.jpg,4,True
+IC,IC/ic_0108.jpg,Transistor,Transistor/transistor_0132.jpg,4,False
+Transistor,Transistor/transistor_0013.jpg,Transistor,Transistor/transistor_0131.jpg,4,True
+Transistor,Transistor/transistor_0012.jpg,Transistor,Transistor/transistor_0129.jpg,4,True
+Transistor,Transistor/transistor_0123.jpg,Transistor,Transistor/transistor_0125.jpg,4,True
+Transistor,Transistor/transistor_0122.jpg,Transistor,Transistor/transistor_0125.jpg,4,True
+Transistor,Transistor/transistor_0010.jpg,Transistor,Transistor/transistor_0125.jpg,4,True
+Transistor,Transistor/transistor_0121.jpg,Transistor,Transistor/transistor_0123.jpg,4,True
+Battery,Battery/battery_1383.jpg,Battery,Battery/battery_1401.jpg,4,True
+Battery,Battery/battery_1382.jpg,Battery,Battery/battery_1401.jpg,4,True
+Battery,Battery/battery_1381.jpg,Battery,Battery/battery_1401.jpg,4,True
+Battery,Battery/battery_1380.jpg,Battery,Battery/battery_1401.jpg,4,True
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1401.jpg,4,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1401.jpg,4,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1401.jpg,4,True
+Battery,Battery/battery_1392.jpg,Battery,Battery/battery_1400.jpg,4,True
+Battery,Battery/battery_1390.jpg,Battery,Battery/battery_1400.jpg,4,True
+Battery,Battery/battery_1387.jpg,Battery,Battery/battery_1400.jpg,4,True
+Battery,Battery/battery_1386.jpg,Battery,Battery/battery_1400.jpg,4,True
+Battery,Battery/battery_1385.jpg,Battery,Battery/battery_1400.jpg,4,True
+Battery,Battery/battery_1380.jpg,Battery,Battery/battery_1400.jpg,4,True
+Transistor,Transistor/transistor_0152.jpg,Transistor,Transistor/transistor_0154.jpg,4,True
+Transistor,Transistor/transistor_0016.jpg,Transistor,Transistor/transistor_0154.jpg,4,True
+IC,IC/ic_0065.jpg,Transistor,Transistor/transistor_0152.jpg,4,False
+IC,IC/ic_0060.jpg,Transistor,Transistor/transistor_0152.jpg,4,False
+Transistor,Transistor/transistor_0093.jpg,Transistor,Transistor/transistor_0151.jpg,4,True
+Transistor,Transistor/transistor_0148.jpg,Transistor,Transistor/transistor_0150.jpg,4,True
+Transistor,Transistor/transistor_0147.jpg,Transistor,Transistor/transistor_0150.jpg,4,True
+Transistor,Transistor/transistor_0146.jpg,Transistor,Transistor/transistor_0150.jpg,4,True
+Transistor,Transistor/transistor_0147.jpg,Transistor,Transistor/transistor_0148.jpg,4,True
+Transistor,Transistor/transistor_0015.jpg,Transistor,Transistor/transistor_0148.jpg,4,True
+Transistor,Transistor/transistor_0015.jpg,Transistor,Transistor/transistor_0147.jpg,4,True
+Transistor,Transistor/transistor_0114.jpg,Transistor,Transistor/transistor_0163.jpg,4,True
+Transistor,Transistor/transistor_0111.jpg,Transistor,Transistor/transistor_0163.jpg,4,True
+Transistor,Transistor/transistor_0156.jpg,Transistor,Transistor/transistor_0162.jpg,4,True
+Transistor,Transistor/transistor_0159.jpg,Transistor,Transistor/transistor_0160.jpg,4,True
+Transistor,Transistor/transistor_0158.jpg,Transistor,Transistor/transistor_0160.jpg,4,True
+Transistor,Transistor/transistor_0153.jpg,Transistor,Transistor/transistor_0159.jpg,4,True
+Transistor,Transistor/transistor_0154.jpg,Transistor,Transistor/transistor_0158.jpg,4,True
+Transistor,Transistor/transistor_0153.jpg,Transistor,Transistor/transistor_0158.jpg,4,True
+Transistor,Transistor/transistor_0153.jpg,Transistor,Transistor/transistor_0155.jpg,4,True
+Transistor,Transistor/transistor_0018.jpg,Transistor,Transistor/transistor_0173.jpg,4,True
+Capacitor,Capacitor/capacitor_0013.jpg,Transistor,Transistor/transistor_0173.jpg,4,False
+Resistor,Resistor/resistor_0066.jpg,Transistor,Transistor/transistor_0172.jpg,4,False
+Transistor,Transistor/transistor_0169.jpg,Transistor,Transistor/transistor_0171.jpg,4,True
+Transistor,Transistor/transistor_0144.jpg,Transistor,Transistor/transistor_0170.jpg,4,True
+Transistor,Transistor/transistor_0167.jpg,Transistor,Transistor/transistor_0168.jpg,4,True
+Transistor,Transistor/transistor_0017.jpg,Transistor,Transistor/transistor_0168.jpg,4,True
+Transistor,Transistor/transistor_0017.jpg,Transistor,Transistor/transistor_0167.jpg,4,True
+Transistor,Transistor/transistor_0160.jpg,Transistor,Transistor/transistor_0164.jpg,4,True
+Transistor,Transistor/transistor_0159.jpg,Transistor,Transistor/transistor_0164.jpg,4,True
+Transistor,Transistor/transistor_0152.jpg,Transistor,Transistor/transistor_0164.jpg,4,True
+IC,IC/ic_0065.jpg,Transistor,Transistor/transistor_0164.jpg,4,False
+Battery,Battery/battery_1378.jpg,Battery,Battery/battery_1400.jpg,4,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1400.jpg,4,True
+Battery,Battery/battery_1391.jpg,Battery,Battery/battery_1399.jpg,4,True
+Battery,Battery/battery_1389.jpg,Battery,Battery/battery_1399.jpg,4,True
+Battery,Battery/battery_1388.jpg,Battery,Battery/battery_1399.jpg,4,True
+Battery,Battery/battery_1394.jpg,Battery,Battery/battery_1398.jpg,4,True
+Battery,Battery/battery_1392.jpg,Battery,Battery/battery_1398.jpg,4,True
+Battery,Battery/battery_1390.jpg,Battery,Battery/battery_1398.jpg,4,True
+Battery,Battery/battery_1385.jpg,Battery,Battery/battery_1398.jpg,4,True
+Battery,Battery/battery_1387.jpg,Battery,Battery/battery_1396.jpg,4,True
+Battery,Battery/battery_1381.jpg,Battery,Battery/battery_1396.jpg,4,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1396.jpg,4,True
+Battery,Battery/battery_1394.jpg,Battery,Battery/battery_1395.jpg,4,True
+Transistor,Transistor/transistor_0019.jpg,Transistor,Transistor/transistor_0190.jpg,4,True
+Transistor,Transistor/transistor_0186.jpg,Transistor,Transistor/transistor_0189.jpg,4,True
+IC,IC/ic_0065.jpg,Transistor,Transistor/transistor_0188.jpg,4,False
+Transistor,Transistor/transistor_0182.jpg,Transistor,Transistor/transistor_0183.jpg,4,True
+Transistor,Transistor/transistor_0176.jpg,Transistor,Transistor/transistor_0177.jpg,4,True
+Transistor,Transistor/transistor_0018.jpg,Transistor,Transistor/transistor_0177.jpg,4,True
+Transistor,Transistor/transistor_0018.jpg,Transistor,Transistor/transistor_0175.jpg,4,True
+Battery,Battery/battery_1388.jpg,Battery,Battery/battery_1395.jpg,4,True
+Battery,Battery/battery_1390.jpg,Battery,Battery/battery_1394.jpg,4,True
+Battery,Battery/battery_1384.jpg,Battery,Battery/battery_1394.jpg,4,True
+Battery,Battery/battery_1383.jpg,Battery,Battery/battery_1394.jpg,4,True
+Battery,Battery/battery_1382.jpg,Battery,Battery/battery_1394.jpg,4,True
+Battery,Battery/battery_1381.jpg,Battery,Battery/battery_1394.jpg,4,True
+Battery,Battery/battery_1380.jpg,Battery,Battery/battery_1394.jpg,4,True
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1394.jpg,4,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1394.jpg,4,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1394.jpg,4,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1394.jpg,4,True
+Transistor,Transistor/transistor_0229.jpg,Transistor,Transistor/transistor_0237.jpg,4,True
+LED,LED/led_0052.jpg,Transistor,Transistor/transistor_0237.jpg,4,False
+Capacitor,Capacitor/capacitor_0173.jpg,Transistor,Transistor/transistor_0237.jpg,4,False
+Transistor,Transistor/transistor_0079.jpg,Transistor,Transistor/transistor_0235.jpg,4,True
+Transistor,Transistor/transistor_0069.jpg,Transistor,Transistor/transistor_0235.jpg,4,True
+Transistor,Transistor/transistor_0029.jpg,Transistor,Transistor/transistor_0219.jpg,4,True
+Transistor,Transistor/transistor_0027.jpg,Transistor,Transistor/transistor_0219.jpg,4,True
+Capacitor,Capacitor/capacitor_1186.jpg,Transistor,Transistor/transistor_0219.jpg,4,False
+Battery,Battery/battery_1242.jpg,Transistor,Transistor/transistor_0219.jpg,4,False
+Transistor,Transistor/transistor_0191.jpg,Transistor,Transistor/transistor_0192.jpg,4,True
+Transistor,Transistor/transistor_0179.jpg,Transistor,Transistor/transistor_0192.jpg,4,True
+Transistor,Transistor/transistor_0019.jpg,Transistor,Transistor/transistor_0192.jpg,4,True
+Transistor,Transistor/transistor_0009.jpg,Transistor,Transistor/transistor_0338.jpg,4,True
+Transistor,Transistor/transistor_0120.jpg,Transistor,Transistor/transistor_0337.jpg,4,True
+Transistor,Transistor/transistor_0114.jpg,Transistor,Transistor/transistor_0337.jpg,4,True
+Transistor,Transistor/transistor_0009.jpg,Transistor,Transistor/transistor_0337.jpg,4,True
+Transistor,Transistor/transistor_0114.jpg,Transistor,Transistor/transistor_0336.jpg,4,True
+Transistor,Transistor/transistor_0112.jpg,Transistor,Transistor/transistor_0335.jpg,4,True
+Transistor,Transistor/transistor_0111.jpg,Transistor,Transistor/transistor_0335.jpg,4,True
+Transistor,Transistor/transistor_0093.jpg,Transistor,Transistor/transistor_0335.jpg,4,True
+Diode,Diode/diode_0067.jpg,Transistor,Transistor/transistor_0330.jpg,4,False
+Battery,Battery/battery_1391.jpg,Battery,Battery/battery_1392.jpg,4,True
+Battery,Battery/battery_1389.jpg,Battery,Battery/battery_1392.jpg,4,True
+Battery,Battery/battery_1384.jpg,Battery,Battery/battery_1392.jpg,4,True
+Battery,Battery/battery_1383.jpg,Battery,Battery/battery_1392.jpg,4,True
+Battery,Battery/battery_1382.jpg,Battery,Battery/battery_1392.jpg,4,True
+Battery,Battery/battery_1381.jpg,Battery,Battery/battery_1392.jpg,4,True
+Battery,Battery/battery_1380.jpg,Battery,Battery/battery_1392.jpg,4,True
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1392.jpg,4,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1392.jpg,4,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1392.jpg,4,True
+Battery,Battery/battery_1385.jpg,Battery,Battery/battery_1391.jpg,4,True
+Transistor,Transistor/transistor_0122.jpg,Transistor,Transistor/transistor_0340.jpg,4,True
+Transistor,Transistor/transistor_0121.jpg,Transistor,Transistor/transistor_0340.jpg,4,True
+Transistor,Transistor/transistor_0338.jpg,Transistor,Transistor/transistor_0339.jpg,4,True
+Transistor,Transistor/transistor_0151.jpg,Transistor,Transistor/transistor_0339.jpg,4,True
+Transistor,Transistor/transistor_0115.jpg,Transistor,Transistor/transistor_0339.jpg,4,True
+Transistor,Transistor/transistor_0114.jpg,Transistor,Transistor/transistor_0339.jpg,4,True
+Transistor,Transistor/transistor_0111.jpg,Transistor,Transistor/transistor_0339.jpg,4,True
+Transistor,Transistor/transistor_0335.jpg,Transistor,Transistor/transistor_0338.jpg,4,True
+Transistor,Transistor/transistor_0115.jpg,Transistor,Transistor/transistor_0338.jpg,4,True
+Transistor,Transistor/transistor_0111.jpg,Transistor,Transistor/transistor_0338.jpg,4,True
+Transistor,Transistor/transistor_0093.jpg,Transistor,Transistor/transistor_0338.jpg,4,True
+Transistor,Transistor/transistor_0153.jpg,Transistor,Transistor/transistor_0347.jpg,4,True
+Transistor,Transistor/transistor_0152.jpg,Transistor,Transistor/transistor_0347.jpg,4,True
+Transistor,Transistor/transistor_0016.jpg,Transistor,Transistor/transistor_0347.jpg,4,True
+Transistor,Transistor/transistor_0014.jpg,Transistor,Transistor/transistor_0345.jpg,4,True
+Transistor,Transistor/transistor_0164.jpg,Transistor,Transistor/transistor_0344.jpg,4,True
+Transistor,Transistor/transistor_0014.jpg,Transistor,Transistor/transistor_0344.jpg,4,True
+IC,IC/ic_0065.jpg,Transistor,Transistor/transistor_0344.jpg,4,False
+Transistor,Transistor/transistor_0132.jpg,Transistor,Transistor/transistor_0342.jpg,4,True
+Transistor,Transistor/transistor_0126.jpg,Transistor,Transistor/transistor_0340.jpg,4,True
+Transistor,Transistor/transistor_0125.jpg,Transistor,Transistor/transistor_0340.jpg,4,True
+Battery,Battery/battery_1387.jpg,Battery,Battery/battery_1390.jpg,4,True
+Battery,Battery/battery_1384.jpg,Battery,Battery/battery_1390.jpg,4,True
+Battery,Battery/battery_1383.jpg,Battery,Battery/battery_1390.jpg,4,True
+Battery,Battery/battery_1382.jpg,Battery,Battery/battery_1390.jpg,4,True
+Battery,Battery/battery_1380.jpg,Battery,Battery/battery_1390.jpg,4,True
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1390.jpg,4,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1390.jpg,4,True
+Battery,Battery/battery_1385.jpg,Battery,Battery/battery_1389.jpg,4,True
+Battery,Battery/battery_1386.jpg,Battery,Battery/battery_1387.jpg,4,True
+Battery,Battery/battery_1378.jpg,Battery,Battery/battery_1387.jpg,4,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1387.jpg,4,True
+Battery,Battery/battery_1378.jpg,Battery,Battery/battery_1386.jpg,4,True
+Transistor,Transistor/transistor_0142.jpg,Transistor,Transistor/transistor_0351.jpg,4,True
+Transistor,Transistor/transistor_0348.jpg,Transistor,Transistor/transistor_0349.jpg,4,True
+Transistor,Transistor/transistor_0347.jpg,Transistor,Transistor/transistor_0349.jpg,4,True
+Transistor,Transistor/transistor_0164.jpg,Transistor,Transistor/transistor_0349.jpg,4,True
+Transistor,Transistor/transistor_0160.jpg,Transistor,Transistor/transistor_0349.jpg,4,True
+Transistor,Transistor/transistor_0158.jpg,Transistor,Transistor/transistor_0349.jpg,4,True
+Transistor,Transistor/transistor_0154.jpg,Transistor,Transistor/transistor_0349.jpg,4,True
+Transistor,Transistor/transistor_0016.jpg,Transistor,Transistor/transistor_0348.jpg,4,True
+Transistor,Transistor/transistor_0164.jpg,Transistor,Transistor/transistor_0347.jpg,4,True
+Transistor,Transistor/transistor_0160.jpg,Transistor,Transistor/transistor_0347.jpg,4,True
+Transistor,Transistor/transistor_0158.jpg,Transistor,Transistor/transistor_0347.jpg,4,True
+Battery,Battery/battery_1378.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,4,False
+Battery,Battery/battery_1377.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,4,False
+IC,IC/ic_0065.jpg,Transistor,Transistor/transistor_0357.jpg,4,False
+Transistor,Transistor/transistor_0184.jpg,Transistor,Transistor/transistor_0355.jpg,4,True
+IC,IC/ic_0108.jpg,Transistor,Transistor/transistor_0355.jpg,4,False
+Transistor,Transistor/transistor_0185.jpg,Transistor,Transistor/transistor_0354.jpg,4,True
+Transistor,Transistor/transistor_0184.jpg,Transistor,Transistor/transistor_0354.jpg,4,True
+Transistor,Transistor/transistor_0352.jpg,Transistor,Transistor/transistor_0353.jpg,4,True
+Transistor,Transistor/transistor_0180.jpg,Transistor,Transistor/transistor_0353.jpg,4,True
+Battery,Battery/battery_1384.jpg,Battery,Battery/battery_1385.jpg,4,True
+Battery,Battery/battery_1383.jpg,Battery,Battery/battery_1385.jpg,4,True
+Battery,Battery/battery_1382.jpg,Battery,Battery/battery_1385.jpg,4,True
+Battery,Battery/battery_1381.jpg,Battery,Battery/battery_1385.jpg,4,True
+Battery,Battery/battery_1380.jpg,Battery,Battery/battery_1385.jpg,4,True
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1385.jpg,4,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1385.jpg,4,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1385.jpg,4,True
+Battery,Battery/battery_1381.jpg,Battery,Battery/battery_1384.jpg,4,True
+Battery,Battery/battery_1381.jpg,Battery,Battery/battery_1383.jpg,4,True
+Battery,Battery/battery_1381.jpg,Battery,Battery/battery_1382.jpg,4,True
+Battery,Battery/battery_1417.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,4,False
+Battery,Battery/battery_1415.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,4,False
+Battery,Battery/battery_1407.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,4,False
+Battery,Battery/battery_1402.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,4,False
+Battery,Battery/battery_1400.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,4,False
+Battery,Battery/battery_1396.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,4,False
+Battery,Battery/battery_1390.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,4,False
+Battery,Battery/battery_1386.jpg,Variable Resistor,Variable Resistor/variable_resistor_0001.jpg,4,False
+Battery,Battery/battery_1379.jpg,Battery,Battery/battery_1381.jpg,4,True
+Battery,Battery/battery_1377.jpg,Battery,Battery/battery_1381.jpg,4,True
+Battery,Battery/battery_1376.jpg,Battery,Battery/battery_1381.jpg,4,True
+Battery,Battery/battery_1378.jpg,Battery,Battery/battery_1380.jpg,4,True
+Battery,Battery/battery_1375.jpg,Battery,Battery/battery_1380.jpg,4,True
+Light Bulb,Light Bulb/light_bulb_0008.jpg,Variable Resistor,Variable Resistor/variable_resistor_0148.jpg,4,False
+Variable Resistor,Variable Resistor/variable_resistor_0026.jpg,Variable Resistor,Variable Resistor/variable_resistor_0170.jpg,4,True
+Battery,Battery/battery_1368.jpg,Battery,Battery/battery_1369.jpg,4,True
+Variable Resistor,Variable Resistor/variable_resistor_0200.jpg,Variable Resistor,Variable Resistor/variable_resistor_0201.jpg,4,True
+Battery,Battery/battery_0147.jpg,Battery,Battery/battery_0444.jpg,4,True

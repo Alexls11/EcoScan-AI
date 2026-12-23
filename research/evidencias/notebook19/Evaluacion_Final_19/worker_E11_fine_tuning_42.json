@@ -1,0 +1,1882 @@
+{
+  "Experimento": "E11_fine_tuning_42",
+  "Parametros": 2424919,
+  "Pesos_MiB": 9.25033187866211,
+  "Carga_modelo_s": 1.6052417820000073,
+  "RSS_base_MiB": 941.57421875,
+  "RSS_cargado_MiB": 964.01171875,
+  "RSS_pico_carga_MiB": 986.5,
+  "RSS_pico_warmup_MiB": 979.04296875,
+  "RSS_pico_inferencia_MiB": 979.15234375,
+  "RSS_pico_proceso_MiB": 1201.375,
+  "CPU_hilos_intra": 4,
+  "CPU_hilos_inter": 1,
+  "TensorFlow": "2.21.0",
+  "Keras": "3.13.2",
+  "Python": "3.13.18",
+  "rows": [
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 0,
+      "Indice_Validation": 896,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 30.234387
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 1,
+      "Indice_Validation": 245,
+      "Etiqueta": 2,
+      "Prediccion": 2,
+      "Latencia_ms": 30.756159
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 2,
+      "Indice_Validation": 256,
+      "Etiqueta": 2,
+      "Prediccion": 2,
+      "Latencia_ms": 28.07918
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 3,
+      "Indice_Validation": 1247,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 29.777946
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 4,
+      "Indice_Validation": 2064,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 30.659695
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 5,
+      "Indice_Validation": 1723,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 30.366949
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 6,
+      "Indice_Validation": 2088,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 29.925697
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 7,
+      "Indice_Validation": 914,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 28.78466
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 8,
+      "Indice_Validation": 251,
+      "Etiqueta": 2,
+      "Prediccion": 2,
+      "Latencia_ms": 30.798743
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 9,
+      "Indice_Validation": 608,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 28.609943
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 10,
+      "Indice_Validation": 984,
+      "Etiqueta": 11,
+      "Prediccion": 11,
+      "Latencia_ms": 28.513489
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 11,
+      "Indice_Validation": 214,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 28.939751
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 12,
+      "Indice_Validation": 1191,
+      "Etiqueta": 13,
+      "Prediccion": 8,
+      "Latencia_ms": 29.270563
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 13,
+      "Indice_Validation": 727,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 29.434897
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 14,
+      "Indice_Validation": 952,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 28.767146
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 15,
+      "Indice_Validation": 1426,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 30.928332
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 16,
+      "Indice_Validation": 226,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 29.778455
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 17,
+      "Indice_Validation": 1172,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 29.725746
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 18,
+      "Indice_Validation": 1194,
+      "Etiqueta": 13,
+      "Prediccion": 13,
+      "Latencia_ms": 30.023211
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 19,
+      "Indice_Validation": 601,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 29.612663
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 20,
+      "Indice_Validation": 1131,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 33.201926
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 21,
+      "Indice_Validation": 1737,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 40.990683
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 22,
+      "Indice_Validation": 164,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 40.830016
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 23,
+      "Indice_Validation": 627,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 29.99355
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 24,
+      "Indice_Validation": 1995,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 28.835498
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 25,
+      "Indice_Validation": 1871,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 30.686968
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 26,
+      "Indice_Validation": 282,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 28.564146
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 27,
+      "Indice_Validation": 594,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 44.568917
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 28,
+      "Indice_Validation": 1159,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 45.794458
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 29,
+      "Indice_Validation": 1046,
+      "Etiqueta": 11,
+      "Prediccion": 3,
+      "Latencia_ms": 38.460392
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 30,
+      "Indice_Validation": 813,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 30.823099
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 31,
+      "Indice_Validation": 1985,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 29.219596
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 32,
+      "Indice_Validation": 1878,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 28.543963
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 33,
+      "Indice_Validation": 1728,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 30.26803
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 34,
+      "Indice_Validation": 821,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 32.073172
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 35,
+      "Indice_Validation": 139,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 28.666724
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 36,
+      "Indice_Validation": 405,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 29.659337
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 37,
+      "Indice_Validation": 874,
+      "Etiqueta": 9,
+      "Prediccion": 3,
+      "Latencia_ms": 30.203502
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 38,
+      "Indice_Validation": 2076,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 28.996772
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 39,
+      "Indice_Validation": 1935,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 29.506808
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 40,
+      "Indice_Validation": 2043,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 30.132414
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 41,
+      "Indice_Validation": 1784,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 28.222307
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 42,
+      "Indice_Validation": 619,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 31.490254
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 43,
+      "Indice_Validation": 497,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 29.764184
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 44,
+      "Indice_Validation": 1996,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 28.680633
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 45,
+      "Indice_Validation": 674,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 29.549168
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 46,
+      "Indice_Validation": 867,
+      "Etiqueta": 9,
+      "Prediccion": 9,
+      "Latencia_ms": 28.797775
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 47,
+      "Indice_Validation": 998,
+      "Etiqueta": 11,
+      "Prediccion": 11,
+      "Latencia_ms": 29.489603
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 48,
+      "Indice_Validation": 228,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 30.391432
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 49,
+      "Indice_Validation": 701,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 31.701898
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 50,
+      "Indice_Validation": 1707,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 28.814845
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 51,
+      "Indice_Validation": 354,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 29.448613
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 52,
+      "Indice_Validation": 875,
+      "Etiqueta": 9,
+      "Prediccion": 9,
+      "Latencia_ms": 29.608296
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 53,
+      "Indice_Validation": 1613,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 28.25737
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 54,
+      "Indice_Validation": 18,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 28.813113
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 55,
+      "Indice_Validation": 514,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 29.674635
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 56,
+      "Indice_Validation": 697,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 29.747981
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 57,
+      "Indice_Validation": 1213,
+      "Etiqueta": 13,
+      "Prediccion": 13,
+      "Latencia_ms": 29.261883
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 58,
+      "Indice_Validation": 2096,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 29.75065
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 59,
+      "Indice_Validation": 1818,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 29.849177
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 60,
+      "Indice_Validation": 1342,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 29.670918
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 61,
+      "Indice_Validation": 1822,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 29.250485
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 62,
+      "Indice_Validation": 1410,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 30.107006
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 63,
+      "Indice_Validation": 1560,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 29.875126
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 64,
+      "Indice_Validation": 1291,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 28.350956
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 65,
+      "Indice_Validation": 1448,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 29.428988
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 66,
+      "Indice_Validation": 639,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 29.693177
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 67,
+      "Indice_Validation": 2050,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 30.680408
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 1,
+      "Orden": 68,
+      "Indice_Validation": 472,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 32.353595
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 0,
+      "Indice_Validation": 2043,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 28.828457
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 1,
+      "Indice_Validation": 998,
+      "Etiqueta": 11,
+      "Prediccion": 11,
+      "Latencia_ms": 29.693661
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 2,
+      "Indice_Validation": 245,
+      "Etiqueta": 2,
+      "Prediccion": 2,
+      "Latencia_ms": 29.970743
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 3,
+      "Indice_Validation": 1818,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 29.818244
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 4,
+      "Indice_Validation": 214,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 28.84246
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 5,
+      "Indice_Validation": 1213,
+      "Etiqueta": 13,
+      "Prediccion": 13,
+      "Latencia_ms": 29.057383
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 6,
+      "Indice_Validation": 1737,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 31.632592
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 7,
+      "Indice_Validation": 2088,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 29.650586
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 8,
+      "Indice_Validation": 1878,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 30.355027
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 9,
+      "Indice_Validation": 1822,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 29.263385
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 10,
+      "Indice_Validation": 1342,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 30.062035
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 11,
+      "Indice_Validation": 1426,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 29.754691
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 12,
+      "Indice_Validation": 1448,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 29.437066
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 13,
+      "Indice_Validation": 1985,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 29.060931
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 14,
+      "Indice_Validation": 1159,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 29.003748
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 15,
+      "Indice_Validation": 867,
+      "Etiqueta": 9,
+      "Prediccion": 9,
+      "Latencia_ms": 29.793949
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 16,
+      "Indice_Validation": 619,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 29.944507
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 17,
+      "Indice_Validation": 1194,
+      "Etiqueta": 13,
+      "Prediccion": 13,
+      "Latencia_ms": 29.771893
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 18,
+      "Indice_Validation": 874,
+      "Etiqueta": 9,
+      "Prediccion": 3,
+      "Latencia_ms": 29.156831
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 19,
+      "Indice_Validation": 256,
+      "Etiqueta": 2,
+      "Prediccion": 2,
+      "Latencia_ms": 29.134879
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 20,
+      "Indice_Validation": 18,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 29.661585
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 21,
+      "Indice_Validation": 2076,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 29.341306
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 22,
+      "Indice_Validation": 1728,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 29.61122
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 23,
+      "Indice_Validation": 1410,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 27.480228
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 24,
+      "Indice_Validation": 1172,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 28.816057
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 25,
+      "Indice_Validation": 2064,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 29.885069
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 26,
+      "Indice_Validation": 1046,
+      "Etiqueta": 11,
+      "Prediccion": 3,
+      "Latencia_ms": 28.730955
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 27,
+      "Indice_Validation": 601,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 28.946902
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 28,
+      "Indice_Validation": 1784,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 29.421941
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 29,
+      "Indice_Validation": 1131,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 29.176788
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 30,
+      "Indice_Validation": 896,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 28.651794
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 31,
+      "Indice_Validation": 1935,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 27.910727
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 32,
+      "Indice_Validation": 2050,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 28.742265
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 33,
+      "Indice_Validation": 697,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 31.026578
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 34,
+      "Indice_Validation": 472,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 29.544784
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 35,
+      "Indice_Validation": 1995,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 29.604287
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 36,
+      "Indice_Validation": 821,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 29.556707
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 37,
+      "Indice_Validation": 627,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 29.071278
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 38,
+      "Indice_Validation": 1723,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 27.506975
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 39,
+      "Indice_Validation": 1996,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 29.07088
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 40,
+      "Indice_Validation": 984,
+      "Etiqueta": 11,
+      "Prediccion": 11,
+      "Latencia_ms": 28.733287
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 41,
+      "Indice_Validation": 251,
+      "Etiqueta": 2,
+      "Prediccion": 2,
+      "Latencia_ms": 29.264655
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 42,
+      "Indice_Validation": 813,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 28.136681
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 43,
+      "Indice_Validation": 1560,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 28.474931
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 44,
+      "Indice_Validation": 914,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 33.266682
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 45,
+      "Indice_Validation": 639,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 30.574204
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 46,
+      "Indice_Validation": 727,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 27.891689
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 47,
+      "Indice_Validation": 282,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 30.051317
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 48,
+      "Indice_Validation": 875,
+      "Etiqueta": 9,
+      "Prediccion": 9,
+      "Latencia_ms": 29.307944
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 49,
+      "Indice_Validation": 2096,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 28.500901
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 50,
+      "Indice_Validation": 608,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 27.681204
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 51,
+      "Indice_Validation": 405,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 28.643715
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 52,
+      "Indice_Validation": 1871,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 28.376002
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 53,
+      "Indice_Validation": 1247,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 28.290715
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 54,
+      "Indice_Validation": 514,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 28.335847
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 55,
+      "Indice_Validation": 164,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 26.750681
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 56,
+      "Indice_Validation": 354,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 28.317708
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 57,
+      "Indice_Validation": 1291,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 28.338433
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 58,
+      "Indice_Validation": 701,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 27.633893
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 59,
+      "Indice_Validation": 952,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 28.170781
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 60,
+      "Indice_Validation": 674,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 27.346721
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 61,
+      "Indice_Validation": 1191,
+      "Etiqueta": 13,
+      "Prediccion": 8,
+      "Latencia_ms": 27.509643
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 62,
+      "Indice_Validation": 1613,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 29.466009
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 63,
+      "Indice_Validation": 594,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 29.431521
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 64,
+      "Indice_Validation": 226,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 28.289605
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 65,
+      "Indice_Validation": 1707,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 28.367015
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 66,
+      "Indice_Validation": 139,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 28.604935
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 67,
+      "Indice_Validation": 228,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 28.421453
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 2,
+      "Orden": 68,
+      "Indice_Validation": 497,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 30.458943
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 0,
+      "Indice_Validation": 2088,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 28.464288
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 1,
+      "Indice_Validation": 608,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 28.843368
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 2,
+      "Indice_Validation": 2096,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 30.34189
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 3,
+      "Indice_Validation": 2050,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 29.95098
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 4,
+      "Indice_Validation": 674,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 28.94372
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 5,
+      "Indice_Validation": 251,
+      "Etiqueta": 2,
+      "Prediccion": 2,
+      "Latencia_ms": 28.554439
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 6,
+      "Indice_Validation": 639,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 28.768176
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 7,
+      "Indice_Validation": 139,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 27.869317
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 8,
+      "Indice_Validation": 1560,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 28.691954
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 9,
+      "Indice_Validation": 619,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 29.768449
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 10,
+      "Indice_Validation": 697,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 29.394627
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 11,
+      "Indice_Validation": 984,
+      "Etiqueta": 11,
+      "Prediccion": 11,
+      "Latencia_ms": 28.172173
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 12,
+      "Indice_Validation": 601,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 28.502026
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 13,
+      "Indice_Validation": 896,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 29.104994
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 14,
+      "Indice_Validation": 1046,
+      "Etiqueta": 11,
+      "Prediccion": 3,
+      "Latencia_ms": 29.92853
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 15,
+      "Indice_Validation": 821,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 30.118069
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 16,
+      "Indice_Validation": 1707,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 28.100109
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 17,
+      "Indice_Validation": 226,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 28.840729
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 18,
+      "Indice_Validation": 405,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 30.714483
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 19,
+      "Indice_Validation": 1818,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 29.080996
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 20,
+      "Indice_Validation": 1213,
+      "Etiqueta": 13,
+      "Prediccion": 13,
+      "Latencia_ms": 29.119949
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 21,
+      "Indice_Validation": 1728,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 29.366561
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 22,
+      "Indice_Validation": 497,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 30.011985
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 23,
+      "Indice_Validation": 214,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 27.889299
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 24,
+      "Indice_Validation": 472,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 28.256817
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 25,
+      "Indice_Validation": 514,
+      "Etiqueta": 4,
+      "Prediccion": 4,
+      "Latencia_ms": 29.352951
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 26,
+      "Indice_Validation": 627,
+      "Etiqueta": 6,
+      "Prediccion": 6,
+      "Latencia_ms": 28.199572
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 27,
+      "Indice_Validation": 1737,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 28.474218
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 28,
+      "Indice_Validation": 2064,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 28.667516
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 29,
+      "Indice_Validation": 228,
+      "Etiqueta": 1,
+      "Prediccion": 1,
+      "Latencia_ms": 29.368487
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 30,
+      "Indice_Validation": 1159,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 28.69029
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 31,
+      "Indice_Validation": 1935,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 28.923597
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 32,
+      "Indice_Validation": 164,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 28.203211
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 33,
+      "Indice_Validation": 914,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 29.287026
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 34,
+      "Indice_Validation": 1723,
+      "Etiqueta": 17,
+      "Prediccion": 17,
+      "Latencia_ms": 28.307138
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 35,
+      "Indice_Validation": 1291,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 28.981214
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 36,
+      "Indice_Validation": 1985,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 30.292711
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 37,
+      "Indice_Validation": 1995,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 28.320619
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 38,
+      "Indice_Validation": 1410,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 29.985847
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 39,
+      "Indice_Validation": 1131,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 29.016454
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 40,
+      "Indice_Validation": 1822,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 28.933537
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 41,
+      "Indice_Validation": 1247,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 28.667412
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 42,
+      "Indice_Validation": 813,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 28.772687
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 43,
+      "Indice_Validation": 1191,
+      "Etiqueta": 13,
+      "Prediccion": 8,
+      "Latencia_ms": 28.774113
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 44,
+      "Indice_Validation": 1613,
+      "Etiqueta": 16,
+      "Prediccion": 16,
+      "Latencia_ms": 29.446725
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 45,
+      "Indice_Validation": 1426,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 29.791548
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 46,
+      "Indice_Validation": 867,
+      "Etiqueta": 9,
+      "Prediccion": 9,
+      "Latencia_ms": 29.081465
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 47,
+      "Indice_Validation": 998,
+      "Etiqueta": 11,
+      "Prediccion": 11,
+      "Latencia_ms": 27.571403
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 48,
+      "Indice_Validation": 875,
+      "Etiqueta": 9,
+      "Prediccion": 9,
+      "Latencia_ms": 29.717753
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 49,
+      "Indice_Validation": 1194,
+      "Etiqueta": 13,
+      "Prediccion": 13,
+      "Latencia_ms": 29.296784
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 50,
+      "Indice_Validation": 282,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 28.423134
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 51,
+      "Indice_Validation": 2043,
+      "Etiqueta": 21,
+      "Prediccion": 21,
+      "Latencia_ms": 29.647273
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 52,
+      "Indice_Validation": 256,
+      "Etiqueta": 2,
+      "Prediccion": 2,
+      "Latencia_ms": 28.02455
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 53,
+      "Indice_Validation": 2076,
+      "Etiqueta": 22,
+      "Prediccion": 22,
+      "Latencia_ms": 28.954727
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 54,
+      "Indice_Validation": 18,
+      "Etiqueta": 0,
+      "Prediccion": 0,
+      "Latencia_ms": 27.387525
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 55,
+      "Indice_Validation": 874,
+      "Etiqueta": 9,
+      "Prediccion": 3,
+      "Latencia_ms": 29.260275
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 56,
+      "Indice_Validation": 245,
+      "Etiqueta": 2,
+      "Prediccion": 2,
+      "Latencia_ms": 29.00239
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 57,
+      "Indice_Validation": 1871,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 28.088608
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 58,
+      "Indice_Validation": 1878,
+      "Etiqueta": 19,
+      "Prediccion": 19,
+      "Latencia_ms": 27.931152
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 59,
+      "Indice_Validation": 594,
+      "Etiqueta": 5,
+      "Prediccion": 5,
+      "Latencia_ms": 27.832619
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 60,
+      "Indice_Validation": 354,
+      "Etiqueta": 3,
+      "Prediccion": 3,
+      "Latencia_ms": 28.103618
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 61,
+      "Indice_Validation": 1996,
+      "Etiqueta": 20,
+      "Prediccion": 20,
+      "Latencia_ms": 29.918878
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 62,
+      "Indice_Validation": 727,
+      "Etiqueta": 8,
+      "Prediccion": 8,
+      "Latencia_ms": 27.927391
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 63,
+      "Indice_Validation": 1448,
+      "Etiqueta": 15,
+      "Prediccion": 15,
+      "Latencia_ms": 29.451126
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 64,
+      "Indice_Validation": 701,
+      "Etiqueta": 7,
+      "Prediccion": 7,
+      "Latencia_ms": 28.804688
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 65,
+      "Indice_Validation": 952,
+      "Etiqueta": 10,
+      "Prediccion": 10,
+      "Latencia_ms": 29.333136
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 66,
+      "Indice_Validation": 1172,
+      "Etiqueta": 12,
+      "Prediccion": 12,
+      "Latencia_ms": 28.946918
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 67,
+      "Indice_Validation": 1342,
+      "Etiqueta": 14,
+      "Prediccion": 14,
+      "Latencia_ms": 29.271906
+    },
+    {
+      "Experimento": "E11_fine_tuning_42",
+      "Ronda": 3,
+      "Orden": 68,
+      "Indice_Validation": 1784,
+      "Etiqueta": 18,
+      "Prediccion": 18,
+      "Latencia_ms": 29.975412
+    }
+  ]
+}

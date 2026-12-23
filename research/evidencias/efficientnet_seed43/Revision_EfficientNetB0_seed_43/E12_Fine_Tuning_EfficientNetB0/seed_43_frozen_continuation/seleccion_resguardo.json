@@ -1,0 +1,7 @@
+{
+  "origen": "E04",
+  "modelo": "/kaggle/working/Revision_EfficientNetB0_seed_43/E04_EfficientNetB0/mejor_modelo_E04.keras",
+  "sha256": "f9934be061403156ba5e8df8fc838e29af9da14a100bd3d5adedb02a622bf422",
+  "F1_Macro": 0.957278539515105,
+  "test_evaluado": false
+}

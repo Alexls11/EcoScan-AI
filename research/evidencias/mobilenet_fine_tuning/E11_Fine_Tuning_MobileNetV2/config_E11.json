@@ -1,0 +1,34 @@
+{
+  "experimento": "E11",
+  "arquitectura": "MobileNetV2",
+  "semillas": [
+    42,
+    43,
+    44
+  ],
+  "brazos": [
+    "frozen_continuation",
+    "fine_tuning"
+  ],
+  "origen": "E06 mejores checkpoints control",
+  "config_E06_sha256": "0f8fc25bc1421f0b7c22996f6e1be480fb7c57e429bfa6d92742a89dc78571d1",
+  "lr": 1e-05,
+  "epoch_max": 20,
+  "patience": 5,
+  "batch": 32,
+  "monitor": "val_f1_macro",
+  "last_layers": 30,
+  "batch_normalization_congelada": true,
+  "optimizer": "Adam nuevo por brazo",
+  "loss": "SparseCategoricalCrossentropy",
+  "class_weights": null,
+  "muestreo": "natural",
+  "test_evaluado": false,
+  "muestras_por_epoca": 9828,
+  "pasos_por_epoca": 308,
+  "parametros_entrenables": {
+    "frozen_continuation": 166935,
+    "fine_tuning": 1677655
+  },
+  "nota": "Mejor de la fase se informa sin truncar; resguardo E06 si no mejora. Selecci\u00f3n final posterior, no significancia con 3 semillas."
+}

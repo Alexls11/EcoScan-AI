@@ -1,0 +1,7 @@
+{
+  "origen": "E12",
+  "modelo": "/kaggle/working/E12_Fine_Tuning_EfficientNetB0/seed_42_fine_tuning/mejor_modelo.keras",
+  "sha256": "d6ca37c80575161b49333b870f3b60e7c7d44baf3ad45b6905232970937d268c",
+  "F1_Macro": 0.9713275998348566,
+  "test_evaluado": false
+}
